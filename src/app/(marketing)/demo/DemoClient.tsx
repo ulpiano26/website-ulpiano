@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { CheckCircle2, Calendar, Monitor, Clock, ShieldCheck, ChevronDown, ArrowRight, Shield } from "lucide-react";
 import ConsentCheckbox from "@/components/forms/ConsentCheckbox";
 import { localeFromPathname } from "@/lib/legal/consent-texts";
+import { faroEvent } from "@/lib/faro";
 import {
   DEMO_FIELD_MAX_LENGTH,
   DEMO_MESSAGE_MAX_LENGTH,
@@ -486,6 +487,7 @@ export function DemoClient() {
         setSubmitted(true);
         // No personal data (name, email, company) goes to analytics.
         pushDataLayerEvent({ event: "demo_form_submitted" });
+        faroEvent("solicitar_demo", { idioma: locale });
         pushDataLayerEvent({
           event: "generate_lead",
           lead_type: "demo",

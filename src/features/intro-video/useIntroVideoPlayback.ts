@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { faroEvent } from "@/lib/faro";
 
 const PRELOAD_DISTANCE_FROM_VIEWPORT = "600px";
 const VISIBILITY_THRESHOLD_TO_AUTOPLAY = 0.35;
@@ -59,6 +60,7 @@ export function useIntroVideoPlayback() {
     setIsSoundEnabled(true);
     setHasEnded(false);
     video.play().catch((error) => console.error("Intro video playback failed:", error));
+    faroEvent("ver_video_producto");
   }, []);
 
   const handleEnded = useCallback(() => setHasEnded(true), []);

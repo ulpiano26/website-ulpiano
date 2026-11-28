@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, DM_Sans, JetBrains_Mono } from "next/font/google";
 import { GoogleTagManager } from "@next/third-parties/google";
+import Script from "next/script";
 import { headers } from "next/headers";
 import "./globals.css";
 import Header from "@/components/layout/Header";
@@ -8,6 +9,7 @@ import Footer from "@/components/layout/Footer";
 import CookieBanner from "@/components/CookieBanner";
 import DataLayerRouteTracker from "@/components/DataLayerRouteTracker";
 import { OG_IMAGE } from "@/lib/seo";
+import { FARO_ENABLED } from "@/lib/faro";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -150,6 +152,8 @@ gtag('set','url_passthrough',true);
         <CookieBanner />
         <DataLayerRouteTracker />
         <GoogleTagManager gtmId="GTM-MBNWK2CW" />
+        {/* Faro: analítica propia sin cookies. Solo con NEXT_PUBLIC_FARO=1 (dev/preview). */}
+        {FARO_ENABLED && <Script id="faro" src="/_u/m.js" strategy="afterInteractive" data-p="web" data-auto="1" />}
       </body>
     </html>
   );

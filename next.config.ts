@@ -1,9 +1,25 @@
 import type { NextConfig } from "next";
 import path from "path";
 
+// Faro (analítica propia): reescritura de primera parte hacia la ingesta. Solo existe si
+// FARO_UPSTREAM está definida (desarrollo/previsualización). FARO_PROXY_SECRET va en la ruta
+// del destino, en el servidor de Vercel: nunca llega al navegador.
+const FARO_UPSTREAM = process.env.FARO_UPSTREAM?.replace(/\/$/, "");
+const FARO_PROXY_SECRET = process.env.FARO_PROXY_SECRET;
+
 const nextConfig: NextConfig = {
   turbopack: {
     root: path.join(__dirname),
+  },
+  async rewrites() {
+    if (!FARO_UPSTREAM) return [];
+    return [
+      { source: "/_u/m.js", destination: `${FARO_UPSTREAM}/m.js` },
+      {
+        source: "/_u/m",
+        destination: FARO_PROXY_SECRET ? `${FARO_UPSTREAM}/${FARO_PROXY_SECRET}/m` : `${FARO_UPSTREAM}/m`,
+      },
+    ];
   },
   async redirects() {
     return [

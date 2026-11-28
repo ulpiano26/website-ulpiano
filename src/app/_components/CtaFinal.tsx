@@ -12,7 +12,7 @@ export default function CtaFinal() {
             caso del sector.
           </p>
           <div className="cta-final__btn">
-            <Link href="#" className="btn-primary btn-primary--large">
+            <Link href="#" data-faro="cta_demo" data-faro-ubicacion="cta_final" className="btn-primary btn-primary--large">
               Solicita tu demo gratuita
             </Link>
           </div>

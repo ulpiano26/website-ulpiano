@@ -359,6 +359,8 @@ export default function Header() {
           </Link>
           <Link
             href={demoHref}
+            data-faro="cta_demo"
+            data-faro-ubicacion="cabecera"
             className="bg-white text-[#0a0a0a] text-[14px] font-medium px-5 py-2.5 rounded-lg hover:bg-white/90 transition-colors"
           >
             {t.demo}
@@ -456,7 +458,7 @@ export default function Header() {
               {t.login}
             </Link>
             <div className="mt-3">
-              <Link href={demoHref} className="btn-primary w-full text-center" onClick={closeAll}>
+              <Link href={demoHref} className="btn-primary w-full text-center" onClick={closeAll} data-faro="cta_demo" data-faro-ubicacion="menu_movil">
                 {t.demo}
               </Link>
             </div>

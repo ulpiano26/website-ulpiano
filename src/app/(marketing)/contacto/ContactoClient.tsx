@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import ConsentCheckbox from "@/components/forms/ConsentCheckbox";
 import { localeFromPathname } from "@/lib/legal/consent-texts";
+import { faroEvent } from "@/lib/faro";
 
 function useReveal() {
   const ref = useRef<HTMLDivElement>(null);
@@ -267,6 +268,7 @@ export function ContactoClient() {
       });
       if (!res.ok) throw new Error(t.formError);
       setSubmitted(true);
+      faroEvent("contacto_enviado", { idioma: locale });
 
       dl.current()?.push({
         event: "contact_form_submitted",
