@@ -14,9 +14,35 @@ function readCookie(cookieHeader: string | null, name: string): string | undefin
   return match?.slice(name.length + 1);
 }
 
-function fieldsFromRecord(record: EvidenceRecord): { name: string; value: string }[] {
+type HubSpotField = { name: string; value: string };
+
+/**
+ * Optional extras (phone, lead origin, campaign) that only some forms send.
+ * They are kept apart from the core fields so a delivery can be retried without them
+ * if the HubSpot form does not define these properties yet (the lead must never be lost).
+ */
+function optionalFieldsFromRecord(record: EvidenceRecord): HubSpotField[] {
   const payload = record.payload;
-  const fields: { name: string; value: string }[] = [];
+  const extras: HubSpotField[] = [];
+  const push = (name: string, value: unknown) => {
+    if (typeof value === "string" && value.length > 0) extras.push({ name, value });
+  };
+
+  push("phone", payload.phone);
+  push("lead_origin", payload.origin_label);
+
+  if (typeof payload.origin_label === "string") {
+    push("utm_source", record.campaign.utm_source);
+    push("utm_medium", record.campaign.utm_medium);
+    push("utm_campaign", record.campaign.utm_campaign);
+  }
+
+  return extras;
+}
+
+function fieldsFromRecord(record: EvidenceRecord): HubSpotField[] {
+  const payload = record.payload;
+  const fields: HubSpotField[] = [];
   const push = (name: string, value: unknown) => {
     if (typeof value === "string" && value.length > 0) {
       fields.push({ name, value });
@@ -66,6 +92,7 @@ export async function submitToHubSpot(
     console.error({
       event: "LEAD_DELIVERY_UNCONFIGURED",
       form_id: record.form_id,
+      record,
       missing: [
         !portalId ? "HUBSPOT_PORTAL_ID" : null,
         !formGuid ? formEnv : null,
@@ -89,12 +116,16 @@ export async function submitToHubSpot(
         ]
       : [];
 
-  const body = {
-    fields: fieldsFromRecord(record),
+  const coreFields = fieldsFromRecord(record);
+  const optionalFields = optionalFieldsFromRecord(record);
+
+  const buildBody = (fields: HubSpotField[]) => ({
+    fields,
     context: {
       hutk,
       pageUri: record.source_url,
-      pageName: record.form_id,
+      pageName:
+        typeof record.payload.origin_slug === "string" ? record.payload.origin_slug : record.form_id,
       ipAddress: record.ip || undefined,
     },
     legalConsentOptions: {
@@ -104,13 +135,27 @@ export async function submitToHubSpot(
         communications,
       },
     },
-  };
+  });
+
+  const body = buildBody([...coreFields, ...optionalFields]);
 
   const url = `https://api.hsforms.com/submissions/v3/integration/submit/${portalId}/${formGuid}`;
 
   try {
     const first = await postOnce(url, body);
     if (first.ok) return "sent";
+
+    // HubSpot rejects the whole submission (400) when a field is not in the form:
+    // deliver the lead with the core fields only instead of losing it.
+    if (first.status === 400 && optionalFields.length > 0) {
+      console.error({
+        event: "LEAD_OPTIONAL_FIELDS_REJECTED",
+        form_id: record.form_id,
+        response: first.text,
+      });
+      const withoutExtras = await postOnce(url, buildBody(coreFields));
+      if (withoutExtras.ok) return "sent";
+    }
 
     await new Promise((r) => setTimeout(r, 400));
     const second = await postOnce(url, body);

@@ -3,6 +3,7 @@ import { validateEmail } from "@/lib/leads";
 import { DEMO_MESSAGE_MAX_LENGTH, isValidDemoPhone } from "@/lib/demo-request";
 import { buildEvidenceRecord, rejectIfNoConsent } from "@/lib/legal/evidence";
 import { deliverLead, undeliveredResponse } from "@/lib/leads/deliver";
+import { findLeadOrigin, withOriginCampaign } from "@/lib/leads/origins";
 
 export const runtime = "nodejs";
 export const preferredRegion = "fra1";
@@ -52,14 +53,38 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: "El comentario es demasiado largo" }, { status: 400 });
     }
 
+    const leadOrigin = findLeadOrigin(body.origin);
+    if (body.origin !== undefined && !leadOrigin) {
+      return NextResponse.json({ error: "Origen no válido" }, { status: 400 });
+    }
+
     const payload: Record<string, string> = {
       name: name.trim(),
       email: email.trim().toLowerCase(),
       company: company.trim(),
-      source: "demo-request",
+      source: leadOrigin ? leadOrigin.slug : "demo-request",
     };
     if (phone) payload.phone = phone;
     if (message) payload.message = message;
+
+    if (leadOrigin) {
+      // The origin always travels in the core fields too (message, page URL and page name),
+      // so the lead can be filtered even if the HubSpot form lacks the optional properties.
+      consent.sourceUrl = withOriginCampaign(
+        consent.sourceUrl || `https://ulpiano.es${leadOrigin.pagePath}`,
+        leadOrigin,
+      );
+      consent.campaign = {
+        utm_source: consent.campaign.utm_source || leadOrigin.utmSource,
+        utm_medium: consent.campaign.utm_medium || leadOrigin.utmMedium,
+        utm_campaign: consent.campaign.utm_campaign || leadOrigin.utmCampaign,
+      };
+      payload.origin_slug = leadOrigin.slug;
+      payload.origin_label = leadOrigin.label;
+      payload.message = message
+        ? `Origen: ${leadOrigin.label}${phone ? ` · Teléfono: ${phone}` : ""} · ${message}`
+        : `Origen: ${leadOrigin.label}${phone ? ` · Teléfono: ${phone}` : ""}`;
+    }
 
     const record = buildEvidenceRecord(request, consent, payload);
     const outcome = await deliverLead(record, request.headers.get("cookie"));

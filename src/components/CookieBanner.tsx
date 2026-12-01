@@ -218,6 +218,8 @@ export default function CookieBanner() {
   const pathname = usePathname() ?? "";
   const locale: BannerLocale = pathname === "/ca" || pathname.startsWith("/ca/") ? "ca" : "es";
   const t = COPY[locale];
+  // En /ifema (se abre desde el QR en el móvil) el banner va compacto para no tapar el formulario.
+  const compact = pathname === "/ifema" || pathname.startsWith("/ifema/");
 
   const [visible, setVisible] = useState(false);
   const [showModal, setShowModal] = useState(false);
@@ -284,15 +286,21 @@ export default function CookieBanner() {
     <>
       {visible && !showModal && (
         <div
-          className="fixed z-[9999] w-[calc(100%-48px)] max-w-[560px] left-1/2 bottom-6 -translate-x-1/2 rounded-[12px] bg-[#0d1117] border border-[rgba(255,255,255,0.10)] px-[24px] py-[20px] shadow-[0_8px_32px_rgba(0,0,0,0.4)]"
+          className={`fixed z-[9999] left-1/2 -translate-x-1/2 rounded-[12px] bg-[#0d1117] border border-[rgba(255,255,255,0.10)] shadow-[0_8px_32px_rgba(0,0,0,0.4)] ${
+            compact
+              ? "w-[calc(100%-24px)] max-w-[560px] bottom-3 px-[14px] py-[10px]"
+              : "w-[calc(100%-48px)] max-w-[560px] bottom-6 px-[24px] py-[20px]"
+          }`}
           role="region"
           aria-label={t.bannerAria}
         >
-          <div className="flex flex-col gap-4">
+          <div className={`flex flex-col ${compact ? "gap-2" : "gap-4"}`}>
             <div className="flex flex-col gap-1">
-              <p className="text-[15px] font-semibold text-white m-0">{t.bannerTitle}</p>
+              <p className={`font-semibold text-white m-0 ${compact ? "text-[13px]" : "text-[15px]"}`}>
+                {t.bannerTitle}
+              </p>
               <p className="text-[13px] text-[rgba(255,255,255,0.5)] m-0 leading-relaxed">
-                {t.bannerBody}{" "}
+                {compact ? null : <>{t.bannerBody} </>}
                 <Link
                   href={t.policyHref}
                   className="text-white underline underline-offset-2 hover:text-white/80 transition-colors"
@@ -301,7 +309,7 @@ export default function CookieBanner() {
                 </Link>
               </p>
             </div>
-            <div className="grid grid-cols-2 gap-2 sm:flex sm:items-center">
+            <div className={compact ? "grid grid-cols-3 gap-2" : "grid grid-cols-2 gap-2 sm:flex sm:items-center"}>
               <button
                 type="button"
                 onClick={rejectAll}
@@ -319,7 +327,9 @@ export default function CookieBanner() {
               <button
                 type="button"
                 onClick={acceptAll}
-                className="col-span-2 w-full rounded-[6px] bg-white px-[16px] py-[8px] text-[13px] font-semibold text-[#0a0a0a] transition-all hover:bg-white/90 sm:ml-auto sm:w-auto"
+                className={`w-full rounded-[6px] bg-white px-[16px] py-[8px] text-[13px] font-semibold text-[#0a0a0a] transition-all hover:bg-white/90 ${
+                  compact ? "" : "col-span-2 sm:ml-auto sm:w-auto"
+                }`}
               >
                 {t.accept}
               </button>
