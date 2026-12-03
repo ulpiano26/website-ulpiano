@@ -1,0 +1,42 @@
+# Ulpiano
+
+> Ulpiano es una plataforma web de gestión sucesoria para despachos de abogados, asesorías y notarías en España: árbol familiar, inventario con titularidades, escenarios sucesorios, legítimas, reparto, escritura de aceptación y el Impuesto de Sucesiones y Donaciones (ISD) con la ley vigente el día del fallecimiento o de la donación. También se puede usar desde Claude y ChatGPT con un conector MCP.
+
+## Qué hace
+
+- Derecho civil: herencias testadas e intestadas con Derecho civil catalán o Código civil común; legítimas, reparto y escritura de aceptación.
+- Inventario: bienes con su titularidad (gananciales, proindiviso, usufructo y nuda propiedad).
+- ISD: Cataluña, Comunidad de Madrid, Castilla-La Mancha y régimen estatal; reducciones, bonificaciones, ajuar doméstico, vivienda habitual, plazos con festivos y recargos.
+- Presentación: Cataluña (modelos 650, 651 y 660 ante la ATC); Castilla-La Mancha («Preparar en la Junta»: preparación, comprobación al céntimo, borrador en PDF y guía); Comunidad de Madrid (borrador en PDF y guía para la Oficina Virtual Tributaria, en desarrollo).
+- Lectura de documentos con IA (DNI, libro de familia, notas simples, testamentos): el despacho elige proveedor, Mistral (datos en la UE) u OpenAI.
+- Avisos de plazos y sanciones del ISD por correo, también en donaciones.
+- Portal del cliente, solicitudes de documentación, Google Calendar y Drive, HubSpot.
+- Los importes del impuesto y las legítimas los calculan los motores de Ulpiano, no un modelo de lenguaje.
+
+## Ulpiano en Claude y ChatGPT (MCP)
+
+- Conector MCP remoto: https://gateway.ulpiano.es/mcp (OAuth 2.1 con doble factor).
+- El despacho lo activa en el backoffice; cada miembro conecta su Claude o ChatGPT con su usuario y ve lo mismo que en Ulpiano según su rol.
+- Permite consultar y buscar expedientes (también dentro de los PDF), pedir resúmenes, ver el panel de plazos, calcular con los motores de Ulpiano (liquidación del ISD, legítimas, simulaciones), leer y subir documentos y, si el despacho lo permite, crear y editar con deshacer. Todo queda en el registro del despacho.
+- Más información: https://ulpiano.es/ia#claude
+
+## Páginas principales
+
+- [Inicio](https://ulpiano.es): qué es Ulpiano y cómo funciona
+- [Ulpiano IA y conector para Claude y ChatGPT](https://ulpiano.es/ia)
+- [Soluciones](https://ulpiano.es/soluciones)
+- [Fiscalidad sucesoria](https://ulpiano.es/soluciones/fiscalidad-sucesoria)
+- [Planificación sucesoria](https://ulpiano.es/soluciones/planificacion-sucesoria)
+- [Documentación sucesoria](https://ulpiano.es/soluciones/documentacion-sucesoria)
+- [Procesamiento documental](https://ulpiano.es/soluciones/procesamiento-documental)
+- [Modelos 650, 651, 652, 653 y 660](https://ulpiano.es/modelos)
+- [Para despachos](https://ulpiano.es/pensado-para/despachos)
+- [Para asesorías](https://ulpiano.es/pensado-para/asesorias)
+- [Para notarías](https://ulpiano.es/pensado-para/notarias)
+- [Precios](https://ulpiano.es/precios)
+- [Solicitar una demo](https://ulpiano.es/demo)
+
+## En catalán
+
+- [Inici](https://ulpiano.es/ca)
+- [Ulpiano IA](https://ulpiano.es/ca/ia)

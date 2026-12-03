@@ -47,7 +47,7 @@ const modules: Module[] = [
       "Extreu dades estructurades de testaments, certificats de defunció, darreres voluntats, escriptures i notes simples. Tu verifiques, Ulpiano no inventa.",
     Icon: FileSearch,
     bullets: [
-      "OCR + NLP entrenat amb documentació catalana i espanyola",
+      "El despatx tria proveïdor: Mistral, amb les dades a la UE, o OpenAI",
       "Dades mapejades directament a l'expedient",
       "Confiança per camp i enllaç al PDF original",
     ],
@@ -238,7 +238,7 @@ function ConsultPreview({ block }: { block: PreviewBlock }) {
       <div className="p-5 flex-1 flex flex-col justify-center gap-4">
         <div className="rounded-xl border border-white/10 bg-white/5 p-5 relative">
           <p className="text-[11px] font-bold uppercase tracking-[0.15em] text-white/40 mb-2">
-            Pregunta de l'advocat
+            Pregunta de l&apos;advocat
           </p>
           <p className="text-[15px] font-medium text-white/90">{block.question}</p>
         </div>
@@ -246,7 +246,7 @@ function ConsultPreview({ block }: { block: PreviewBlock }) {
           <div className="flex items-center gap-2 mb-2">
             <Sparkles size={14} className="text-emerald-400" />
             <p className="text-[11px] font-bold uppercase tracking-[0.15em] text-emerald-400">
-              Resposta d'Ulpiano IA
+              Resposta d&apos;Ulpiano IA
             </p>
           </div>
           <p className="text-[15px] leading-relaxed text-white">
@@ -320,7 +320,7 @@ function Preview({ block }: { block: PreviewBlock }) {
    MAIN CLIENT
    ============================================= */
 
-export default function IaClientCa() {
+export default function IaClientCa({ claudeSection }: { claudeSection?: React.ReactNode }) {
   const [activeId, setActiveId] = useState(modules[0].id);
   const active = modules.find((m) => m.id === activeId) ?? modules[0];
 
@@ -360,7 +360,18 @@ export default function IaClientCa() {
             </h1>
             
             <p className="text-lg md:text-xl leading-relaxed text-white/60 max-w-[700px] mx-auto">
-              Ulpiano IA s'aplica al que la intel·ligència artificial fa bé: llegir, redactar, consultar i validar. El càlcul de l'ISD i les llegítimes es resolen amb motors deterministes auditables. <strong className="text-white font-medium">Mai amb IA.</strong>
+              Ulpiano IA s&apos;aplica al que la intel·ligència artificial fa bé: llegir, redactar, consultar i validar. El càlcul de l&apos;ISD i les llegítimes es resolen amb motors deterministes auditables. <strong className="text-white font-medium">Mai amb IA.</strong>
+            </p>
+            <p className="mt-6">
+              <Link
+                href="#claude"
+                className="text-[15px] font-medium underline underline-offset-4"
+                style={{ color: "#95D5B2", textDecorationColor: "rgba(149,213,178,0.4)" }}
+                data-faro="cta_claude"
+                data-faro-ubicacion="ia_hero"
+              >
+                Ulpiano a Claude i ChatGPT
+              </Link>
             </p>
           </div>
 
@@ -448,10 +459,10 @@ export default function IaClientCa() {
               La frontera és clara
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold text-white leading-tight mb-6">
-              La IA mai calcula la quota de l'ISD
+              La IA mai calcula la quota de l&apos;ISD
             </h2>
             <p className="text-[17px] leading-relaxed text-white/60">
-              Tot allò que pugui acabar davant d'Hisenda, un jutge o un client, ho resol un motor determinista amb la norma citada i cada pas auditable. <strong className="text-white font-medium">Ulpiano IA acompanya; no decideix el que no ha de decidir.</strong>
+              Tot allò que pugui acabar davant d&apos;Hisenda, un jutge o un client, ho resol un motor determinista amb la norma citada i cada pas auditable. <strong className="text-white font-medium">Ulpiano IA acompanya; no decideix el que no ha de decidir.</strong>
             </p>
           </div>
 
@@ -463,10 +474,10 @@ export default function IaClientCa() {
                 Amb Ulpiano IA
               </div>
               <ul className="space-y-4 text-[15.5px] text-white/80 font-medium">
-                <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 flex-shrink-0" /> Lectura i extracció de documents de l'expedient</li>
+                <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 flex-shrink-0" /> Lectura i extracció de documents de l&apos;expedient</li>
                 <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 flex-shrink-0" /> Redacció assistida del quadern particional i escrits</li>
-                <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 flex-shrink-0" /> Consulta normativa amb citació literal d'articles</li>
-                <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 flex-shrink-0" /> Validació de coherència de l'expedient</li>
+                <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 flex-shrink-0" /> Consulta normativa amb citació literal d&apos;articles</li>
+                <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 flex-shrink-0" /> Validació de coherència de l&apos;expedient</li>
               </ul>
             </div>
             
@@ -477,8 +488,8 @@ export default function IaClientCa() {
                 Amb motor determinista
               </div>
               <ul className="space-y-4 text-[15.5px] text-white/80 font-medium">
-                <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-blue-400 mt-2 flex-shrink-0" /> Càlcul de llegítimes segons el CCCat</li>
-                <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-blue-400 mt-2 flex-shrink-0" /> Motor fiscal ISD (base, reduccions, bonificacions)</li>
+                <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-blue-400 mt-2 flex-shrink-0" /> Càlcul de llegítimes segons el CCCat i el Codi civil comú</li>
+                <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-blue-400 mt-2 flex-shrink-0" /> Motor fiscal de l&apos;ISD de Catalunya, Madrid, Castella-la Manxa i règim estatal</li>
                 <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-blue-400 mt-2 flex-shrink-0" /> Models tributaris 650, 651, 652, 653, 660</li>
                 <li className="flex items-start gap-3"><div className="w-1.5 h-1.5 rounded-full bg-blue-400 mt-2 flex-shrink-0" /> Escenaris successoris i simulacions</li>
               </ul>
@@ -486,6 +497,8 @@ export default function IaClientCa() {
           </div>
         </div>
       </section>
+
+      {claudeSection}
 
       {/* ═══ CTA ═══ */}
       <section className="py-24 relative">
@@ -496,7 +509,7 @@ export default function IaClientCa() {
                 Veu Ulpiano IA sobre un expedient real
               </h3>
               <p className="text-[17px] leading-relaxed text-white/60">
-                25 minuts. Portem un expedient successori i t'ensenyem on la IA ajuda i on el motor determinista pren el relleu. Sense compromís.
+                25 minuts. Portem un expedient successori i t&apos;ensenyem on la IA ajuda i on el motor determinista pren el relleu. Sense compromís.
               </p>
             </div>
             <Link

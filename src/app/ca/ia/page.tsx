@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import IaClientCa from "./IaClientCa";
+import IaClaudeSection from "@/features/ia-mcp/IaClaudeSection";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "Ulpiano IA a l'expedient successori",
+  title: "Ulpiano IA: documents, Claude i ChatGPT en herències",
   description:
-    "Lectura, redacció assistida i consulta normativa amb citació. L'ISD i les llegítimes es calculen amb motors deterministes auditables.",
+    "Lectura de documents amb IA europea o OpenAI i connector MCP per fer servir Ulpiano des de Claude i ChatGPT. L'ISD i les llegítimes, amb motors auditables.",
   alternates: {
     canonical: "https://ulpiano.es/ca/ia",
     languages: {
@@ -16,9 +17,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     images: [{ url: "https://ulpiano.es/opengraph-image", width: 1200, height: 630, alt: "Ulpiano" }],
-    title: "Ulpiano IA | Intel·ligència artificial aplicada a l'expedient",
+    title: "Ulpiano IA | Documents, Claude i ChatGPT a l'expedient successori",
     description:
-      "IA on aporta valor. Motor determinista on l'error no es perdona.",
+      "Lectura de documents amb IA i connector MCP per consultar Ulpiano des de Claude i ChatGPT. Els càlculs, amb els motors d'Ulpiano.",
     url: "https://ulpiano.es/ca/ia",
     siteName: "Ulpiano",
     locale: "ca_ES",
@@ -35,7 +36,7 @@ export default function IaPageCa() {
           { name: "Ulpiano IA", href: "/ca/ia" },
         ]}
       />
-      <IaClientCa />
+      <IaClientCa claudeSection={<IaClaudeSection locale="ca" />} />
     </>
   );
 }

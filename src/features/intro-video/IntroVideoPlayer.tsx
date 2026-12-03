@@ -44,7 +44,6 @@ export default function IntroVideoPlayer({ content }: IntroVideoPlayerProps) {
               type="button"
               onClick={playWithSound}
               className="group absolute inset-0 flex cursor-pointer items-end justify-start p-4 focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-green-light md:p-6"
-              aria-label={`${content.soundLabel} (${content.durationLabel})`}
             >
               <span className="flex items-center gap-2.5 rounded-full bg-night/85 py-2 pl-3 pr-4 text-[13px] font-medium text-white shadow-[0_8px_24px_rgba(15,31,61,0.25)] backdrop-blur-md transition-transform duration-300 group-hover:scale-105 md:text-sm">
                 <span className="relative flex h-7 w-7 items-center justify-center rounded-full bg-ulpiano-green">
@@ -54,7 +53,7 @@ export default function IntroVideoPlayer({ content }: IntroVideoPlayerProps) {
                   />
                   <Volume2 className="relative h-4 w-4" strokeWidth={2.25} aria-hidden />
                 </span>
-                {content.soundLabel}
+                {content.soundLabel}{" "}
                 <span className="font-mono text-white/60">{content.durationLabel}</span>
               </span>
             </button>

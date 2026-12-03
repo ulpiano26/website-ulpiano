@@ -1,0 +1,45 @@
+/* Sección «Ulpiano en Claude y ChatGPT (MCP)» de /ia. Se apoya en los estilos .hm- de la home. */
+
+.hm-mcp__steps {
+  margin-top: 12px;
+  padding-left: 22px;
+  list-style: decimal;
+  display: grid;
+  gap: 8px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.82);
+}
+.hm-mcp__steps li::marker { color: #74C69D; font-weight: 600; }
+
+.hm-mcp__subtitle { margin-top: 72px; }
+
+.hm-mcp__tools {
+  margin-top: 24px;
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 640px) { .hm-mcp__tools { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .hm-mcp__tools { grid-template-columns: repeat(3, 1fr); } }
+
+.hm-mcp__tool {
+  padding: 22px 24px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+}
+.hm-mcp__tool h4 {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--white);
+}
+.hm-mcp__tool p {
+  margin-top: 6px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.hm-mcp__limits { margin-top: 20px; }
+@media (min-width: 1024px) { .hm-mcp__limits { grid-template-columns: 1fr 1fr; column-gap: 48px; } }

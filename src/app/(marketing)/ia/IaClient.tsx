@@ -46,7 +46,7 @@ const modules: Module[] = [
       "Extrae datos estructurados de testamentos, certificados de defunción, últimas voluntades, escrituras y notas simples. Tú verificas, Ulpiano no inventa.",
     Icon: FileSearch,
     bullets: [
-      "OCR + NLP entrenado con documentación española",
+      "El despacho elige proveedor: Mistral, con los datos en la UE, u OpenAI",
       "Datos mapeados directamente al expediente",
       "Confianza por campo y enlace al PDF original",
     ],
@@ -161,8 +161,8 @@ const iaItems = [
 ];
 
 const deterministicItems = [
-  "Cálculo de legítimas según el CCCat",
-  "Motor fiscal ISD (base, reducciones, bonificaciones)",
+  "Cálculo de legítimas según el CCCat y el Código civil común",
+  "Motor fiscal del ISD de Cataluña, Madrid, Castilla-La Mancha y régimen estatal",
   "Modelos tributarios 650, 651, 652, 653, 660",
   "Escenarios sucesorios y simulaciones",
 ];
@@ -463,7 +463,7 @@ function CompareCard({
    MAIN CLIENT
    ============================================= */
 
-export default function IaClient() {
+export default function IaClient({ claudeSection }: { claudeSection?: React.ReactNode }) {
   const [activeId, setActiveId] = useState(modules[0].id);
   const active = modules.find((module) => module.id === activeId) ?? modules[0];
 
@@ -556,6 +556,15 @@ export default function IaClient() {
                 >
                   Reserva tu demo
                 </Link>
+                <Link
+                  href="#claude"
+                  className="text-[15px] font-medium underline underline-offset-4"
+                  style={{ color: "#95D5B2", textDecorationColor: "rgba(149,213,178,0.4)" }}
+                  data-faro="cta_claude"
+                  data-faro-ubicacion="ia_hero"
+                >
+                  Ulpiano en Claude y ChatGPT
+                </Link>
               </div>
             </div>
 
@@ -627,6 +636,8 @@ export default function IaClient() {
           </div>
         </div>
       </section>
+
+      {claudeSection}
 
       <section className="cta-final">
         <div className="cta-final__orb" aria-hidden="true" />

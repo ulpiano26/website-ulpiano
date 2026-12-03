@@ -1,18 +1,13 @@
 import type { Metadata } from "next";
-import Hero from './_components/Hero'
-import Outputs from './_components/Outputs'
-import ParaQuien from './_components/ParaQuien'
-import ComoFunciona from './_components/ComoFunciona'
-import Testimonio from './_components/Testimonio'
-import CtaFinal from './_components/CtaFinal'
-import ScrollRevealInit from './_components/ScrollRevealInit'
-import IntroVideoSection from '@/features/intro-video/IntroVideoSection'
-import { introVideoContentEs } from '@/features/intro-video/content'
+import HomePage from "@/features/home/HomePage";
+
+const DESCRIPTION =
+  "Para despachos, asesorías y notarías: árbol, inventario, legítimas, reparto e ISD de Cataluña, Madrid, Castilla-La Mancha y estatal. También desde Claude.";
 
 export const metadata: Metadata = {
-  title: "Plataforma Integral de Gestión Sucesoria",
-  description:
-    "De inventario a cuaderno particional: Ulpiano estructura, valida y documenta el proceso sucesorio para abogados, asesores y notarías.",
+  // absolute: en la raíz la plantilla «%s | Ulpiano» del layout no se aplica (el título salía sin marca).
+  title: { absolute: "Plataforma Integral de Gestión Sucesoria | Ulpiano" },
+  description: DESCRIPTION,
   alternates: {
     canonical: "https://ulpiano.es",
     languages: {
@@ -23,22 +18,12 @@ export const metadata: Metadata = {
   },
   openGraph: {
     url: "https://ulpiano.es",
+    title: "Ulpiano | Plataforma Integral de Gestión Sucesoria",
+    description: DESCRIPTION,
     images: [{ url: "https://ulpiano.es/opengraph-image", width: 1200, height: 630, alt: "Ulpiano" }],
   },
-
 };
 
-export default function HomePage() {
-  return (
-    <>
-      <ScrollRevealInit />
-      <Hero />
-      <IntroVideoSection content={introVideoContentEs} />
-      <Outputs />
-      <ParaQuien />
-      <ComoFunciona />
-      <Testimonio />
-      <CtaFinal />
-    </>
-  )
+export default function Page() {
+  return <HomePage locale="es" />;
 }

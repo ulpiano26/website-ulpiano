@@ -116,12 +116,15 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
   overflow-x: hidden;
+  /* clip recorta igual pero no convierte html/body en contenedor de scroll: así funciona position: sticky (home, «Cómo funciona»). */
+  overflow-x: clip;
 }
 
 body {
   font-family: var(--font-body);
   line-height: 1.7;
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Scrollbar */
