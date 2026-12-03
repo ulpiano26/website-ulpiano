@@ -14,7 +14,7 @@
     "ai-seo": {
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github",
-      "computedHash": "0bda4a0839dbb8ecb19b40707299c2558ddc7b63164d1d8008209ce6d03772b7"
+      "computedHash": "86799296a90fd2beb00ce581a8d7663c406e5b1fa22cb571df4dd3f591563fd2"
     },
     "analytics-tracking": {
       "source": "coreyhaines31/marketingskills",
@@ -159,7 +159,7 @@
     "programmatic-seo": {
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github",
-      "computedHash": "40b8fe29a6c9cb0606e6fa77aff227cf275e3808adf66e5ef69e02dcf60a7303"
+      "computedHash": "2041f9bae0ac8dc1775f5f171a2375b5fcfe96d38671113c08ccb6388a9df2f2"
     },
     "referral-program": {
       "source": "coreyhaines31/marketingskills",
@@ -176,15 +176,15 @@
       "sourceType": "github",
       "computedHash": "7447155639ac2677bc23ef826b079bbf8e415ec35900f6a3c7b25c33e6ad856a"
     },
-    "schema-markup": {
+    "schema": {
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github",
-      "computedHash": "6319ded25235292939050de1c51a98c6633d79f793396506eda2fa8265343758"
+      "computedHash": "95081d4f6ee87b65bca387ad4698ba5c45d728fcd94d05dd7a4a7be5ae91f2c7"
     },
     "seo-audit": {
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github",
-      "computedHash": "1eef04180a5278a6869fab117c75fa2acf512bfda0a4b16569409b88b7bcb343"
+      "computedHash": "fdbec18cacc15c0e04da5feeb7ac2bf18fb8934122984ae1cf1d1b43ec72a4fe"
     },
     "signup-flow-cro": {
       "source": "coreyhaines31/marketingskills",
@@ -194,7 +194,7 @@
     "site-architecture": {
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github",
-      "computedHash": "4cdfd1ba49925184462a7524586a5ec0b127668498e7bf2972ef0d4c112e9585"
+      "computedHash": "f68a93a4eec64c8abc02285ccd8894a8cceb8b8022522f1441881447c16036eb"
     },
     "social-content": {
       "source": "coreyhaines31/marketingskills",
