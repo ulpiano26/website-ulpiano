@@ -62,7 +62,10 @@ export default function IaClaudeSection({ locale }: { locale: Locale }) {
                 </p>
               </div>
               <div className="hm-claude__links">
-                <Link href={c.demoHref} className="btn-primary" data-faro="cta_demo" data-faro-ubicacion="ia_claude">
+                <Link href={c.guideHref} className="btn-primary" data-faro="guia_conectar_claude" data-faro-ubicacion="ia_claude">
+                  {c.guideCta}
+                </Link>
+                <Link href={c.demoHref} className="hm-btn-outline" data-faro="cta_demo" data-faro-ubicacion="ia_claude">
                   {c.cta}
                 </Link>
               </div>

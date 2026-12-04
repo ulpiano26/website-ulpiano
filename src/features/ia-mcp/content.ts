@@ -19,6 +19,8 @@ export type IaMcpContent = {
   faq: { q: string; a: string }[];
   cta: string;
   demoHref: string;
+  guideCta: string;
+  guideHref: string;
 };
 
 const es: IaMcpContent = {
@@ -77,6 +79,8 @@ const es: IaMcpContent = {
   ],
   cta: "Pide una demo del conector",
   demoHref: "/demo",
+  guideCta: "Guía paso a paso para conectarlo",
+  guideHref: "/ia/conectar-claude",
 };
 
 const ca: IaMcpContent = {
@@ -135,6 +139,8 @@ const ca: IaMcpContent = {
   ],
   cta: "Demana una demo del connector",
   demoHref: "/ca/demo",
+  guideCta: "Guia pas a pas per connectar-lo",
+  guideHref: "/ca/ia/connectar-claude",
 };
 
 export const iaMcpContent: Record<Locale, IaMcpContent> = { es, ca };

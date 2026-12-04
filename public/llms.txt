@@ -17,6 +17,7 @@
 
 - Conector MCP remoto: https://gateway.ulpiano.es/mcp (OAuth 2.1 con doble factor).
 - El despacho lo activa en el backoffice; cada miembro conecta su Claude o ChatGPT con su usuario y ve lo mismo que en Ulpiano según su rol.
+- Guía paso a paso con capturas: https://ulpiano.es/ia/conectar-claude (en catalán: https://ulpiano.es/ca/ia/connectar-claude).
 - Permite consultar y buscar expedientes (también dentro de los PDF), pedir resúmenes, ver el panel de plazos, calcular con los motores de Ulpiano (liquidación del ISD, legítimas, simulaciones), leer y subir documentos y, si el despacho lo permite, crear y editar con deshacer. Todo queda en el registro del despacho.
 - Más información: https://ulpiano.es/ia#claude
 
