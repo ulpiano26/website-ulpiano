@@ -114,6 +114,7 @@ export const esToCaMap: Record<string, string> = {
   "/pensado-para/aseguradoras": "/ca/pensat-per/asseguradores",
   "/ia": "/ca/ia",
   "/ia/conectar-claude": "/ca/ia/connectar-claude",
+  "/guia/escenarios-sucesorios": "/ca/guia/escenaris-successoris",
   "/demo": "/ca/demo",
   "/contacto": "/ca/contacte",
   "/precios": "/ca/preus",

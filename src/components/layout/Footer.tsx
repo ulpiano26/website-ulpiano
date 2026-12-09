@@ -40,6 +40,7 @@ const columnsEs = [
     header: "Recursos",
     links: [
       { label: "Blog", href: "/recursos/blog" },
+      { label: "Guía de escenarios sucesorios", href: "/guia/escenarios-sucesorios" },
       { label: "Checklist del expediente", href: "/recursos/checklist-expediente-sucesorio" },
       { label: "La legítima catalana", href: "/recursos/blog/la-legitima-catalana" },
       { label: "Gestión de herencias", href: "/recursos/blog/gestion-herencias-despacho" },
@@ -105,6 +106,7 @@ const columnsCa = [
     header: "Recursos",
     links: [
       { label: "Blog", href: "/ca/recursos/blog" },
+      { label: "Guia d'escenaris successoris", href: "/ca/guia/escenaris-successoris" },
       { label: "Checklist de l'expedient", href: "/ca/recursos/checklist-expedient-successori" },
       { label: "La llegítima catalana", href: "/ca/recursos/blog/la-legitima-catalana" },
       { label: "Gestió d'herències", href: "/ca/recursos/blog/gestio-herencies-despatx" },

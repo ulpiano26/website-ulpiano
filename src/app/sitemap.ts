@@ -14,6 +14,7 @@ const pairs: Array<{ es: string; ca: string; priority: number; freq: "weekly" | 
   { es: "/precios",                                       ca: "/ca/preus",                                        priority: 0.9, freq: "monthly" },
   { es: "/ia",                                            ca: "/ca/ia",                                           priority: 0.8, freq: "monthly" },
   { es: "/ia/conectar-claude",                            ca: "/ca/ia/connectar-claude",                          priority: 0.7, freq: "monthly" },
+  { es: "/guia/escenarios-sucesorios",                    ca: "/ca/guia/escenaris-successoris",                   priority: 0.8, freq: "monthly" },
   { es: "/pensado-para/despachos",                        ca: "/ca/pensat-per/despatxos",                         priority: 0.8, freq: "monthly" },
   { es: "/pensado-para/notarias",                         ca: "/ca/pensat-per/notaries",                          priority: 0.8, freq: "monthly" },
   { es: "/pensado-para/asesorias",                        ca: "/ca/pensat-per/assessories",                       priority: 0.8, freq: "monthly" },
