@@ -7,7 +7,7 @@ import { FiscalitatClientCa } from "./FiscalitatClientCa";
 export const metadata: Metadata = {
   title: "Fiscalitat successòria i models ISD",
   description:
-    "Autoliquidació dels models 650, 651, 652, 653 i 660 amb normativa estatal i autonòmica. ISD calculat dins de l'expedient.",
+    "Càlcul de l’ISD a Catalunya, Madrid, Castella-la Manxa, Andalusia i règim estatal. Consulta quins documents es preparen a cada territori.",
   alternates: {
     canonical: "https://ulpiano.es/ca/solucions/fiscalitat-successoria",
     languages: {

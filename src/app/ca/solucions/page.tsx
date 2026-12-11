@@ -3,7 +3,7 @@ import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "Solucions de gestió successòria",
+  title: "Programari de gestió d’herències i donacions",
   description:
     "Totes les solucions d'Ulpiano: planificació successòria, fiscalitat automatitzada, documentació i processament documental per a advocats, assessors i notaries.",
   alternates: {
@@ -31,7 +31,7 @@ const solucions = [
   {
     href: "/ca/solucions/fiscalitat-successoria",
     title: "Fiscalitat Successòria",
-    desc: "Autoliquidació automatitzada dels Models 650, 651, 652, 653 i 660 amb normativa estatal i autonòmica actualitzada.",
+    desc: "Càlcul de l’ISD i preparació de models segons la cobertura de cada territori.",
     tag: "ISD · ATC · Models fiscals",
   },
   {
@@ -78,10 +78,10 @@ export default function SolucionsHubPage() {
             SOLUCIONS
           </div>
           <h1 className="h1" style={{ color: "var(--white)", maxWidth: 720, marginBottom: "var(--space-6)" }}>
-            Solucions per a la gestió successòria professional
+            Programari de gestió d’herències i donacions
           </h1>
           <p className="body-lg" style={{ color: "rgba(255,255,255,0.75)", maxWidth: 640 }}>
-            Ulpiano cobreix cada etapa del procés successori: des de l'inventari patrimonial fins a la documentació final, passant per la fiscalitat i el processament digital. Totes les solucions dins d'una mateixa plataforma, sense salts entre sistemes.
+            Centralitza els expedients d’herències i donacions del teu despatx, assessoria o notaria. Organitza l’inventari, compara escenaris de repartiment, calcula l’ISD i prepara la documentació a partir de les dades de l’expedient.
           </p>
         </div>
       </section>

@@ -1,3 +1,4 @@
+import { ModelTerritory } from "@/features/fiscalidad/andalusia";
 import type { Metadata } from "next";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
@@ -165,6 +166,8 @@ export default function Model650CaPage() {
           </div>
         </div>
       </section>
+
+      <ModelTerritory locale="ca" />
 
       {/* ── QUÉ ES (SSR) ── */}
       <section style={{ background:"var(--white)", padding:"var(--space-20) 0" }}>

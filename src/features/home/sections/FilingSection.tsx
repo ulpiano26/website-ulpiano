@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { HomeContent } from "../content";
 import { DeadlineTimelineLazy as DeadlineTimeline } from "../visuals/lazy";
 
@@ -21,6 +22,7 @@ export default function FilingSection({ content }: { content: HomeContent }) {
                 {r.status ? <span className="hm-status">{r.status}</span> : null}
               </div>
               <p>{r.body}</p>
+              {r.href && <Link href={r.href} className="underline">{r.name === "Andalucía" ? "Guía fiscal de Andalucía" : "Guia fiscal d’Andalusia"}</Link>}
             </article>
           ))}
         </div>

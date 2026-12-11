@@ -6,7 +6,7 @@ import { CrossLink } from "@/components/CrossLink";
 export const metadata: Metadata = {
   title: "Fiscalidad sucesoria y modelos ISD",
   description:
-    "Autoliquidación de los modelos 650, 651, 652, 653 y 660 con normativa estatal y autonómica. ISD calculado dentro del expediente.",
+    "Cálculo del ISD en Cataluña, Madrid, Castilla-La Mancha, Andalucía y régimen estatal. Consulta qué documentos se preparan en cada territorio.",
   alternates: {
     canonical: "https://ulpiano.es/soluciones/fiscalidad-sucesoria",
     languages: {

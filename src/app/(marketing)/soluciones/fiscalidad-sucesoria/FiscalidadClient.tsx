@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import TaxCoverage from "@/features/fiscalidad/TaxCoverage";
 import {
   Calculator,
   Brain,
@@ -98,7 +99,7 @@ const comparisonRows = [
   },
   {
     before: "Rellenas modelos 650, 660 y 651 en formularios PDF",
-    after: "Los modelos se autocompletan desde los datos del expediente",
+    after: "En Cataluña, los modelos 650, 651 y 660 se preparan con los datos del expediente",
   },
   {
     before: "Recalculas si cambia el reparto o la valoración",
@@ -106,11 +107,11 @@ const comparisonRows = [
   },
   {
     before: "Consultas la normativa autonómica para cada Comunidad",
-    after: "La plataforma se adapta a la CA del causante automáticamente",
+    after: "Cálculo con la normativa aplicable dentro de la cobertura indicada",
   },
   {
     before: "Un error de transcripción puede derivar en sanción",
-    after: "Dato único propagado a todos los modelos — sin errores de transcripción",
+    after: "Los documentos disponibles reutilizan los datos del expediente",
   },
 ];
 
@@ -177,7 +178,7 @@ export function FiscalidadClient() {
                 Calcula y liquida impuestos sucesorios <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-emerald-600">sin complicaciones</span>.
               </h1>
               <p className="text-lg leading-relaxed text-white/60 max-w-[500px] reveal" style={{ animationDelay: '200ms' }}>
-                Olvídate del papeleo y las sorpresas con Hacienda. La autoliquidación de modelos clave se realiza de manera automatizada, adaptándose a la normativa estatal y autonómica.
+                Calcula el ISD con la normativa aplicable y consulta qué documentos prepara Ulpiano en cada territorio.
               </p>
               
               <div className="flex flex-wrap gap-4 mt-10 reveal" style={{ animationDelay: '300ms' }}>
@@ -253,6 +254,8 @@ export function FiscalidadClient() {
       </section>
 
       {/* ═══ EL PROBLEMA ═══ */}
+      <TaxCoverage locale="es" />
+
       <section className="py-24 bg-slate-50 border-b border-slate-200">
         <div className="container max-w-[720px]">
           <div className="reveal text-center">
@@ -374,10 +377,10 @@ export function FiscalidadClient() {
         <div className="container">
           <div className="reveal text-center max-w-[700px] mx-auto mb-16">
             <span className="text-emerald-400 font-bold tracking-wider text-xs uppercase mb-3 block">
-              Cobertura total
+              Guía de modelos
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-white leading-tight">
-              Todos los modelos que necesitas, en un solo lugar
+              Modelos del Impuesto sobre Sucesiones y Donaciones
             </h2>
           </div>
 
@@ -448,9 +451,9 @@ export function FiscalidadClient() {
               <TabPanel
                 claim="La seguridad de liquidar cientos de expedientes sin fallos formales."
                 checks={[
-                  "Cálculo automatizado de cuotas según la CA del causante",
-                  "Aplicación garantizada de bonificaciones procedentes",
-                  "Generación de lotes para presentaciones telemáticas",
+                  "Cálculo de cuotas según la normativa aplicable",
+                  "Desglose de reducciones y bonificaciones",
+                  "Preparación de los modelos 650, 651 y 660 de Cataluña",
                 ]}
                 mockupLabel="Vista Asesoría"
               />
@@ -461,7 +464,7 @@ export function FiscalidadClient() {
                 checks={[
                   "Visualización clara del impacto fiscal del cuaderno particional",
                   "Argumentos numéricos para aconsejar a los herederos",
-                  "Autoliquidaciones listas para entregar al cliente",
+                  "Desglose del cálculo para revisar con el cliente",
                 ]}
                 mockupLabel="Vista Abogado"
               />
@@ -470,7 +473,7 @@ export function FiscalidadClient() {
               <TabPanel
                 claim="Reduce tiempos de tramitación y aumenta tu margen por expediente."
                 checks={[
-                  "Plantillas y modelos pre-rellenados sin duplicar datos",
+                  "Reutilización de los datos en los modelos disponibles",
                   "Control de plazos de presentación de los modelos 650",
                   "Interfaz intuitiva que no requiere ser un experto tributario",
                 ]}
@@ -518,7 +521,7 @@ export function FiscalidadClient() {
             Automatiza la fiscalidad sucesoria hoy
           </h2>
           <p className="text-lg text-white/60 mb-10">
-            Descubre cómo Ulpiano elimina los errores de cálculo, aplica la normativa correcta y genera los modelos oficiales al instante.
+            En la demo puedes ver el cálculo del ISD y la preparación de documentos disponible para tu expediente.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link href="/demo" className="btn-primary px-8 py-3.5 shadow-[0_0_20px_rgba(45,106,79,0.4)]">

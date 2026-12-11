@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import HomePage from "@/features/home/HomePage";
 
 const DESCRIPTION =
-  "Para despachos, asesorías y notarías: árbol, inventario, legítimas, reparto e ISD de Cataluña, Madrid, Castilla-La Mancha y estatal. También desde Claude.";
+  "Para despachos, asesorías y notarías: árbol, inventario, legítimas, reparto e ISD de Cataluña, Madrid, Castilla-La Mancha, Andalucía y régimen estatal. También desde Claude.";
 
 export const metadata: Metadata = {
   // absolute: en la raíz la plantilla «%s | Ulpiano» del layout no se aplica (el título salía sin marca).

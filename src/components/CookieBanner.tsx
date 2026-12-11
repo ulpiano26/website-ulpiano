@@ -111,7 +111,7 @@ const COPY = {
 
 /* ─── Cookie helpers ─── */
 
-function readConsent(): ConsentState | null {
+export function readConsent(): ConsentState | null {
   try {
     const raw = document.cookie
       .split("; ")

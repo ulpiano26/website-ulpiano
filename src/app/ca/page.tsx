@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import HomePage from "@/features/home/HomePage";
 
 const DESCRIPTION =
-  "Per a despatxos, assessories i notaries: arbre, inventari, llegítimes, repartiment i ISD de Catalunya, Madrid, Castella-la Manxa i estatal. També des de Claude.";
+  "Per a despatxos, assessories i notaries: arbre, inventari, llegítimes, repartiment i ISD de Catalunya, Madrid, Castella-la Manxa, Andalusia i règim estatal. També des de Claude.";
 
 export const metadata: Metadata = {
   title: "Plataforma Integral de Gestió Successòria",

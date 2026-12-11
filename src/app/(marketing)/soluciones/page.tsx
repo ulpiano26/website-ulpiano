@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Soluciones de gestión sucesoria",
+  title: "Software de gestión de herencias y donaciones",
   description:
     "Todas las soluciones de Ulpiano: planificación sucesoria, fiscalidad automatizada, documentación y procesamiento documental para abogados, asesores y notarías.",
   alternates: {
@@ -30,7 +30,7 @@ const soluciones = [
   {
     href: "/soluciones/fiscalidad-sucesoria",
     title: "Fiscalidad Sucesoria",
-    desc: "Autoliquidación automatizada de los Modelos 650, 651, 652, 653 y 660 con normativa estatal y autonómica actualizada.",
+    desc: "Cálculo del ISD y preparación de modelos según la cobertura de cada territorio.",
     tag: "ISD · ATC · Modelos fiscales",
   },
   {
@@ -63,12 +63,10 @@ export default function SolucionesPage() {
             SOLUCIONES
           </div>
           <h1 className="h1" style={{ color: "var(--ink)" }}>
-            Soluciones para la gestión sucesoria profesional
+            Software de gestión de herencias y donaciones
           </h1>
           <p className="body-lg" style={{ color: "var(--slate)", marginTop: "var(--space-6)" }}>
-            Ulpiano cubre todo el proceso sucesorio: desde el inventario patrimonial
-            hasta la generación del cuaderno particional, pasando por la fiscalidad
-            automatizada y el procesamiento inteligente de documentos.
+            Centraliza los expedientes de herencias y donaciones de tu despacho, asesoría o notaría. Organiza el inventario, compara escenarios de reparto, calcula el ISD y prepara la documentación desde los datos del expediente.
           </p>
         </div>
 

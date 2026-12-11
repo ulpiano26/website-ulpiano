@@ -1,5 +1,6 @@
 "use client";
 
+import { readConsent } from "@/components/CookieBanner";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -485,15 +486,10 @@ export function DemoClient() {
       if (result.status === "success") {
         resetForm();
         setSubmitted(true);
-        // No personal data (name, email, company) goes to analytics.
-        pushDataLayerEvent({ event: "demo_form_submitted" });
+        if (readConsent()?.analytics === true) {
+          pushDataLayerEvent({ event: "generate_lead", lead_type: "demo" });
+        }
         faroEvent("solicitar_demo", { idioma: locale });
-        pushDataLayerEvent({
-          event: "generate_lead",
-          lead_type: "demo",
-          currency: "EUR",
-          value: 150,
-        });
         return;
       }
 

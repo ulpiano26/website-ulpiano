@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import TaxCoverage from "@/features/fiscalidad/TaxCoverage";
 import {
   Calculator,
   Brain,
@@ -98,7 +99,7 @@ const comparisonRows = [
   },
   {
     before: "Emplenes models 650, 660 i 651 en formularis PDF",
-    after: "Els models s'autocompleten des de les dades de l'expedient",
+    after: "A Catalunya, els models 650, 651 i 660 es preparen amb les dades de l’expedient",
   },
   {
     before: "Recalcules si canvia el repartiment o la valoració",
@@ -106,11 +107,11 @@ const comparisonRows = [
   },
   {
     before: "Consultes la normativa autonòmica per a cada Comunitat",
-    after: "La plataforma s'adapta a la CA del causant automàticament",
+    after: "Càlcul amb la normativa aplicable dins de la cobertura indicada",
   },
   {
     before: "Un error de transcripció pot derivar en sanció",
-    after: "Dada única propagada a tots els models — sense errors de transcripció",
+    after: "Els documents disponibles reutilitzen les dades de l’expedient",
   },
 ];
 
@@ -177,7 +178,7 @@ export function FiscalitatClientCa() {
                 Calcula i liquida impostos successoris <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-emerald-600">sense complicacions</span>.
               </h1>
               <p className="text-lg leading-relaxed text-white/60 max-w-[500px] reveal" style={{ animationDelay: '200ms' }}>
-                Oblida't de la paperassa i les sorpreses amb Hisenda. L'autoliquidació de models clau es realitza de manera automatitzada, adaptant-se a la normativa estatal i autonòmica.
+                Calcula l’ISD amb la normativa aplicable i consulta quins documents prepara Ulpiano a cada territori.
               </p>
               
               <div className="flex flex-wrap gap-4 mt-10 reveal" style={{ animationDelay: '300ms' }}>
@@ -253,6 +254,8 @@ export function FiscalitatClientCa() {
       </section>
 
       {/* ═══ EL PROBLEMA ═══ */}
+      <TaxCoverage locale="ca" />
+
       <section className="py-24 bg-slate-50 border-b border-slate-200">
         <div className="container max-w-[720px]">
           <div className="reveal text-center">
@@ -374,10 +377,10 @@ export function FiscalitatClientCa() {
         <div className="container">
           <div className="reveal text-center max-w-[700px] mx-auto mb-16">
             <span className="text-emerald-400 font-bold tracking-wider text-xs uppercase mb-3 block">
-              Cobertura total
+              Guia de models
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-white leading-tight">
-              Tots els models que necessites, en un sol lloc
+              Models de l’Impost sobre Successions i Donacions
             </h2>
           </div>
 
@@ -448,9 +451,9 @@ export function FiscalitatClientCa() {
               <TabPanel
                 claim="La seguretat de liquidar centenars d'expedients sense errors formals."
                 checks={[
-                  "Càlcul automatitzat de quotes segons la CA del causant",
-                  "Aplicació garantida de bonificacions procedents",
-                  "Generació de lots per a presentacions telemàtiques",
+                  "Càlcul de quotes segons la normativa aplicable",
+                  "Desglossament de reduccions i bonificacions",
+                  "Preparació dels models 650, 651 i 660 de Catalunya",
                 ]}
                 mockupLabel="Vista Assessoria"
               />
@@ -461,7 +464,7 @@ export function FiscalitatClientCa() {
                 checks={[
                   "Visualització clara de l'impacte fiscal del quadern particional",
                   "Arguments numèrics per aconsellar als hereus",
-                  "Autoliquidacions llestes per entregar al client",
+                  "Desglossament del càlcul per revisar amb el client",
                 ]}
                 mockupLabel="Vista Advocat"
               />
@@ -470,7 +473,7 @@ export function FiscalitatClientCa() {
               <TabPanel
                 claim="Redueix temps de tramitació i augmenta el teu marge per expedient."
                 checks={[
-                  "Plantilles i models pre-omplerts sense duplicar dades",
+                  "Reutilització de les dades en els models disponibles",
                   "Control de terminis de presentació dels models 650",
                   "Interfície intuïtiva que no requereix ser un expert tributari",
                 ]}
@@ -518,7 +521,7 @@ export function FiscalitatClientCa() {
             Automatitza la fiscalitat successòria avui
           </h2>
           <p className="text-lg text-white/60 mb-10">
-            Descobreix com Ulpiano elimina els errors de càlcul, aplica la normativa correcta i genera els models oficials a l'instant.
+            A la demo pots veure el càlcul de l’ISD i la preparació de documents disponible per al teu expedient.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link href="/ca/demo" className="btn-primary px-8 py-3.5 shadow-[0_0_20px_rgba(45,106,79,0.4)]">

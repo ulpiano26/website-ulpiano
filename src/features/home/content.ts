@@ -1,3 +1,4 @@
+import { andalusiaGuidePath } from "@/features/fiscalidad/andalusia";
 /**
  * Contenido de la home (ES y CA). Mismo contenido en los dos idiomas.
  * Solo lo que existe hoy en el producto (ver BRIEF de la tarea landing-rediseno, 02-12-2026):
@@ -82,7 +83,7 @@ export type HomeContent = {
   filing: {
     title: string;
     lead: string;
-    regions: { name: string; body: string; status?: string }[];
+    regions: { name: string; body: string; status?: string; href?: string }[];
     alertsTitle: string;
     alertsBody: string;
     timeline: { label: string; detail: string }[];
@@ -155,7 +156,7 @@ const es: HomeContent = {
     ctaSecondary: "Ver cómo funciona",
     claudeLink: "Ulpiano dentro de Claude y ChatGPT",
     facts: [
-      "ISD de Cataluña, Madrid, Castilla-La Mancha y régimen estatal",
+      "ISD de Cataluña, Madrid, Castilla-La Mancha, Andalucía y régimen estatal",
       "Derecho civil catalán y Código civil común",
       "Lectura de documentos con IA europea u OpenAI",
     ],
@@ -288,7 +289,8 @@ const es: HomeContent = {
       { name: "Cataluña", body: "Sucesiones y donaciones con la normativa catalana de cada año." },
       { name: "Comunidad de Madrid", body: "Reducciones y bonificaciones propias de Madrid." },
       { name: "Castilla-La Mancha", body: "Normativa autonómica y comprobación de la autoliquidación." },
-      { name: "Régimen estatal", body: "Ley del impuesto y su reglamento, para el resto de casos." },
+      { name: "Andalucía", body: "Cálculo del ISD con normativa andaluza." },
+      { name: "Régimen estatal", body: "Ley del impuesto y su reglamento, cuando corresponde aplicar el régimen estatal." },
     ],
     concepts: [
       "Reducciones",
@@ -299,7 +301,7 @@ const es: HomeContent = {
       "Recargos",
     ],
     counters: [
-      { value: 4, label: "normativas del impuesto" },
+      { value: 5, label: "normativas del impuesto" },
       { value: 2, label: "derechos civiles: catalán y común" },
     ],
     calc: {
@@ -320,8 +322,8 @@ const es: HomeContent = {
     modelsLink: { label: "Modelos 650, 651 y 660", href: "/modelos" },
   },
   filing: {
-    title: "Preparado para presentar en cada comunidad",
-    lead: "Cuando el cálculo está cerrado, Ulpiano prepara lo que pide cada administración.",
+    title: "Documentos y presentación por territorio",
+    lead: "La preparación de documentos depende del territorio. La presentación se realiza ante la administración competente.",
     regions: [
       { name: "Cataluña", body: "Modelos 650, 651 y 660 para presentar ante la ATC." },
       {
@@ -333,6 +335,8 @@ const es: HomeContent = {
         body: "Borrador en PDF y guía paso a paso para la Oficina Virtual Tributaria.",
         status: "En desarrollo",
       },
+      { name: "Andalucía", body: "Cobertura de cálculo. Consulta los documentos y el canal oficial de presentación en la guía.", href: andalusiaGuidePath.es },
+      { name: "Régimen estatal", body: "Cobertura de cálculo cuando aplica la normativa estatal. Consulta los modelos y el canal de la administración competente." },
     ],
     alertsTitle: "Avisos de plazos y sanciones, por correo",
     alertsBody:
@@ -467,7 +471,7 @@ const es: HomeContent = {
         shortDesc: "ISD por comunidad y plazos",
         claim: "El impuesto de cada heredero, con la ley de la fecha del fallecimiento.",
         bullets: [
-          "Cataluña, Madrid, Castilla-La Mancha y régimen estatal",
+          "Cataluña, Madrid, Castilla-La Mancha, Andalucía y régimen estatal",
           "Reducciones, bonificaciones, ajuar y vivienda habitual",
           "Avisos de prórroga, fin de plazo y recargos por correo",
         ],
@@ -504,7 +508,7 @@ const es: HomeContent = {
     items: [
       {
         q: "¿Qué comunidades autónomas cubre Ulpiano?",
-        a: "El Impuesto de Sucesiones y Donaciones de Cataluña, la Comunidad de Madrid y Castilla-La Mancha, y el régimen estatal, siempre con la ley vigente el día del fallecimiento o de la donación. En la parte civil, herencias testadas e intestadas con Derecho civil catalán o Código civil común.",
+        a: "El Impuesto de Sucesiones y Donaciones de Cataluña, la Comunidad de Madrid, Castilla-La Mancha, Andalucía y el régimen estatal, siempre con la ley vigente el día del fallecimiento o de la donación. En la parte civil, herencias testadas e intestadas con Derecho civil catalán o Código civil común.",
       },
       {
         q: "¿Sirve también para donaciones?",
@@ -512,7 +516,7 @@ const es: HomeContent = {
       },
       {
         q: "¿Ulpiano prepara la presentación del impuesto?",
-        a: "En Cataluña prepara los modelos 650, 651 y 660 para presentarlos ante la ATC. En Castilla-La Mancha, «Preparar en la Junta» prepara la autoliquidación, la comprueba al céntimo y genera el borrador en PDF con una guía. Para la Comunidad de Madrid, el borrador en PDF y la guía paso a paso para la Oficina Virtual Tributaria están en desarrollo.",
+        a: "En Cataluña prepara los modelos 650, 651 y 660 para presentarlos ante la ATC. En Castilla-La Mancha, «Preparar en la Junta» prepara la autoliquidación, la comprueba al céntimo y genera el borrador en PDF con una guía. Para la Comunidad de Madrid, el borrador en PDF y la guía paso a paso para la Oficina Virtual Tributaria están en desarrollo. En Andalucía y en el régimen estatal, la cobertura descrita es de cálculo. La presentación se realiza ante la administración competente.",
       },
       {
         q: "¿Qué es Ulpiano en Claude y ChatGPT?",
@@ -540,14 +544,14 @@ const es: HomeContent = {
   },
   schema: {
     appDescription:
-      "Plataforma de gestión sucesoria para despachos, asesorías y notarías: árbol familiar, inventario con titularidades, legítimas, reparto, escritura de aceptación e Impuesto de Sucesiones y Donaciones de Cataluña, Madrid, Castilla-La Mancha y régimen estatal. Conector MCP para Claude y ChatGPT.",
+      "Plataforma de gestión sucesoria para despachos, asesorías y notarías: árbol familiar, inventario con titularidades, legítimas, reparto, escritura de aceptación e Impuesto de Sucesiones y Donaciones de Cataluña, Madrid, Castilla-La Mancha, Andalucía y régimen estatal. Conector MCP para Claude y ChatGPT.",
     featureList: [
       "Lectura de documentos con IA",
       "Árbol familiar desde documentos",
       "Inventario con titularidades: gananciales, proindiviso, usufructo y nuda propiedad",
       "Escenarios testados e intestados con Derecho civil catalán y Código civil común",
       "Legítimas, reparto y escritura de aceptación",
-      "Impuesto de Sucesiones y Donaciones de Cataluña, Madrid, Castilla-La Mancha y régimen estatal",
+      "Impuesto de Sucesiones y Donaciones de Cataluña, Madrid, Castilla-La Mancha, Andalucía y régimen estatal",
       "Modelos 650, 651 y 660 de Cataluña",
       "Avisos de plazos y sanciones por correo",
       "Conector MCP para Claude y ChatGPT",
@@ -566,7 +570,7 @@ const ca: HomeContent = {
     ctaSecondary: "Veure com funciona",
     claudeLink: "Ulpiano dins de Claude i ChatGPT",
     facts: [
-      "ISD de Catalunya, Madrid, Castella-la Manxa i règim estatal",
+      "ISD de Catalunya, Madrid, Castella-la Manxa, Andalusia i règim estatal",
       "Dret civil català i Codi civil comú",
       "Lectura de documents amb IA europea o OpenAI",
     ],
@@ -699,7 +703,8 @@ const ca: HomeContent = {
       { name: "Catalunya", body: "Successions i donacions amb la normativa catalana de cada any." },
       { name: "Comunitat de Madrid", body: "Reduccions i bonificacions pròpies de Madrid." },
       { name: "Castella-la Manxa", body: "Normativa autonòmica i comprovació de l'autoliquidació." },
-      { name: "Règim estatal", body: "Llei de l'impost i el seu reglament, per a la resta de casos." },
+      { name: "Andalusia", body: "Càlcul de l’ISD amb normativa andalusa." },
+      { name: "Règim estatal", body: "Llei de l'impost i el seu reglament, quan correspon aplicar el règim estatal." },
     ],
     concepts: [
       "Reduccions",
@@ -710,7 +715,7 @@ const ca: HomeContent = {
       "Recàrrecs",
     ],
     counters: [
-      { value: 4, label: "normatives de l'impost" },
+      { value: 5, label: "normatives de l'impost" },
       { value: 2, label: "drets civils: català i comú" },
     ],
     calc: {
@@ -731,8 +736,8 @@ const ca: HomeContent = {
     modelsLink: { label: "Models 650, 651 i 660", href: "/ca/models" },
   },
   filing: {
-    title: "A punt per presentar a cada comunitat",
-    lead: "Quan el càlcul està tancat, Ulpiano prepara el que demana cada administració.",
+    title: "Documents i presentació per territori",
+    lead: "La preparació de documents depèn del territori. La presentació es fa davant l’administració competent.",
     regions: [
       { name: "Catalunya", body: "Models 650, 651 i 660 per presentar davant l'ATC." },
       {
@@ -744,6 +749,8 @@ const ca: HomeContent = {
         body: "Esborrany en PDF i guia pas a pas per a l'Oficina Virtual Tributària.",
         status: "En desenvolupament",
       },
+      { name: "Andalusia", body: "Cobertura de càlcul. Consulta els documents i el canal oficial de presentació a la guia.", href: andalusiaGuidePath.ca },
+      { name: "Règim estatal", body: "Cobertura de càlcul quan hi és aplicable la normativa estatal. Consulta els models i el canal de l’administració competent." },
     ],
     alertsTitle: "Avisos de terminis i sancions, per correu",
     alertsBody:
@@ -878,7 +885,7 @@ const ca: HomeContent = {
         shortDesc: "ISD per comunitat i terminis",
         claim: "L'impost de cada hereu, amb la llei de la data de la defunció.",
         bullets: [
-          "Catalunya, Madrid, Castella-la Manxa i règim estatal",
+          "Catalunya, Madrid, Castella-la Manxa, Andalusia i règim estatal",
           "Reduccions, bonificacions, parament i habitatge habitual",
           "Avisos de pròrroga, final de termini i recàrrecs per correu",
         ],
@@ -915,7 +922,7 @@ const ca: HomeContent = {
     items: [
       {
         q: "Quines comunitats autònomes cobreix Ulpiano?",
-        a: "L'Impost sobre Successions i Donacions de Catalunya, la Comunitat de Madrid i Castella-la Manxa, i el règim estatal, sempre amb la llei vigent el dia de la defunció o de la donació. En la part civil, herències testades i intestades amb Dret civil català o Codi civil comú.",
+        a: "L'Impost sobre Successions i Donacions de Catalunya, la Comunitat de Madrid, Castella-la Manxa, Andalusia i el règim estatal, sempre amb la llei vigent el dia de la defunció o de la donació. En la part civil, herències testades i intestades amb Dret civil català o Codi civil comú.",
       },
       {
         q: "Serveix també per a donacions?",
@@ -923,7 +930,7 @@ const ca: HomeContent = {
       },
       {
         q: "Ulpiano prepara la presentació de l'impost?",
-        a: "A Catalunya prepara els models 650, 651 i 660 per presentar-los davant l'ATC. A Castella-la Manxa, «Preparar a la Junta» prepara l'autoliquidació, la comprova al cèntim i genera l'esborrany en PDF amb una guia. Per a la Comunitat de Madrid, l'esborrany en PDF i la guia pas a pas per a l'Oficina Virtual Tributària estan en desenvolupament.",
+        a: "A Catalunya prepara els models 650, 651 i 660 per presentar-los davant l'ATC. A Castella-la Manxa, «Preparar a la Junta» prepara l'autoliquidació, la comprova al cèntim i genera l'esborrany en PDF amb una guia. Per a la Comunitat de Madrid, l'esborrany en PDF i la guia pas a pas per a l'Oficina Virtual Tributària estan en desenvolupament. A Andalusia i en el règim estatal, la cobertura descrita és de càlcul. La presentació es fa davant l’administració competent.",
       },
       {
         q: "Què és Ulpiano a Claude i ChatGPT?",
@@ -951,14 +958,14 @@ const ca: HomeContent = {
   },
   schema: {
     appDescription:
-      "Plataforma de gestió successòria per a despatxos, assessories i notaries: arbre familiar, inventari amb titularitats, llegítimes, repartiment, escriptura d'acceptació i Impost sobre Successions i Donacions de Catalunya, Madrid, Castella-la Manxa i règim estatal. Connector MCP per a Claude i ChatGPT.",
+      "Plataforma de gestió successòria per a despatxos, assessories i notaries: arbre familiar, inventari amb titularitats, llegítimes, repartiment, escriptura d'acceptació i Impost sobre Successions i Donacions de Catalunya, Madrid, Castella-la Manxa, Andalusia i règim estatal. Connector MCP per a Claude i ChatGPT.",
     featureList: [
       "Lectura de documents amb IA",
       "Arbre familiar des dels documents",
       "Inventari amb titularitats: guanys, proindivís, usdefruit i nua propietat",
       "Escenaris testats i intestats amb Dret civil català i Codi civil comú",
       "Llegítimes, repartiment i escriptura d'acceptació",
-      "Impost sobre Successions i Donacions de Catalunya, Madrid, Castella-la Manxa i règim estatal",
+      "Impost sobre Successions i Donacions de Catalunya, Madrid, Castella-la Manxa, Andalusia i règim estatal",
       "Models 650, 651 i 660 de Catalunya",
       "Avisos de terminis i sancions per correu",
       "Connector MCP per a Claude i ChatGPT",

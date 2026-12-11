@@ -1,3 +1,4 @@
+import { ModelTerritory } from "@/features/fiscalidad/andalusia";
 import { Metadata } from "next";
 import Link from "next/link";
 import { Modelo651InteractiveShells } from "./Modelo651Client";
@@ -210,6 +211,8 @@ export default function Modelo651Page() {
           </div>
         </div>
       </section>
+
+      <ModelTerritory locale="es" />
 
       {/* ¿Qué es el Modelo 651? */}
       <section style={{ background: "var(--white)", padding: "var(--space-20) 0" }}>
