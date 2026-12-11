@@ -5,9 +5,9 @@ import { ModelNavCa } from "@/components/modelos/ModelNavCa";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "Model 651: autoliquidació de donacions",
+  title: "Model 651 a Catalunya: com declarar una donació",
   description:
-    "Guia del Model 651: termini de 30 dies hàbils, reduccions catalanes a donacions i comparativa amb l'herència. Ulpiano calcula la quota.",
+    "Com presentar el model 651 a Catalunya: qui declara la donació, termini general d’un mes i documentació que demana l’Agència Tributària de Catalunya.",
   alternates: {
     canonical: "https://ulpiano.es/ca/models/model-651",
     languages: {
@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
+    title: "Model 651 a Catalunya: com declarar una donació | Ulpiano",
+    description:
+      "Com presentar el model 651 a Catalunya: qui declara la donació, termini general d’un mes i documentació que demana l’Agència Tributària de Catalunya.",
     url: "https://ulpiano.es/ca/models/model-651",
     images: [{ url: "https://ulpiano.es/opengraph-image", width: 1200, height: 630, alt: "Ulpiano" }],
   },
@@ -47,7 +50,7 @@ const summaryTable = [
   },
   {
     field: "Termini",
-    value: "30 dies hàbils des de la data de la donació",
+    value: "Un mes des de l’acte o contracte de donació",
   },
   {
     field: "Administració competent",
@@ -70,7 +73,7 @@ const faqs = [
   },
   {
     q: "Quin és el termini per presentar el Model 651?",
-    a: "30 dies hàbils des de la data de la donació (data de l'escriptura pública o de l'acte que formalitzi la transmissió). No es computen dissabtes, diumenges ni festius. No hi ha pròrroga com en successions. Si es presenta fora de termini, s'apliquen els recàrrecs de l'Art. 27 LGT.",
+    a: "A Catalunya, el termini general de presentació i ingrés és d’un mes des del dia en què té lloc l’acte o contracte de donació, segons l’ATC.",
   },
   {
     q: "Quines reduccions s'apliquen a les donacions a Catalunya?",
@@ -180,7 +183,7 @@ export default function Model651CaPage() {
             className="h1"
             style={{ color: "white", marginBottom: "var(--space-6)" }}
           >
-            Model 651: Autoliquidació de l'Impost de Donacions
+            Model 651 a Catalunya: autoliquidació d’una donació
           </h1>
 
           <p
@@ -191,6 +194,11 @@ export default function Model651CaPage() {
             presentar per liquidar l'Impost sobre Successions i Donacions (ISD)
             en la seva modalitat d'adquisicions inter vivos gratuïtes —
             donacions.
+          </p>
+          <p style={{ marginTop: "var(--space-4)" }}>
+            <a href="https://atc.gencat.cat/ca/tributs/isd/donacions/declarar-donacio/" style={{ color: "var(--white)", textDecoration: "underline" }}>
+              Tràmit oficial i documentació del model 651 (ATC)
+            </a>
           </p>
 
           <div
@@ -276,9 +284,9 @@ export default function Model651CaPage() {
             <p style={{ fontSize: "16px", color: "var(--slate)", lineHeight: 1.6 }}>
               El subjecte passiu del Model 651 és el donatari, és a dir, la
               persona que rep la donació. És el donatari qui ha de presentar
-              l'autoliquidació davant de l'Agència Tributaria de Catalunya (ATC)
-              en el termini de 30 dies hàbils des de la data de l'acte de donació
-              (data de l'escriptura pública).
+              l’autoliquidació davant de l’Agència Tributària de Catalunya (ATC).
+              El termini general és d’un mes des del dia en què té lloc l’acte
+              o contracte de donació.
             </p>
           </div>
 
@@ -359,7 +367,7 @@ export default function Model651CaPage() {
               <tbody>
                 <tr>
                   <td>Termini presentació</td>
-                  <td>30 dies hàbils</td>
+                  <td>Un mes a Catalunya</td>
                   <td>6 mesos</td>
                 </tr>
                 <tr>

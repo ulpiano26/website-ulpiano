@@ -5,9 +5,9 @@ import { ModelNavCa } from "@/components/modelos/ModelNavCa";
 import { Model650InteractiveShellsCa } from "./Model650Client";
 
 export const metadata: Metadata = {
-  title: "Model 650: autoliquidació de l'ISD",
+  title: "Model 650 a Catalunya: com presentar una herència",
   description:
-    "Guia del Model 650 a Catalunya: qui el presenta, termini de 6 mesos, reduccions de la Llei 19/2010 i generació automàtica des de l'expedient.",
+    "Qui presenta el model 650 a Catalunya, quina documentació demana l’ATC i com tramitar l’autoliquidació. Consulta el termini i la diferència amb el 660.",
   alternates: {
     canonical: "https://ulpiano.es/ca/models/model-650",
     languages: {
@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
+    title: "Model 650 a Catalunya: com presentar una herència | Ulpiano",
+    description:
+      "Qui presenta el model 650 a Catalunya, quina documentació demana l’ATC i com tramitar l’autoliquidació. Consulta el termini i la diferència amb el 660.",
     url: "https://ulpiano.es/ca/models/model-650",
     images: [{ url: "https://ulpiano.es/opengraph-image", width: 1200, height: 630, alt: "Ulpiano" }],
   },
@@ -142,13 +145,18 @@ export default function Model650CaPage() {
 
           <div className="eyebrow" style={{ color:"rgba(255,255,255,0.5)", marginTop:"var(--space-8)" }}>MODEL FISCAL</div>
           <h1 className="h1" style={{ color:"var(--white)", maxWidth:720, marginTop:"var(--space-4)" }}>
-            Model 650: Autoliquidació de l'Impost sobre Successions
+            Model 650 a Catalunya: autoliquidació d’una herència
           </h1>
           <p className="body-lg" style={{ color:"rgba(255,255,255,0.75)", maxWidth:620, marginTop:"var(--space-6)" }}>
             El Model 650 és el formulari d'autoliquidació que cada hereu
             o legatari ha de presentar davant l'administració tributària
             autonòmica per a liquidar l'Impost sobre Successions i Donacions
             (ISD) en la seva modalitat de successions mortis causa.
+          </p>
+          <p style={{ marginTop: "var(--space-4)" }}>
+            <a href="https://atc.gencat.cat/ca/tributs/isd/herencies/declarar-herencia/" style={{ color: "var(--white)", textDecoration: "underline" }}>
+              Tràmit oficial i documentació del model 650 (ATC)
+            </a>
           </p>
           <div style={{ marginTop:"var(--space-4)" }}>
             <span style={{ display:"inline-block", background:"rgba(45,106,79,0.15)", color:"var(--green-light)", fontSize:13, fontWeight:500, padding:"6px 14px", borderRadius:6 }}>

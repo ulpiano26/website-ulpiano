@@ -288,7 +288,7 @@ export function ModelosHubClient() {
                     Autoliquidación por donatario
                   </div>
                   <div style={{ fontSize: 12, color: "var(--fog)", marginTop: 2 }}>
-                    30 días hábiles desde la donación
+                    Un mes desde la donación en Cataluña
                   </div>
                 </div>
               </div>

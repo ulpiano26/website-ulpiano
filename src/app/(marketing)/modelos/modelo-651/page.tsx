@@ -5,9 +5,9 @@ import { ModelNav } from "@/components/modelos/ModelNav";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "Modelo 651: autoliquidación de donaciones",
+  title: "Modelo 651 en Cataluña: cómo declarar una donación",
   description:
-    "Guía del Modelo 651: plazo de 30 días hábiles, reducciones catalanas a donaciones y comparativa con la herencia. Ulpiano calcula la cuota.",
+    "Cómo presentar el modelo 651 en Cataluña: quién declara la donación, plazo general de un mes y documentación que solicita la Agencia Tributaria de Cataluña.",
   alternates: {
     canonical: "https://ulpiano.es/modelos/modelo-651",
     languages: {
@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
+    title: "Modelo 651 en Cataluña: cómo declarar una donación | Ulpiano",
+    description:
+      "Cómo presentar el modelo 651 en Cataluña: quién declara la donación, plazo general de un mes y documentación que solicita la Agencia Tributaria de Cataluña.",
     url: "https://ulpiano.es/modelos/modelo-651",
     images: [{ url: "https://ulpiano.es/opengraph-image", width: 1200, height: 630, alt: "Ulpiano" }],
   },
@@ -44,7 +47,7 @@ const summaryTable = [
   { field: "Sujeto pasivo", value: "El donatario (quien recibe la donación)" },
   {
     field: "Plazo",
-    value: "30 días hábiles desde la fecha de la donación",
+    value: "Un mes desde el acto o contrato de donación",
   },
   {
     field: "Administración competente",
@@ -68,7 +71,7 @@ const faqs = [
   },
   {
     q: "¿Cuál es el plazo para presentar el Modelo 651?",
-    a: "30 días hábiles desde la fecha de la donación (fecha de la escritura pública o del acto que formalice la transmisión). No se computan sábados, domingos ni festivos. No existe prórroga como en sucesiones. Si se presenta fuera de plazo, se aplican los recargos del Art. 27 LGT.",
+    a: "En Cataluña, el plazo general de presentación y pago es de un mes desde el día en que tiene lugar el acto o contrato de donación, según la ATC.",
   },
   {
     q: "¿Qué reducciones se aplican a las donaciones en Catalunya?",
@@ -175,7 +178,7 @@ export default function Modelo651Page() {
           </div>
 
           <h1 className="h1" style={{ color: "white", marginBottom: "var(--space-6)" }}>
-            Modelo 651: Autoliquidación del Impuesto de Donaciones
+            Modelo 651 en Cataluña: autoliquidación de una donación
           </h1>
 
           <p className="body-lg" style={{ color: "rgba(255,255,255,0.9)", maxWidth: 720 }}>
@@ -183,6 +186,11 @@ export default function Modelo651Page() {
             debe presentar para liquidar el Impuesto sobre Sucesiones y
             Donaciones (ISD) en su modalidad de adquisiciones inter vivos
             gratuitas — donaciones.
+          </p>
+          <p style={{ marginTop: "var(--space-4)" }}>
+            <a href="https://atc.gencat.cat/es/tributs/isd/donacions/declarar-donacio/" style={{ color: "var(--white)", textDecoration: "underline" }}>
+              Trámite oficial y documentación del modelo 651 (ATC)
+            </a>
           </p>
 
           <div
@@ -263,8 +271,8 @@ export default function Modelo651Page() {
               El sujeto pasivo del Modelo 651 es el donatario, es decir, la
               persona que recibe la donación. Es el donatario quien debe
               presentar la autoliquidación ante la Agencia Tributaria de
-              Catalunya (ATC) en el plazo de 30 días hábiles desde la fecha del
-              acto de donación (fecha de la escritura pública).
+              Cataluña (ATC). El plazo general es de un mes desde el día en que
+              tiene lugar el acto o contrato de donación.
             </p>
           </div>
 
@@ -342,7 +350,7 @@ export default function Modelo651Page() {
               <tbody>
                 <tr>
                   <td>Plazo presentación</td>
-                  <td>30 días hábiles</td>
+                  <td>Un mes en Cataluña</td>
                   <td>6 meses</td>
                 </tr>
                 <tr>

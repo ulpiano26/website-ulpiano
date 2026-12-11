@@ -232,21 +232,24 @@ export default function ModelsPage() {
               }}
             >
               <p style={{ marginBottom: "var(--space-md)" }}>
-                <strong>Model 650:</strong> Presentar dins dels 30 dies hàbils
-                després de la mort del causant. Imprescindible per a successions
-                inter vivos.
+                <strong>Model 650:</strong> Autoliquidació individual de l’herència. A
+                Catalunya, el termini general és de sis mesos des de la defunció.
               </p>
               <p style={{ marginBottom: "var(--space-md)" }}>
-                <strong>Models 651 i 652:</strong> Dins dels 30 dies següents a
-                la data de donació per a béns mobles i immobles respectivament.
+                <strong>Model 651:</strong> Autoliquidació de la donació. A Catalunya,
+                el termini general és d’un mes des de l’acte o contracte de donació.
               </p>
               <p style={{ marginBottom: "var(--space-md)" }}>
-                <strong>Model 653:</strong> Per a casos d'exempció o especial
-                condició del hereu.
+                <strong>Model 652:</strong> Autoliquidació per l’adquisició d’una
+                assegurança de vida per defunció. El termini general és de sis mesos.
+              </p>
+              <p style={{ marginBottom: "var(--space-md)" }}>
+                <strong>Model 653:</strong> Autoliquidació per consolidació del domini
+                quan s’extingeix l’usdefruit en els supòsits subjectes a l’ISD.
               </p>
               <p>
-                <strong>Model 660:</strong> Quan cal modificar una declaració
-                prèvia per a correccions o variacions.
+                <strong>Model 660:</strong> Declaració de la successió amb l’inventari
+                de béns, drets i deutes; acompanya les autoliquidacions del model 650.
               </p>
             </div>
           </div>

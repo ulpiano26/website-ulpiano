@@ -24,6 +24,16 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/privacy",
+        destination: "/legal/privacidad",
+        permanent: true,
+      },
+      {
+        source: "/cookies",
+        destination: "/legal/cookies",
+        permanent: true,
+      },
+      {
         source: "/planificador-herencias",
         destination: "/soluciones/planificacion-sucesoria",
         permanent: true,
