@@ -25,30 +25,30 @@ export const metadata: Metadata = {
 const summaryTable = [
   { field: "Denominació oficial", value: "Autoliquidació de l'ISD — Assegurances de Vida" },
   { field: "Base legal estatal", value: "Art. 9.c) Llei 29/1987 (LISD) + Art. 39 RD 1629/1991 (RISD)" },
-  { field: "Base legal autonòmica", value: "Llei 19/2010, del 7 de juny (reduccions i bonificacions)" },
+  { field: "Base legal autonòmica", value: "Codi tributari de Catalunya (art. 631-5 per a la reducció per assegurances de vida)" },
   { field: "Fet imposable", value: "Percepció de quantitats per assegurances de vida quan el beneficiari és persona diferent del prenedor" },
   { field: "Subjecte passiu", value: "El beneficiari de l'assegurança de vida" },
   { field: "Termini", value: "6 mesos des de la data de defunció de l'assegurat" },
   { field: "Administració competent", value: "CA de residència habitual del causant (ATC a Catalunya)" },
-  { field: "Relació amb altres models", value: "Es presenta juntament amb el Model 660 quan forma part d'un expedient successori" },
+  { field: "Relació amb altres models", value: "Si s’hereten altres béns, el 652 és un pagament a compte quan s’utilitza per avançar el cobrament" },
 ];
 
 const faqs = [
   {
-    q: "Quan es presenta un Model 652 en lloc d'incloure l'assegurança al Model 650?",
-    a: "El Model 652 es presenta quan el beneficiari de l'assegurança de vida és una persona diferent del prenedor de la pòlissa i la percepció es produeix per causa de mort. Si el beneficiari és també hereu, pot tributar per el 650 i el 652 simultàniament: per el 650 com a hereu dels béns del causant i per el 652 com a beneficiari de l'assegurança. En la pràctica, quan l'expedient inclou assegurança i herència, Ulpiano genera tots dos models conectats.",
+    q: "Quan es presenta el Model 652 si també s’hereten altres béns?",
+    a: "A Catalunya, si també heretes altres béns, pots declarar l’assegurança de vida subjecta a successions directament amb els models 660 i 650. Si en vols avançar el cobrament, pots presentar abans el 652 com a autoliquidació parcial a compte. Després cal incloure l’assegurança i la resta de béns en la declaració global i descomptar la quota pagada amb el 652.",
   },
   {
     q: "Quina reducció específica existeix per a assegurances de vida a Catalunya?",
-    a: "L'Art. 10 de la Llei 19/2010 estableix una reducció del 100% del capital percebut per assegurances de vida amb un límit de 9.195,49€. Aquesta reducció és compatible amb la reducció per parentiu. A més, s'apliquen les bonificacions en quota de l'Art. 12 (fins al 99% per a cònjuge i Grups I i II).",
+    a: "A Catalunya, en el règim general, la reducció per assegurances de vida és del 100 % de l’import percebut, fins a 25.000 € en total per contribuent que compleixi els requisits de parentiu o assimilació, no per pòlissa. En assegurances col·lectives o contractades per l’empresa es té en compte la relació entre la persona assegurada i la beneficiària. Per a pòlisses antigues o subjectes a règims diferents, consulta les regles específiques de l’ATC.",
   },
   {
     q: "Quin termini hi ha per al Model 652?",
     a: "El termini és de 6 mesos des de la data de defunció de l'assegurat, el mateix que rige per al Model 650. Es pot sol·licitar una pròrroga de 6 mesos addicionals dins dels primers 5 mesos (Art. 68 RISD), que comporta interessos de demora.",
   },
   {
-    q: "El Model 652 requereix acompanyar un Model 660?",
-    a: "Quan l'assegurança de vida forma part d'un expedient successori (l'habitual), el capital de l'assegurança s'inclou a l'inventari del Model 660 com a bé del caudal relicte. Si el beneficiari només percep l'assegurança i no hereta béns, pot no ser necessari un 660 independent, però la pràctica habitual és incloure'l a l'inventari de l'expedient.",
+    q: "Com es declara l’assegurança en el 660 i el 650 si ja s’ha presentat el 652?",
+    a: "Si presentes el 652 per avançar el cobrament, és una autoliquidació parcial. En presentar després els models 660 i 650, cal incloure-hi també l’assegurança i indicar la quota ja ingressada perquè es descompti de la liquidació global.",
   },
   {
     q: "Pot Ulpiano generar el Model 652 automàticament?",
@@ -120,10 +120,11 @@ export default function Model652PageCa() {
             Què és el Model 652?
           </h2>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-6)", maxWidth: 720 }}>
-            El Model 652 és l'autoliquidació complementària de l'Impost sobre Successions i Donacions que ha de presentar el beneficiari d'una assegurança de vida quan aquesta és una persona diferent del prenedor de la pòlissa i la percepció del capital es produeix per causa de mort de l'assegurat. Es tracta d'un tribut autonòmic a Catalunya, subjecte a les bonificacions i reduccions establertes en la Llei 19/2010.
+            A Catalunya, el Model 652 s’utilitza en determinats supòsits d’assegurances de vida per causa de mort subjectes a la modalitat de successions.
           </p>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-8)", maxWidth: 720 }}>
-            A diferència del Model 650 (autoliquidació per herència de béns i drets del caudal relicte), el Model 652 grava específicament la percepció del capital de l'assegurança de vida, independentment de que el beneficiari sigui o no hereu del resta del patrimoni del causant. En la pràctica, quan un expedient successori inclou tant herència com assegurances de vida, el beneficiari pot estar obligat a presentar tant el Model 650 com el 652.
+            Si també s’hereten altres béns, es pot incloure l’assegurança directament en els models 660 i 650. Si es presenta abans el 652 per avançar-ne el cobrament, és una autoliquidació parcial: en la declaració global es torna a incloure l’assegurança i es descompta la quota ja ingressada. Consulta la{" "}
+            <a href="https://atc.gencat.cat/ca/tributs/isd/assegurances-vida/declarar-asseguranca-vida/">guia de l’ATC sobre assegurances de vida</a>.
           </p>
           <div style={{ marginTop: "var(--space-8)" }}>
             {summaryTable.map((row) => (
@@ -174,7 +175,7 @@ export default function Model652PageCa() {
               Generació automàtica del Model 652 quan es registra una assegurança amb beneficiari diferent del prenedor.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Aplicació de reduccions catalanes (Art. 10 Llei 19/2010) i bonificacions per parentiu.
+              Aplicació de reduccions catalanes (art. 631-5) i bonificacions per parentiu.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
               Connexió del Model 652 amb el Model 660 (inventari) i el Model 650 (herència).
