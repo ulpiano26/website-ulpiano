@@ -79,7 +79,7 @@ const faqs = [
   },
   {
     q: "¿Qué ocurre si presento el Modelo 650 fuera de plazo?",
-    a: "Se aplican los recargos del Art. 27 LGT: 5% (hasta 3 meses), 10% (3-6 meses), 15% (6-12 meses), 20% (más de 12 meses) con intereses de demora a partir de los 12 meses.",
+    a: "Si presentas el modelo fuera de plazo sin requerimiento previo, el recargo es del 1 % más un punto porcentual por cada mes completo de retraso. Una vez transcurridos 12 meses, el recargo es del 15 % y se añaden intereses de demora solo desde el día siguiente a esos 12 meses hasta la presentación.",
   },
   {
     q: "¿Qué reducciones se aplican en Catalunya?",
@@ -239,13 +239,12 @@ export default function Modelo650Page() {
                 <div style={{ fontWeight:600, fontSize:15, color:"var(--warning)", marginBottom:"var(--space-2)" }}>PLAZO Y EXTEMPORANEIDAD</div>
                 <p style={{ fontSize:14, color:"var(--ink)", lineHeight:1.7, marginBottom:"var(--space-3)" }}>
                   El plazo de presentación es de 6 meses desde la fecha de fallecimiento.
-                  Si el Modelo 650 se presenta fuera de plazo, se aplican los recargos del Art. 27 LGT:
+                  Si el Modelo 650 se presenta fuera de plazo sin requerimiento previo, se aplican los recargos del{" "}
+                  <Link href="https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a27">artículo 27 de la Ley General Tributaria</Link>:
                 </p>
                 <ul style={{ fontSize:14, color:"var(--ink)", lineHeight:1.8, paddingLeft:20 }}>
-                  <li>Hasta 3 meses de retraso: 5% (sin intereses ni sanción)</li>
-                  <li>De 3 a 6 meses: 10%</li>
-                  <li>De 6 a 12 meses: 15%</li>
-                  <li>Más de 12 meses: 20% + intereses de demora</li>
+                  <li>Antes de que transcurran 12 meses: 1 % más un punto porcentual por cada mes completo de retraso, sin intereses de demora.</li>
+                  <li>Una vez transcurridos 12 meses: 15 % más intereses de demora, calculados desde el día siguiente a esos 12 meses hasta la presentación.</li>
                 </ul>
                 <p style={{ fontSize:14, color:"var(--slate)", lineHeight:1.6, marginTop:"var(--space-3)" }}>
                   Ulpiano calcula automáticamente el recargo por extemporaneidad y alerta antes de que el plazo venza.
