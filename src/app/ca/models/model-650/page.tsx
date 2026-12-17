@@ -79,7 +79,7 @@ const faqs = [
   },
   {
     q: "Què passa si presento el Model 650 fora de termini?",
-    a: "S'apliquen els recàrrecs del Art. 27 LGT: 5% (fins a 3 mesos), 10% (3-6 mesos), 15% (6-12 mesos), 20% (més de 12 mesos) amb interessos de demora a partir dels 12 mesos.",
+    a: "Si presentes el model fora de termini sense requeriment previ, el recàrrec és de l’1 % més un punt percentual per cada mes complet de retard. Un cop transcorreguts 12 mesos, el recàrrec és del 15 % i s’hi afegeixen interessos de demora només des de l’endemà d’aquests 12 mesos fins a la presentació.",
   },
   {
     q: "Quines reduccions s'apliquen a Catalunya?",
@@ -239,13 +239,11 @@ export default function Model650CaPage() {
                 <div style={{ fontWeight:600, fontSize:15, color:"var(--warning)", marginBottom:"var(--space-2)" }}>TERMINI I EXTEMPORANEÏTAT</div>
                 <p style={{ fontSize:14, color:"var(--ink)", lineHeight:1.7, marginBottom:"var(--space-3)" }}>
                   El termini de presentació és de 6 mesos des de la data de defunció.
-                  Si el Model 650 es presenta fora de termini, s'apliquen els recàrrecs del Art. 27 LGT:
+                  Si el Model 650 es presenta fora de termini sense requeriment previ, s’apliquen els recàrrecs de l’<Link href="https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a27">article 27 de la Llei general tributària</Link>:
                 </p>
                 <ul style={{ fontSize:14, color:"var(--ink)", lineHeight:1.8, paddingLeft:20 }}>
-                  <li>Fins a 3 mesos de retard: 5% (sense interessos ni sanció)</li>
-                  <li>De 3 a 6 mesos: 10%</li>
-                  <li>De 6 a 12 mesos: 15%</li>
-                  <li>Més de 12 mesos: 20% + interessos de demora</li>
+                  <li>Abans que transcorrin 12 mesos: 1 % més un punt percentual per cada mes complet de retard, sense interessos de demora.</li>
+                  <li>Un cop transcorreguts 12 mesos: 15 % més interessos de demora, calculats des de l’endemà d’aquests 12 mesos fins a la presentació.</li>
                 </ul>
                 <p style={{ fontSize:14, color:"var(--slate)", lineHeight:1.6, marginTop:"var(--space-3)" }}>
                   Ulpiano monitoritza la data de defunció i calcula el recàrrec per extemporaneïtat del Art. 27 LGT si l'expedient s'acosta al venciment del període voluntari.
