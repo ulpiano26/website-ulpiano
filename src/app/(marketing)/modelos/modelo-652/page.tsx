@@ -25,30 +25,30 @@ export const metadata: Metadata = {
 const summaryTable = [
   { field: "Denominación oficial", value: "Autoliquidación del ISD — Seguros de Vida" },
   { field: "Base legal estatal", value: "Art. 9.c) Ley 29/1987 (LISD) + Art. 39 RD 1629/1991 (RISD)" },
-  { field: "Base legal autonómica", value: "Llei 19/2010, del 7 de juny (reducciones y bonificaciones)" },
+  { field: "Base legal autonómica", value: "Código tributario de Cataluña (art. 631-5 para la reducción por seguros de vida)" },
   { field: "Hecho imponible", value: "Percepción de cantidades por seguros de vida cuando el beneficiario es persona distinta del tomador" },
   { field: "Sujeto pasivo", value: "El beneficiario del seguro de vida" },
   { field: "Plazo", value: "6 meses desde la fecha de fallecimiento del asegurado" },
   { field: "Administración competente", value: "CA de residencia habitual del causante (ATC en Catalunya)" },
-  { field: "Relación con otros modelos", value: "Se presenta junto al Modelo 660 cuando forma parte de un expediente sucesorio" },
+  { field: "Relación con otros modelos", value: "Si se heredan otros bienes, el 652 es un pago a cuenta cuando se usa para adelantar el cobro" },
 ];
 
 const faqs = [
   {
-    q: "¿Cuándo se presenta un Modelo 652 en lugar de incluir el seguro en el Modelo 650?",
-    a: "El Modelo 652 se presenta cuando el beneficiario del seguro de vida es una persona distinta del tomador de la póliza y la percepción se produce por causa de muerte. Si el beneficiario es también heredero, puede tributar por el 650 y el 652 simultáneamente: por el 650 como heredero de los bienes del causante y por el 652 como beneficiario del seguro. En la práctica, cuando el expediente incluye seguro y herencia, Ulpiano genera ambos modelos conectados.",
+    q: "¿Cuándo se presenta el Modelo 652 si también se heredan otros bienes?",
+    a: "En Cataluña, si también heredas otros bienes, puedes declarar el seguro de vida sujeto a sucesiones directamente con los modelos 660 y 650. Si quieres adelantar el cobro, puedes presentar antes el 652 como autoliquidación parcial a cuenta. Después debes incluir el seguro y el resto de bienes en la declaración global y descontar la cuota pagada con el 652.",
   },
   {
     q: "¿Qué reducción específica existe para seguros de vida en Catalunya?",
-    a: "El Art. 10 de la Llei 19/2010 establece una reducción del 100% del capital percibido por seguros de vida con un límite de 9.195,49€. Esta reducción es compatible con la reducción por parentesco. Además, se aplican las bonificaciones en cuota del Art. 12 (hasta el 99% para cónyuge y Grupos I y II).",
+    a: "En Cataluña, en el régimen general, la reducción por seguros de vida es del 100 % del importe percibido, hasta 25.000 € en total por contribuyente que cumpla los requisitos de parentesco o asimilación, no por póliza. En seguros colectivos o contratados por la empresa se tiene en cuenta la relación entre la persona asegurada y la beneficiaria. Para pólizas antiguas o sujetas a distintos regímenes, consulta las reglas específicas de la ATC.",
   },
   {
     q: "¿Qué plazo hay para presentar el Modelo 652?",
     a: "El plazo es de 6 meses desde la fecha de fallecimiento del asegurado, el mismo que rige para el Modelo 650. Se puede solicitar una prórroga de 6 meses adicionales dentro de los primeros 5 meses (Art. 68 RISD), que conlleva intereses de demora.",
   },
   {
-    q: "¿El Modelo 652 requiere acompañar un Modelo 660?",
-    a: "Cuando el seguro de vida forma parte de un expediente sucesorio (lo habitual), el capital del seguro se incluye en el inventario del Modelo 660 como bien del caudal relicto. Si el beneficiario solo percibe el seguro y no hereda bienes, puede no ser necesario un 660 independiente, pero la práctica habitual es incluirlo en el inventario del expediente.",
+    q: "¿Cómo se declara el seguro en el 660 y el 650 si ya se presentó el 652?",
+    a: "Si presentas el 652 para adelantar el cobro, es una autoliquidación parcial. Al presentar después los modelos 660 y 650, hay que incluir también el seguro e indicar la cuota ya ingresada para descontarla de la liquidación global.",
   },
   {
     q: "¿Puede Ulpiano generar el Modelo 652 automáticamente?",
@@ -122,16 +122,11 @@ export default function Modelo652Page() {
             ¿Qué es el Modelo 652?
           </h2>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-6)", maxWidth: 720 }}>
-            El Modelo 652 es la autoliquidación complementaria del Impuesto sobre Sucesiones y Donaciones que debe presentar el
-            beneficiario de un seguro de vida cuando éste es una persona distinta del tomador de la póliza y la percepción del capital
-            se produce por causa de muerte del asegurado. Se trata de un tributo autonómico en Cataluña, sujeto a las bonificaciones
-            y reducciones establecidas en la Llei 19/2010.
+            En Cataluña, el Modelo 652 se utiliza en determinados supuestos de seguros de vida por causa de muerte sujetos a la modalidad de sucesiones.
           </p>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-8)", maxWidth: 720 }}>
-            A diferencia del Modelo 650 (autoliquidación por herencia de bienes del caudal relicto), el Modelo 652 grava específicamente
-            la percepción del capital del seguro de vida, independientemente de que el beneficiario sea o no heredero del resto del patrimonio
-            del causante. En la práctica, cuando un expediente sucesorio incluye tanto herencia como seguros de vida, el beneficiario puede
-            estar obligado a presentar tanto el Modelo 650 como el 652.
+            Si también se heredan otros bienes, el seguro se puede incluir directamente en los modelos 660 y 650. Si se presenta antes el 652 para adelantar el cobro, es una autoliquidación parcial: en la declaración global se vuelve a incluir el seguro y se descuenta la cuota ya ingresada. Consulta la{" "}
+            <a href="https://atc.gencat.cat/es/tributs/isd/assegurances-vida/declarar-asseguranca-vida/">guía de la ATC sobre seguros de vida</a>.
           </p>
           <div style={{ marginTop: "var(--space-8)" }}>
             {summaryTable.map((row) => (
@@ -183,7 +178,7 @@ export default function Modelo652Page() {
               Generación automática del Modelo 652 cuando se registra un seguro con beneficiario distinto del tomador.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Aplicación de reducciones catalanas (Art. 10 Llei 19/2010) y bonificaciones por parentesco.
+              Aplicación de reducciones catalanas (art. 631-5) y bonificaciones por parentesco.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
               Conexión del Modelo 652 con el Modelo 660 (inventario) y el Modelo 650 (herencia).
