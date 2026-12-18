@@ -157,7 +157,6 @@ const COPY = {
     tryFirst: "¿Prefieres probar por tu cuenta primero?",
     startFree: "Empieza gratis sin tarjeta",
     solutionsHref: "/soluciones",
-    pricesHref: "/precios",
   },
   ca: {
     eyebrow: "Descobreix Ulpiano",
@@ -271,7 +270,6 @@ const COPY = {
     tryFirst: "Prefereixes provar pel teu compte primer?",
     startFree: "Comença de franc, sense targeta",
     solutionsHref: "/ca/solucions",
-    pricesHref: "/ca/preus",
   },
 } as const;
 
@@ -869,7 +867,7 @@ export function DemoClient() {
           <p className="text-lg font-medium text-ink">
             {t.tryFirst}
           </p>
-          <Link href={t.pricesHref} className="btn-ghost border border-slate-200 hover:bg-slate-50">
+          <Link href="https://backoffice.ulpiano.es/register" className="btn-ghost border border-slate-200 hover:bg-slate-50">
             {t.startFree} <ArrowRight size={18} className="ml-1" />
           </Link>
         </div>
