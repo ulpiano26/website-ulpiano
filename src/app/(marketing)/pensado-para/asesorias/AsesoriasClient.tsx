@@ -71,7 +71,7 @@ const featureBlocks = [
   {
     icon: <BellRing size={28} strokeWidth={1.5} />,
     title: "Control de Plazos y Vencimientos",
-    subtitle: "Nunca más un recargo por presentación fuera de plazo.",
+    subtitle: "Consulta los vencimientos y recibe avisos para preparar la presentación con antelación.",
     features: [
       {
         title: "Alertas Proactivas",
@@ -86,7 +86,7 @@ const featureBlocks = [
   {
     icon: <FileSearch size={28} strokeWidth={1.5} />,
     title: "Trazabilidad Auditable",
-    subtitle: "Prepárate para cualquier revisión de la Agencia Tributaria con datos exactos.",
+    subtitle: "Consulta el origen de los datos y la normativa aplicada al cálculo.",
     features: [
       {
         title: "Justificación Normativa",
@@ -118,11 +118,11 @@ const steps = [
   },
   {
     title: "Cálculo Inteligente",
-    desc: "Ulpiano calcula al céntimo la base imponible, liquidable y la cuota íntegra de cada heredero.",
+    desc: "Revisa la base imponible, la base liquidable y la cuota íntegra de cada heredero.",
   },
   {
-    title: "Modelo 650 Listo",
-    desc: "Genera los modelos de autoliquidación con total precisión, listos para su presentación telemática.",
+    title: "Preparación del Modelo 650",
+    desc: "Prepara el Modelo 650 para su revisión. La presentación se realiza por el canal oficial que corresponda.",
   },
 ];
 
@@ -178,10 +178,10 @@ export function AsesoriasClient() {
               Para tu asesoría fiscal
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-ink leading-tight mb-4">
-              Precisión fiscal sin margen de error
+              Cálculo del impuesto de sucesiones para asesorías
             </h2>
             <p className="text-[17px] text-slate-500">
-              Olvídate de las hojas de cálculo complejas y los errores humanos. Ulpiano aporta rigor normativo a cada liquidación del Impuesto de Sucesiones.
+              Reúne los datos del expediente, revisa las reducciones aplicadas y consulta el desglose de cada liquidación.
             </p>
           </div>
 

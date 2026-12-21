@@ -71,7 +71,7 @@ const featureBlocks = [
   {
     icon: <BellRing size={28} strokeWidth={1.5} />,
     title: "Control de Terminis i Venciments",
-    subtitle: "Mai més un recàrrec per presentació fora de termini.",
+    subtitle: "Consulta els venciments i rep avisos per preparar la presentació amb antelació.",
     features: [
       {
         title: "Alertes Proactives",
@@ -86,7 +86,7 @@ const featureBlocks = [
   {
     icon: <FileSearch size={28} strokeWidth={1.5} />,
     title: "Traçabilitat Auditable",
-    subtitle: "Prepara't per a qualsevol revisió de l'Agència Tributària amb dades exactes.",
+    subtitle: "Consulta l’origen de les dades i la normativa aplicada al càlcul.",
     features: [
       {
         title: "Justificació Normativa",
@@ -118,11 +118,11 @@ const steps = [
   },
   {
     title: "Càlcul Intel·ligent",
-    desc: "Ulpiano calcula al cèntim la base imposable, liquidable i la quota íntegra de cada hereu.",
+    desc: "Revisa la base imposable, la base liquidable i la quota íntegra de cada hereu.",
   },
   {
-    title: "Model 650 Llest",
-    desc: "Genera els models d'autoliquidació amb total precisió, a punt per a la seva presentació telemàtica.",
+    title: "Preparació del model 650",
+    desc: "Prepara el model 650 per revisar-lo. La presentació es fa pel canal oficial que correspongui.",
   },
 ];
 
@@ -178,10 +178,10 @@ export function AssessoriesClientCa() {
               Per a la teva assessoria fiscal
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-ink leading-tight mb-4">
-              Precisió fiscal sense marge d'error
+              Càlcul de l’impost sobre successions per a assessories
             </h2>
             <p className="text-[17px] text-slate-500">
-              Oblida't dels fulls de càlcul complexos i els errors humans. Ulpiano aporta rigor normatiu a cada liquidació de l'Impost de Successions.
+              Reuneix les dades de l’expedient, revisa les reduccions aplicades i consulta el desglossament de cada liquidació.
             </p>
           </div>
 
