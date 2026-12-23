@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 const summaryTable = [
   { field: "Denominació oficial",    value: "Autoliquidació de l'ISD — Successions" },
   { field: "Base legal estatal",      value: "Llei 29/1987 (LISD) + RD 1629/1991 (RISD)" },
-  { field: "Base legal autonòmica",   value: "Llei 19/2010, del 7 de juny" },
+  { field: "Base legal autonòmica",   value: "Decret legislatiu 1/2024" },
   { field: "Fet imposable",           value: "Adquisició de béns i drets per herència, llegat o qualsevol títol successori" },
   { field: "Subjecte passiu",         value: "Cada hereu, legatari o beneficiador individualment" },
   { field: "Termini",                 value: "6 mesos des de la defunció (prorrogable 6 mesos més)" },
@@ -41,27 +41,27 @@ const summaryTable = [
 ];
 
 const reductions = [
-  { concept: "Grup I (desc. < 21 anys)",              law: "Art. 2.1", amount: "100.000€ + 12.000€/any < 21, màx. 196.000€" },
-  { concept: "Grup II (desc. ≥ 21, cònjuge, asc.)",  law: "Art. 2.2", amount: "100.000€" },
-  { concept: "Grup III (col. 2.n i 3.er grau)",      law: "Art. 2.3", amount: "50.000€" },
-  { concept: "Grup IV (col. 4.t i estranys)",        law: "Art. 2.4", amount: "Sense reducció" },
-  { concept: "Vivenda habitual",                      law: "Art. 5",   amount: "95%, màx. 500.000€ per subjecte passiu" },
-  { concept: "Empresa familiar",                      law: "Art. 7",   amount: "95% del valor" },
-  { concept: "Patrimoni cultural",                    law: "Art. 6",   amount: "95% del valor" },
-  { concept: "Discapacitat ≥ 33%",                    law: "Art. 3",   amount: "275.000€" },
-  { concept: "Discapacitat ≥ 65%",                    law: "Art. 3",   amount: "650.000€" },
-  { concept: "Persona major de 75 anys",              law: "Art. 4",   amount: "275.000€" },
+  { concept: "Grup I (desc. < 21 anys)",              law: "Art. 631-2", amount: "100.000€ + 12.000€/any < 21, màx. 196.000€" },
+  { concept: "Grup II (cònjuge, descendents ≥ 21, ascendents)",  law: "Art. 631-2", amount: "Cònjuge/parella estable i fills: 100.000€; altres descendents: 50.000€; ascendents: 30.000€" },
+  { concept: "Grup III (col. 2.n i 3.er grau)",      law: "Art. 631-2", amount: "8.000€" },
+  { concept: "Grup IV (col. 4.t i estranys)",        law: "Art. 631-2", amount: "Sense reducció" },
+  { concept: "Vivenda habitual",                      law: "Art. 631-17",   amount: "95%; límit conjunt 500.000€, prorratejat amb mínim individual 180.000€" },
+  { concept: "Empresa familiar",                      law: "Arts. 631-6 i 631-10",   amount: "95% del valor que compleix els requisits" },
+  { concept: "Patrimoni cultural",                    law: "Art. 631-25",   amount: "95% del valor" },
+  { concept: "Discapacitat ≥33% i <65%",                    law: "Art. 631-3",   amount: "275.000€" },
+  { concept: "Discapacitat ≥ 65%",                    law: "Art. 631-3",   amount: "650.000€" },
+  { concept: "Persona de 75 anys o més (Grup II)",              law: "Art. 631-4",   amount: "275.000€" },
 ];
 
 const funnelRows = [
-  { label: "Base imposable",          value: "€ 385.000,00",  note: "Valor béns adquirits",                        indent: false },
-  { label: "Reducció parentesc",      value: "−€ 100.000,00", note: "Art. 2 Llei 19/2010 (Grup II)",                indent: true  },
-  { label: "Reducció vivenda",        value: "−€ 95.000,00",  note: "Art. 5 (95%, màx. 500.000€)",                 indent: true  },
+  { label: "Base imposable",          value: "€ 385.000,00",  note: "Base de l’exemple",                        indent: false },
+  { label: "Reducció parentesc",      value: "−€ 100.000,00", note: "Art. 631-2 (cònjuge)",                indent: true  },
+  { label: "Reducció vivenda",        value: "−€ 95.000,00",  note: "Art. 631-17 (95% de 100.000€)",                 indent: true  },
   { label: "Base liquidable",         value: "€ 190.000,00",  note: "",                                             indent: false },
-  { label: "Tarifa progressiva",      value: "€ 23.580,00",   note: "Escala autonòmica",                           indent: false },
-  { label: "Coeficient multiplicador", value: "× 1,0000",    note: "Grup II, patrimoni < 500.000€",               indent: false },
-  { label: "Quota íntegra",           value: "€ 23.580,00",   note: "",                                             indent: false },
-  { label: "Bonificació Grup II",     value: "−€ 22.401,00",  note: "Art. 12 Llei 19/2010 (≈99%)",                 indent: true  },
+  { label: "Tarifa progressiva",      value: "€ 21.300,00",   note: "Art. 633-1",                           indent: false },
+  { label: "Coeficient multiplicador", value: "× 1,0000",    note: "Grup II, patrimoni preexistent ≤ 500.000€",               indent: false },
+  { label: "Quota tributària",           value: "€ 21.300,00",   note: "",                                             indent: false },
+  { label: "Bonificació cònjuge",     value: "−€ 21.087,00",  note: "Art. 633-4 (99%)",                 indent: true  },
 ];
 
 const faqs = [
@@ -83,7 +83,7 @@ const faqs = [
   },
   {
     q: "Quines reduccions s'apliquen a Catalunya?",
-    a: "La Llei 19/2010 estableix reduccions per parentesc (fins a 196.000€ per a menors de 21 anys, 100.000€ per a Grup II), vivenda habitual (95%, màx. 500.000€), empresa familiar (95%), discapacitat (275.000€ o 650.000€), i persona major de 75 anys (275.000€). A més, bonificacions en quota de fins al 99% per a Grups I i II.",
+    a: "El Codi tributari de Catalunya (Decret legislatiu 1/2024) preveu reduccions segons el parentiu: 100.000€ per a cònjuge, parella estable i fills adults, 50.000€ per a altres descendents adults, 30.000€ per a ascendents i 8.000€ per al Grup III. També hi ha reduccions per habitatge habitual, empresa familiar, discapacitat i edat, subjectes a requisits. La reducció per edat (Grup II, a partir dels 75 anys) és incompatible amb la de discapacitat. La bonificació general és del 99% per a cònjuges i parelles estables; per a la resta dels grups I i II s'apliquen taules ponderades i excepcions legals.",
   },
   {
     q: "Pot Ulpiano generar el Model 650 automàticament?",
@@ -161,7 +161,7 @@ export default function Model650CaPage() {
           </p>
           <div style={{ marginTop:"var(--space-4)" }}>
             <span style={{ display:"inline-block", background:"rgba(45,106,79,0.15)", color:"var(--green-light)", fontSize:13, fontWeight:500, padding:"6px 14px", borderRadius:6 }}>
-              Normativa aplicable a Catalunya: Llei 19/2010, del 7 de juny
+              Normativa aplicable a Catalunya: Decret legislatiu 1/2024
             </span>
           </div>
         </div>
@@ -184,7 +184,7 @@ export default function Model650CaPage() {
             </p>
             <p style={{ marginBottom:"var(--space-4)" }}>
               A Catalunya, la gestió de l'impost correspon a l'Agència Tributària de
-              Catalunya (ATC) i es regeix per la Llei 19/2010, del 7 de juny, que estableix
+              Catalunya (ATC) i es regeix pel Decret legislatiu 1/2024, que estableix
               reduccions i bonificacions pròpies diferenciades de la normativa estatal.
             </p>
             <p>
@@ -260,8 +260,7 @@ export default function Model650CaPage() {
           <div className="eyebrow" style={{ color:"var(--slate)", marginBottom:"var(--space-4)" }}>CÀLCUL</div>
           <h2 className="h2" style={{ color:"var(--ink)", maxWidth:560 }}>Com es calcula la quota del Model 650</h2>
           <p className="body-lg" style={{ color:"var(--slate)", maxWidth:640, marginTop:"var(--space-6)" }}>
-            El Model 650 recull un embut de liquidació complet. Cada pas redueix
-            o incrementa la quota segons la normativa aplicable.
+            Exemple il·lustratiu d’una herència meritada el 2026 per a un cònjuge de 60 anys, patrimoni preexistent inferior a 500.000€, base imposable ja determinada de 385.000€ (inclou l’adquisició íntegra de l’habitatge habitual de 100.000€), sense altres reduccions ni ajustos. Es pressuposa el compliment dels requisits de la reducció per habitatge. Consulta les taules de l’<Link href="https://atc.gencat.cat/ca/tributs/isd/herencies/tarifa-coeficients-multiplicadors/">ATC</Link>.
           </p>
 
           <div style={{ marginTop:"var(--space-10)", background:"var(--surface)", borderRadius:12, border:"1px solid var(--mist)", padding:"var(--space-6)", maxWidth:720, overflowX:"auto" }}>
@@ -278,13 +277,13 @@ export default function Model650CaPage() {
             ))}
             <div style={{ display:"flex", justifyContent:"space-between", alignItems:"baseline", padding:"14px 0 4px", borderTop:"2px solid var(--mist)", marginTop:4 }}>
               <span style={{ fontSize:15, fontWeight:600, color:"var(--ink)" }}>QUOTA A INGRESSAR</span>
-              <span className="mono" style={{ fontSize:20, fontWeight:700, color:"var(--ulpiano-green)" }}>€ 1.179,00</span>
+              <span className="mono" style={{ fontSize:20, fontWeight:700, color:"var(--ulpiano-green)" }}>€ 213,00</span>
             </div>
           </div>
 
           {/* Tabla reducciones — SSR */}
           <div style={{ marginTop:"var(--space-12)" }}>
-            <h3 style={{ marginBottom:"var(--space-6)" }}>Reduccions a Catalunya (Llei 19/2010)</h3>
+            <h3 style={{ marginBottom:"var(--space-6)" }}>Reduccions a Catalunya (Codi tributari de Catalunya)</h3>
             <div style={{ overflowX:"auto" }}>
               <table className="mod-table">
                 <thead>
@@ -317,7 +316,7 @@ export default function Model650CaPage() {
           <div style={{ marginTop:"var(--space-10)" }}>
             {[
               { title:"Un 650 per hereu, coherent amb l'inventari", desc:"El motor fiscal pren les dades de l'inventari patrimonial (Model 660) i calcula la quota individual de cada hereu aplicant la normativa catalana vigent." },
-              { title:"Reduccions i bonificacions aplicades automàticament", desc:"Parentesc, vivenda habitual, empresa familiar, discapacitat — cada reducció s'aplica segons la Llei 19/2010 sense revisió manual de taules." },
+              { title:"Reduccions i bonificacions segons les dades de l’expedient", desc:"Parentesc, vivenda habitual, empresa familiar, discapacitat — el motor calcula les reduccions segons la normativa aplicable; el professional en revisa els requisits." },
               { title:"Alerta de extemporaneïtat abans del venciment", desc:"Ulpiano monitoritza la data de defunció i calcula el recàrrec per extemporaneïtat del Art. 27 LGT si l'expedient s'acosta al venciment del període voluntari." },
             ].map((item) => (
               <div key={item.title} style={{ marginBottom:"var(--space-8)" }}>
