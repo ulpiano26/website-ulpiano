@@ -38,7 +38,7 @@ const summaryTable = [
   },
   {
     field: "Base legal autonòmica",
-    value: "Llei 19/2010, Títol II (Arts. 15-23)",
+    value: "Decret legislatiu 1/2024, arts. 632-1 i seg. i 633-1 a 633-3",
   },
   {
     field: "Fet imposable",
@@ -55,30 +55,30 @@ const summaryTable = [
   },
   {
     field: "Administració competent",
-    value: "CA de residència habitual del donatari (ATC a Catalunya)",
+    value: "Immobles a Espanya: comunitat on estan situats; altres béns: residència habitual del donatari, amb regles especials per a no residents",
   },
   {
     field: "IRPF del donant",
-    value: "Guany patrimonial tributable en IRPF del transmitent",
+    value: "Pot haver-hi un guany patrimonial subjecte a l’IRPF, llevat d’excepcions",
   },
 ];
 
 const faqs = [
   {
     q: "Quina és la diferència entre el Model 651 i el Model 650?",
-    a: "El Model 651 liquida donacions (transmissions inter vivos gratuïtes): el donant transmet en vida. El Model 650 liquida successions (adquisicions mortis causa): els béns es transmeten per falleciment. Les reduccions i bonificacions són distintes — en general, la successió tributa menys que la donació a Catalunya gràcies a la bonificació fins al 99% en quota per a Grups I i II.",
+    a: "El Model 651 correspon a donacions en vida i el 650 a adquisicions per causa de mort. El cost depèn del bé, el parentiu, les reduccions, el patrimoni preexistent i, si escau, de l’IRPF del donant. A Catalunya no hi ha una reducció general per parentiu en donacions; les herències tenen reduccions i bonificacions pròpies.",
   },
   {
     q: "Té la donació implicacions en l'IRPF del donant?",
-    a: "Sí. A diferència de la successió, la donació genera un guany patrimonial en l'IRPF del donant per la diferència entre el valor d'adquisició i el valor real del bé en el moment de la donació. En successions, existeix l'exempció coneguda com a 'plusvàlua del mort' (Art. 33.3.b LIRPF). Aquesta tributació addicional en IRPF ha de valorar-se sempre en planificar una donació.",
+    a: "Pot generar un guany patrimonial per al donant si el bé s’ha revaloritzat; no passa necessàriament en totes les donacions. Hi ha supòsits d’exempció, com la transmissió de l’habitatge habitual per majors de 65 anys si es compleixen els requisits. Les pèrdues per transmissions lucratives entre vius no es computen. En les transmissions per defunció no es genera cap guany ni pèrdua per al causant (art. 33 LIRPF).",
   },
   {
     q: "Quin és el termini per presentar el Model 651?",
-    a: "A Catalunya, el termini general de presentació i ingrés és d’un mes des del dia en què té lloc l’acte o contracte de donació, segons l’ATC.",
+    a: "A Catalunya, el termini general per presentar i ingressar és d’un mes de data a data des de la donació. Si no hi ha dia equivalent en el mes de venciment, venç el darrer dia del mes; si és inhàbil, es trasllada al primer hàbil següent.",
   },
   {
     q: "Quines reduccions s'apliquen a les donacions a Catalunya?",
-    a: "La Llei 19/2010 (Títol II, Arts. 15-23) estableix reduccions per parentiu (fins a 196.000€ per a menors de 21 anys, 60.000€ per a Grup II), primera vivenda (95%, màx. 60.000€), empresa familiar (95%), discapacitat (120.000€ o 240.000€) i donacions dineraries per a primera vivenda. La bonificació en quota per a cònjuge i descendents pot arribar al 60%.",
+    a: "El Decret legislatiu 1/2024 preveu reduccions condicionades, entre elles el primer habitatge habitual dels descendents (95%, amb reducció màxima de 60.000 €, o 120.000 € si la discapacitat és com a mínim del 65%), empresa familiar i determinades aportacions a patrimonis protegits. No hi ha una reducció general de 60.000 € per parentiu ni una bonificació general del 60% en donacions. La tarifa reduïda dels grups I i II és progressiva (5%, 7% i 9%), subjecta a formalització en escriptura pública o resolució judicial i als altres requisits legals. Si inicialment no es formalitza en escriptura pública, s’ha d’elevar a pública en un mes des del lliurament o la celebració del negoci.",
   },
   {
     q: "Pot Ulpiano calcular i comparar donació vs herència?",
@@ -214,7 +214,7 @@ export default function Model651CaPage() {
               borderLeft: "3px solid var(--ulpiano-green)",
             }}
           >
-            Normativa a Catalunya: Llei 19/2010, Títol II (Arts. 15-23)
+            Normativa a Catalunya: Decret legislatiu 1/2024, arts. 632-1 i seg. i 633-1 a 633-3
           </div>
         </div>
       </section>
@@ -253,8 +253,8 @@ export default function Model651CaPage() {
               A diferència de les successions mortis causa (Model 650), on els
               béns es transmeten per falleciment del donant, en la donació ambdues
               parts estan vives. A Catalunya, la regulació específica es troba en
-              la Llei 19/2010, que estableix reduccions i bonificacions pròpies
-              del territori.
+              el Decret legislatiu 1/2024, que estableix reduccions específiques,
+              tarifes i coeficients.
             </p>
           </div>
 
@@ -287,9 +287,13 @@ export default function Model651CaPage() {
             <p style={{ fontSize: "16px", color: "var(--slate)", lineHeight: 1.6 }}>
               El subjecte passiu del Model 651 és el donatari, és a dir, la
               persona que rep la donació. És el donatari qui ha de presentar
-              l’autoliquidació davant de l’Agència Tributària de Catalunya (ATC).
-              El termini general és d’un mes des del dia en què té lloc l’acte
-              o contracte de donació.
+              l’autoliquidació davant de l’administració competent. Per a
+              residents a Espanya, les donacions d’immobles situats a Espanya
+              corresponen a la comunitat on radiquen; per als altres béns, es
+              té en compte la residència habitual del donatari segons el còmput
+              dels darrers cinc anys. En supòsits internacionals cal comprovar
+              la competència de l’AEAT. Si correspon a l’ATC, el termini general
+              és d’un mes de data a data.
             </p>
           </div>
 
@@ -331,13 +335,12 @@ export default function Model651CaPage() {
                     margin: 0,
                   }}
                 >
-                  Encara que l'autoliquidació la presenta el donatari, el donant
-                  ha d'incloure en la seva declaració de l'IRPF el guany
-                  patrimonial derivat de la donació. A diferència de les
-                  successions (Art. 33.3.b LIRPF), on existeix exempció per la
-                  'plusvàlua del mort', en les donacions aquesta exempció no
-                  aplica. Aquesta tributació addicional en IRPF ha de tenir-se
-                  en compte en planificar una donació.
+                  Encara que el donatari liquida l’ISD, el donant pot tenir un
+                  guany patrimonial en l’IRPF si el bé s’ha revaloritzat. Hi ha
+                  excepcions, com l’habitatge habitual de majors de 65 anys si
+                  es compleixen les condicions legals. No es computen les pèrdues
+                  derivades de donacions. En cas de defunció no es genera cap
+                  guany ni pèrdua per al causant (art. 33 LIRPF).
                 </p>
               </div>
             </div>
@@ -374,23 +377,29 @@ export default function Model651CaPage() {
                   <td>6 mesos</td>
                 </tr>
                 <tr>
-                  <td>Bonificació quota Grups I-II</td>
-                  <td>Fins al 60%</td>
-                  <td>Fins al 99%</td>
+                  <td>Benefici fiscal per parentiu</td>
+                  <td>Tarifa reduïda 5%, 7% i 9% per a grups I-II si escau</td>
+                  <td>99% de bonificació per al cònjuge; altres segons grup i base</td>
                 </tr>
                 <tr>
                   <td>IRPF del transmitent</td>
-                  <td>Sí (guany patrimonial)</td>
-                  <td>No (exempt Art. 33.3.b LIRPF)</td>
+                  <td>Possible guany; hi ha excepcions</td>
+                  <td>No es genera guany ni pèrdua (art. 33.3.b LIRPF)</td>
                 </tr>
                 <tr>
-                  <td>Reducció parentiu Grup II</td>
-                  <td>60.000€</td>
-                  <td>100.000€</td>
+                  <td>Reducció general per parentiu (grup II)</td>
+                  <td>No existeix en donacions</td>
+                  <td>100.000 € cònjuge, parella estable i fills de 21 anys o més; 50.000 € altres descendents de 21 anys o més; 30.000 € ascendents</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p style={{ marginTop: "var(--space-6)", color: "var(--slate)" }}>
+            Consulta les fonts oficials de l’ATC:{" "}
+            <a href="https://atc.gencat.cat/ca/tributs/isd/donacions/competencies/">administració competent</a>,{" "}
+            <a href="https://atc.gencat.cat/ca/tributs/isd/donacions/reduccions/">reduccions</a>{" "}i{" "}
+            <a href="https://atc.gencat.cat/ca/tributs/isd/donacions/tarifa-coeficients-multiplicadors/">tarifes i coeficients</a>.
+          </p>
         </div>
       </section>
 
@@ -414,8 +423,8 @@ export default function Model651CaPage() {
           <div style={{ maxWidth: 720, marginBottom: "var(--space-10)" }}>
             <ul style={{ fontSize: "16px", color: "var(--slate)", lineHeight: 1.8 }}>
               <li>
-                Càlcul automàtic de la quota de l'ISD a Catalunya amb reduccions
-                i bonificacions aplicables.
+                Càlcul automàtic de la quota de l'ISD a Catalunya amb reduccions,
+                tarifes i coeficients aplicables.
               </li>
               <li>
                 Comparador d'escenaris: quin seria el cost fiscal de la donació
