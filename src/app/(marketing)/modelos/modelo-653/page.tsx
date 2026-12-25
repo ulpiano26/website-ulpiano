@@ -27,27 +27,27 @@ const summaryTable = [
   { field: "Base legal estatal", value: "Art. 26.c) Ley 29/1987 (LISD) + Art. 51.2 RD 1629/1991 (RISD)" },
   { field: "Hecho imponible", value: "Extinción del usufructo y consolidación del pleno dominio en el nudo propietario" },
   { field: "Sujeto pasivo", value: "Nudo propietario que consolida el pleno dominio" },
-  { field: "Plazo", value: "6 meses desde la extinción del usufructo" },
-  { field: "Administración competente", value: "CA donde se presentó el Modelo 650 original" },
-  { field: "Modelo previo", value: "Modelo 650 (autoliquidación por nuda propiedad)" },
+  { field: "Plazo", value: "En Cataluña: 6 meses por fallecimiento del usufructuario vitalicio; 1 mes por vencimiento del temporal o extinción por otra causa" },
+  { field: "Administración competente", value: "Administración competente en el desmembramiento original" },
+  { field: "Modelo previo", value: "Modelo 650 (herencia) o 651 (donación), según el origen" },
 ];
 
 const faqs = [
   {
     q: "¿Cuándo nace la obligación de presentar el Modelo 653?",
-    a: "La obligación nace cuando se extingue el usufructo que fue constituido en la sucesión. La causa más habitual es el fallecimiento del usufructuario (cónyuge viudo). El plazo es de 6 meses desde la fecha de extinción, igual que en el Modelo 650.",
+    a: "En Cataluña, el impuesto se devenga al extinguirse el usufructo. El plazo es de seis meses si fallece el titular del usufructo vitalicio y de un mes si vence un usufructo temporal o se extingue por una causa distinta de la prevista. El cómputo es de fecha a fecha, con ajuste al siguiente día hábil si corresponde. En otras comunidades, consulta la Administración competente.",
   },
   {
     q: "¿Cómo se calcula la cuota del Modelo 653?",
-    a: "Se calcula la cuota que correspondería al pleno dominio del bien aplicando las normas vigentes en el momento de la desmembración original (fallecimiento del primer causante), y se resta la cuota que ya se ingresó por la nuda propiedad en el Modelo 650. La diferencia es la cuota complementaria.",
+    a: "Para el primer nudo propietario que consolida por la causa prevista, se parte del valor fiscal original del usufructo según su participación, se descuentan las reducciones pendientes aplicables y se aplica el tipo medio efectivo de la liquidación original de la nuda propiedad. Después se aplican los beneficios fiscales que correspondan.",
   },
   {
     q: "¿Se aplican las normas del momento de la consolidación o del momento del fallecimiento original?",
-    a: "Se aplican las normas y tipos vigentes en el momento del desmembramiento original (el fallecimiento que generó el Modelo 650), no las del momento de la consolidación. Sin embargo, la edad del usufructuario en el momento de la extinción puede afectar al cálculo de la valoración del usufructo.",
+    a: "Para el primer nudo propietario que consolida por la causa prevista, no se recalcula el usufructo usando la edad al extinguirse. Se utiliza el valor fiscal y el tipo medio originales. La transmisión posterior de la nuda propiedad y la extinción anticipada tienen reglas específicas.",
   },
   {
     q: "¿Qué ocurre si no se presentó correctamente el Modelo 650 en su momento?",
-    a: "La presentación del Modelo 653 puede revelar inconsistencias con la autoliquidación original. Si la nuda propiedad no se liquidó correctamente, la Administración puede regularizar ambas liquidaciones. Es recomendable revisar el expediente original antes de presentar el 653.",
+    a: "Conviene revisar la autoliquidación original y las correcciones notificadas por la Administración, pues pueden afectar a la liquidación de la consolidación. Una posible regularización está sujeta a las reglas y plazos aplicables.",
   },
   {
     q: "¿Puede Ulpiano simular la consolidación antes de que se extinga el usufructo?",
@@ -101,8 +101,7 @@ export default function Modelo653Page() {
               Modelo 653: Consolidación de Dominio
             </h1>
             <p className="body-lg" style={{ maxWidth: 640, color: "var(--mist)", marginBottom: "var(--space-6)" }}>
-              El Modelo 653 es la autoliquidación complementaria que el nudo propietario debe presentar cuando se extingue el usufructo
-              y consolida el pleno dominio sobre los bienes heredados. Es el cierre fiscal de una sucesión con desmembramiento del dominio.
+              El Modelo 653 permite liquidar el ISD cuando se consolida el dominio tras extinguirse un usufructo constituido por herencia o donación. La causa de extinción, el título original y quién consolida determinan el tratamiento fiscal.
             </p>
             <div style={{ display: "inline-block", padding: "var(--space-3) var(--space-4)", background: "var(--warning-bg)", borderRadius: "6px", fontSize: "13px", color: "var(--warning)" }}>
               Normativa: Art. 26.c) LISD + Art. 51.2 RISD
@@ -145,11 +144,11 @@ export default function Modelo653Page() {
             </div>
             <div>
               <h3>Renuncia del usufructuario</h3>
-              <p>Acto jurídico voluntario formalizado en escritura pública. La consolidación se produce en el momento de la renuncia.</p>
+              <p>En Cataluña, la renuncia se trata fiscalmente como donación: se compara la cuota del 651 con la del 653 y se presenta la mayor. Si el nudo propietario compra el usufructo, se compara con el modelo 600.</p>
             </div>
             <div>
               <h3>Vencimiento del plazo o cumplimiento de condición</h3>
-              <p>Si el usufructo fue constituido por tiempo determinado o condición, la consolidación opera al cumplirse el término o condición.</p>
+              <p>Si vence un usufructo temporal, en Cataluña el plazo del 653 es un mes desde la extinción. Comprueba el título constitutivo y la causa concreta.</p>
             </div>
           </div>
         </div>
@@ -164,25 +163,25 @@ export default function Modelo653Page() {
             La cuota complementaria del Modelo 653
           </h2>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-8)", maxWidth: 720 }}>
-            El cálculo del Modelo 653 se basa en determinar la diferencia entre lo que correspondería tributar por el pleno dominio en el momento
-            original del fallecimiento y lo ya ingresado por la nuda propiedad. Esta cuota complementaria representa el valor fiscal del usufructo
-            que se extingue.
+            Para el primer nudo propietario que consolida por la causa prevista en el título, la liquidación parte del valor fiscal del usufructo al constituirse, según la parte que consolida. No basta con restar dos cuotas.
           </p>
           <div className="mod-calc-steps">
             <div className="mod-calc-step">
               <div className="mod-calc-step-num">Paso 1</div>
               <div className="mod-calc-step-text">
-                Calcular la cuota del pleno dominio aplicando las normas vigentes en el momento del desmembramiento original (fallecimiento del primer
-                causante).
+                Identificar el valor original del usufructo correspondiente a la participación del nudo propietario y minorarlo en las reducciones pendientes aplicables.
               </div>
             </div>
             <div className="mod-calc-step">
               <div className="mod-calc-step-num">Paso 2</div>
               <div className="mod-calc-step-text">
-                Restar la cuota ya ingresada por la nuda propiedad en el Modelo 650 original. La diferencia es la cuota complementaria a ingresar.
+                Aplicar el tipo medio efectivo de la liquidación original de la nuda propiedad y los beneficios que correspondan. Los casos de transmisión posterior o extinción por otra causa requieren una liquidación específica.
               </div>
             </div>
           </div>
+          <p style={{ marginTop: "var(--space-6)", color: "var(--slate)", lineHeight: 1.7 }}>
+            Consulta las reglas de la <a href="https://atc.gencat.cat/es/tributs/isd/consolidacio-domini/termini/">ATC sobre plazos</a>, <a href="https://atc.gencat.cat/es/tributs/isd/consolidacio-domini/tributacio/">tributación y modelos aplicables</a> y el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1991-27678#a51">artículo 51 del RISD</a>. Cuando el desmembramiento fue oneroso o el nudo propietario recupera por la causa prevista un usufructo que había transmitido, pueden corresponder otros modelos o supuestos de no sujeción.
+          </p>
         </div>
       </section>
 
@@ -201,7 +200,7 @@ export default function Modelo653Page() {
               Simulación prospectiva: calcula el Modelo 653 antes de que se extinga el usufructo.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Comparación de escenarios: evalúa distintas causas de extinción (fallecimiento, renuncia, vencimiento) y su impacto fiscal.
+              Comparación de escenarios sucesorios para valorar la carga fiscal; las extinciones anticipadas requieren comprobar su tratamiento específico.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
               Integración con el Modelo 650: conecta la nuda propiedad original con la consolidación posterior.

@@ -27,27 +27,27 @@ const summaryTable = [
   { field: "Base legal estatal", value: "Art. 26.c) Llei 29/1987 (LISD) + Art. 51.2 RD 1629/1991 (RISD)" },
   { field: "Fet imposable", value: "Extinció de l'usdefruit i consolidació del ple domini en el nu propietari" },
   { field: "Subjecte passiu", value: "Nu propietari que consolida el ple domini" },
-  { field: "Termini", value: "6 mesos des de l'extinció de l'usdefruit" },
-  { field: "Administració competent", value: "CA on es va presentar el Model 650 original" },
-  { field: "Model previ", value: "Model 650 (autoliquidació per nua propietat)" },
+  { field: "Termini", value: "A Catalunya: 6 mesos per defunció de la persona titular de l'usdefruit vitalici; 1 mes per venciment del temporal o extinció per una altra causa" },
+  { field: "Administració competent", value: "Administració competent en el desmembrament original" },
+  { field: "Model previ", value: "Model 650 (herència) o 651 (donació), segons l'origen" },
 ];
 
 const faqs = [
   {
     q: "Quan neix l'obligació de presentar el Model 653?",
-    a: "L'obligació neix quan s'extingeix l'usdefruit que va ser constituït en la successió. La causa més habitual és el falleciment de l'usufructuari (cònjuge vidu). El termini és de 6 mesos des de la data d'extinció, igual que en el Model 650.",
+    a: "A Catalunya, l'impost es merita quan s'extingeix l'usdefruit. El termini és de sis mesos si mor la persona titular de l'usdefruit vitalici i d'un mes si venç un usdefruit temporal o s'extingeix per una causa diferent de la prevista. Es computa de data a data, amb ajust al següent dia hàbil si escau. En altres comunitats, consulta l'administració competent.",
   },
   {
     q: "Com es calcula la quota del Model 653?",
-    a: "Es calcula la quota que correspondria al ple domini del bé aplicant les normes vigents en el moment del desmembrament original (falleciment del primer causant), i es resta la quota que ja s'ha ingressat per la nua propietat en el Model 650. La diferència és la quota complementària.",
+    a: "Si el primer nu propietari consolida per la causa prevista, es parteix del valor fiscal original de l'usdefruit segons la seva participació, es resten les reduccions pendents aplicables i s'aplica el tipus mitjà efectiu de la liquidació original de la nua propietat. Després s'apliquen els beneficis fiscals que corresponguin.",
   },
   {
     q: "S'apliquen les normes del moment de la consolidació o del moment de la defunció original?",
-    a: "S'apliquen les normes i tipus vigents en el moment del desmembrament original (el falleciment que va generar el Model 650), no les del moment de la consolidació. Tanmateix, l'edat de l'usufructuari en el moment de l'extinció pot afectar al càlcul de la valoració de l'usdefruit.",
+    a: "Per al primer nu propietari que consolida per la causa prevista, no es recalcula l'usdefruit amb l'edat de la persona usufructuària en extingir-se. S'utilitza el valor fiscal i el tipus mitjà originals. La transmissió posterior de la nua propietat i l'extinció anticipada tenen regles específiques.",
   },
   {
     q: "Què passa si no es va presentar correctament el Model 650 en el seu moment?",
-    a: "La presentació del Model 653 pot revelar inconsistències amb l'autoliquidació original. Si la nua propietat no es va liquidar correctament, l'Administració pot regularitzar ambdues liquidacions. És recomanable revisar l'expedient original abans de presentar el 653.",
+    a: "Convé revisar l'autoliquidació original i les correccions notificades per l'Administració, ja que poden afectar la liquidació de la consolidació. Una possible regularització està subjecta a les regles i els terminis aplicables.",
   },
   {
     q: "Pot Ulpiano simular la consolidació abans que s'extingeixi l'usdefruit?",
@@ -101,7 +101,7 @@ export default function Model653PageCa() {
               Model 653: Consolidació de Domini
             </h1>
             <p className="body-lg" style={{ maxWidth: 640, color: "var(--mist)", marginBottom: "var(--space-6)" }}>
-              El Model 653 és l'autoliquidació complementària que el nu propietari ha de presentar quan s'extingeix l'usdefruit i consolida el ple domini sobre els béns heretats. És el tancament fiscal d'una successió amb desmembrament del domini.
+              El Model 653 permet liquidar l'ISD quan es consolida el domini després d'extingir-se un usdefruit constituït per herència o donació. La causa d'extinció, el títol original i qui consolida determinen el tractament fiscal.
             </p>
             <div style={{ display: "inline-block", padding: "var(--space-3) var(--space-4)", background: "var(--warning-bg)", borderRadius: "6px", fontSize: "13px", color: "var(--warning)" }}>
               Normativa: Art. 26.c) LISD + Art. 51.2 RISD
@@ -139,16 +139,16 @@ export default function Model653PageCa() {
           </h2>
           <div className="mod-obligados-grid">
             <div>
-              <h3>Falleciment de l'usufructuari</h3>
-              <p>La causa més habitual. L'usdefruit del cònjuge vidu s'extingeix amb el seu falleciment i els fills nous propietaris consoliden el ple domini.</p>
+              <h3>Defunció de la persona usufructuària</h3>
+              <p>La causa més habitual. L'usdefruit del cònjuge vidu s'extingeix amb la seva defunció i els fills nus propietaris consoliden el ple domini.</p>
             </div>
             <div>
-              <h3>Renúncia de l'usufructuari</h3>
-              <p>Acte jurídic voluntari formalitzat en escriptura pública. La consolidació es produeix en el moment de la renúncia.</p>
+              <h3>Renúncia de la persona usufructuària</h3>
+              <p>A Catalunya, la renúncia es tracta fiscalment com una donació: es compara la quota del 651 amb la del 653 i es presenta la més elevada. Si el nu propietari compra l'usdefruit, es compara amb el model 600.</p>
             </div>
             <div>
               <h3>Venciment del termini o compliment de condició</h3>
-              <p>Si l'usdefruit va ser constituït per temps determinat o condició, la consolidació opera al complir-se el termini o condició.</p>
+              <p>Si venç un usdefruit temporal, a Catalunya el termini del 653 és d'un mes des de l'extinció. Cal comprovar el títol constitutiu i la causa concreta.</p>
             </div>
           </div>
         </div>
@@ -163,22 +163,25 @@ export default function Model653PageCa() {
             La quota complementària del Model 653
           </h2>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-8)", maxWidth: 720 }}>
-            El càlcul del Model 653 es basa en determinar la diferència entre el que correspondria tributar pel ple domini en el moment original del falleciment i el ja ingressat per la nua propietat. Aquesta quota complementària representa el valor fiscal de l'usdefruit que s'extingeix.
+            Per al primer nu propietari que consolida per la causa prevista en el títol, la liquidació parteix del valor fiscal de l'usdefruit quan es va constituir, segons la part que consolida. No n'hi ha prou de restar dues quotes.
           </p>
           <div className="mod-calc-steps">
             <div className="mod-calc-step">
               <div className="mod-calc-step-num">Pas 1</div>
               <div className="mod-calc-step-text">
-                Calcular la quota del ple domini aplicant les normes vigents en el moment del desmembrament original (falleciment del primer causant).
+                Identificar el valor original de l'usdefruit corresponent a la participació del nu propietari i minorar-lo en les reduccions pendents aplicables.
               </div>
             </div>
             <div className="mod-calc-step">
               <div className="mod-calc-step-num">Pas 2</div>
               <div className="mod-calc-step-text">
-                Restar la quota ja ingressada per la nua propietat en el Model 650 original. La diferència és la quota complementària a ingressar.
+                Aplicar el tipus mitjà efectiu de la liquidació original de la nua propietat i els beneficis que corresponguin. Els casos de transmissió posterior o extinció per una altra causa requereixen una liquidació específica.
               </div>
             </div>
           </div>
+          <p style={{ marginTop: "var(--space-6)", color: "var(--slate)", lineHeight: 1.7 }}>
+            Consulta les regles de l'<a href="https://atc.gencat.cat/ca/tributs/isd/consolidacio-domini/termini/">ATC sobre terminis</a>, <a href="https://atc.gencat.cat/ca/tributs/isd/consolidacio-domini/tributacio/">tributació i models aplicables</a> i l'<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1991-27678#a51">article 51 del RISD</a>. Si el desmembrament va ser onerós o el nu propietari recupera per la causa prevista un usdefruit que havia transmès, poden correspondre altres models o supòsits de no-subjecció.
+          </p>
         </div>
       </section>
 
@@ -188,14 +191,14 @@ export default function Model653PageCa() {
             Amb Ulpiano
           </h2>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-6)", maxWidth: 640 }}>
-            Ulpiano permet simular la consolidació del domini abans que es produeixi l'extinció de l'usdefruit. Calcula la quota complementària prospectivament, permetent al professional planificar la càrrega fiscal total des de la constitució de l'usdefruit i comparar escenaris sucesoris.
+            Ulpiano permet simular la consolidació del domini abans que es produeixi l'extinció de l'usdefruit. Calcula la quota complementària prospectivament, permetent al professional planificar la càrrega fiscal total des de la constitució de l'usdefruit i comparar escenaris successoris.
           </p>
           <ul style={{ marginBottom: "var(--space-8)", paddingLeft: "var(--space-6)" }}>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
               Simulació prospectiva: calcula el Model 653 abans que s'extingeixi l'usdefruit.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Comparació d'escenaris: evalua distintes causes d'extinció (falleciment, renúncia, venciment) i el seu impacte fiscal.
+              Comparació d'escenaris successoris per valorar la càrrega fiscal; les extincions anticipades requereixen comprovar-ne el tractament específic.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
               Integració amb el Model 650: connecta la nua propietat original amb la consolidació posterior.
@@ -246,7 +249,7 @@ export default function Model653PageCa() {
             El cost fiscal de l'usdefruit, calculat abans de constituir-lo.
           </h2>
           <p className="body-lg" style={{ color: "var(--mist)", marginBottom: "var(--space-8)", maxWidth: 640 }}>
-            Sol·licita una demo i comprova com Ulpiano simula la consolidació de domini i compara escenaris sucesoris abans de prendre decisions.
+            Sol·licita una demo i comprova com Ulpiano simula la consolidació de domini i compara escenaris successoris abans de prendre decisions.
           </p>
           <div style={{ display: "flex", gap: "var(--space-4)", flexWrap: "wrap" }}>
             <a href="/ca/demo" className="btn-primary" style={{ padding: "var(--space-3) var(--space-6)", textDecoration: "none", borderRadius: "6px", background: "var(--ulpiano-green)", color: "var(--white)" }}>
