@@ -114,7 +114,7 @@ export default function ModelsPage() {
               >
                 <h3 className="h3">Model 651</h3>
                 <p style={{ color: "var(--slate)", marginBottom: "var(--space-md)" }}>
-                  Autoliquidació de l'ISD en donacions de béns mobles i drets.
+                  Autoliquidació de l'ISD en donacions de béns i drets.
                 </p>
                 <Link
                   href="/ca/models/model-651"
@@ -140,7 +140,7 @@ export default function ModelsPage() {
               >
                 <h3 className="h3">Model 652</h3>
                 <p style={{ color: "var(--slate)", marginBottom: "var(--space-md)" }}>
-                  Autoliquidació de l'ISD en donacions de béns immobles.
+                  Autoliquidació per l'adquisició d'una assegurança de vida per defunció.
                 </p>
                 <Link
                   href="/ca/models/model-652"
@@ -166,8 +166,7 @@ export default function ModelsPage() {
               >
                 <h3 className="h3">Model 653</h3>
                 <p style={{ color: "var(--slate)", marginBottom: "var(--space-md)" }}>
-                  Declaració d'herències per a qui per la seua entitat o
-                  naturalesa estiguin exemptes de l'ISD.
+                  Autoliquidació per consolidació del domini quan s'extingeix l'usdefruit en els supòsits subjectes a l'ISD.
                 </p>
                 <Link
                   href="/ca/models/model-653"
@@ -193,8 +192,7 @@ export default function ModelsPage() {
               >
                 <h3 className="h3">Model 660</h3>
                 <p style={{ color: "var(--slate)", marginBottom: "var(--space-md)" }}>
-                  Modificació de l'autoliquidació de l'ISD presentada
-                  anteriorment.
+                  Declaració de la successió amb l'inventari de béns, drets i deutes que acompanya el model 650.
                 </p>
                 <Link
                   href="/ca/models/model-660"
