@@ -6,7 +6,7 @@ import { Modelo653InteractiveShells } from "./Modelo653Client";
 export const metadata: Metadata = {
   title: "Modelo 653: consolidación de dominio",
   description:
-    "Modelo 653: extinción de usufructo y cuota complementaria (art. 26.c LISD). Simula la consolidación antes de constituir el usufructo.",
+    "Modelo 653: extinción de usufructo y cuota complementaria (art. 26.c LISD). Conoce cómo estimar la futura consolidación del dominio.",
   alternates: {
     canonical: "https://ulpiano.es/modelos/modelo-653",
     languages: {
@@ -51,7 +51,7 @@ const faqs = [
   },
   {
     q: "¿Puede Ulpiano simular la consolidación antes de que se extinga el usufructo?",
-    a: "Sí. Ulpiano permite ejecutar una simulación prospectiva: calcula la cuota complementaria que deberá pagar el nudo propietario cuando se produzca la consolidación, antes de que ocurra. Esto permite al profesional planificar la carga fiscal total de la operación sucesoria desde el inicio.",
+    a: "En los escenarios compatibles, Ulpiano muestra una estimación separada del coste fiscal de la futura consolidación. No se suma a la cuota a ingresar actual ni constituye una liquidación definitiva. Ulpiano no genera ni presenta el Modelo 653 oficial.",
   },
 ];
 
@@ -191,19 +191,17 @@ export default function Modelo653Page() {
             Con Ulpiano
           </h2>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-6)", maxWidth: 640 }}>
-            Ulpiano permite simular la consolidación del dominio antes de que se produzca la extinción del usufructo. Calcula la cuota complementaria
-            prospectivamente, permitiendo al profesional planificar la carga fiscal total desde la constitución del usufructo y comparar escenarios
-            sucesorios.
+            En los escenarios compatibles, Ulpiano muestra una estimación separada del coste fiscal de la futura consolidación. Permite comparar alternativas sin sumar esa proyección a la cuota a ingresar actual. No genera ni presenta el Modelo 653 oficial.
           </p>
           <ul style={{ marginBottom: "var(--space-8)", paddingLeft: "var(--space-6)" }}>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Simulación prospectiva: calcula el Modelo 653 antes de que se extinga el usufructo.
+              Proyección orientativa de la futura consolidación en los escenarios compatibles.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
               Comparación de escenarios sucesorios para valorar la carga fiscal; las extinciones anticipadas requieren comprobar su tratamiento específico.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Integración con el Modelo 650: conecta la nuda propiedad original con la consolidación posterior.
+              La proyección no sustituye la liquidación real ni el formulario oficial.
             </li>
           </ul>
           <div style={{ display: "flex", gap: "var(--space-4)", flexWrap: "wrap" }}>

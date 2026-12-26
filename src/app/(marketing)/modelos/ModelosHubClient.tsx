@@ -126,8 +126,7 @@ export function ModelosHubClient() {
             }}
           >
             Guía de cada modelo fiscal que interviene en una herencia o
-            donación. Qué es, cuándo se presenta, quién está obligado y cómo
-            Ulpiano lo genera automáticamente desde el expediente.
+            donación: qué es, cuándo se presenta y quién está obligado. Consulta qué documentos prepara Ulpiano según el territorio.
           </p>
         </div>
       </section>
@@ -313,7 +312,7 @@ export function ModelosHubClient() {
               margin: "0 auto",
             }}
           >
-            Cada modelo, generado desde el expediente. Sin rellenar formularios a mano.
+            Prepara la documentación fiscal desde el expediente.
           </h2>
           <p
             className="body-lg reveal"
@@ -324,8 +323,7 @@ export function ModelosHubClient() {
               ...stagger(1),
             }}
           >
-            Solicita una demo y comprueba cómo Ulpiano genera los Modelos 650,
-            651, 652, 653 y 660 desde un único expediente sucesorio.
+            Solicita una demo y comprueba cómo Ulpiano prepara los modelos disponibles según la normativa aplicable. La estimación de la futura consolidación no genera el Modelo 653 oficial.
           </p>
           <div
             className="reveal"

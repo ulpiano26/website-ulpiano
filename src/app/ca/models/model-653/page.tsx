@@ -6,7 +6,7 @@ import { Model653InteractiveShellsCa } from "./Model653Client";
 export const metadata: Metadata = {
   title: "Model 653: consolidació de domini",
   description:
-    "Model 653: extinció d'usdefruit i quota complementària (art. 26.c LISD). Simula la consolidació abans de constituir l'usdefruit.",
+    "Model 653: extinció d'usdefruit i quota complementària (art. 26.c LISD). Coneix com estimar la futura consolidació del domini.",
   alternates: {
     canonical: "https://ulpiano.es/ca/models/model-653",
     languages: {
@@ -51,7 +51,7 @@ const faqs = [
   },
   {
     q: "Pot Ulpiano simular la consolidació abans que s'extingeixi l'usdefruit?",
-    a: "Sí. Ulpiano permet executar una simulació prospectiva: calcula la quota complementària que haurà de pagar el nu propietari quan es produeixi la consolidació, abans que ocorri. Això permet al professional planificar la càrrega fiscal total de l'operació successòria des de l'inici.",
+    a: "En els escenaris compatibles, Ulpiano mostra una estimació separada del cost fiscal de la futura consolidació. No se suma a la quota a ingressar actual ni constitueix una liquidació definitiva. Ulpiano no genera ni presenta el Model 653 oficial.",
   },
 ];
 
@@ -191,17 +191,17 @@ export default function Model653PageCa() {
             Amb Ulpiano
           </h2>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-6)", maxWidth: 640 }}>
-            Ulpiano permet simular la consolidació del domini abans que es produeixi l'extinció de l'usdefruit. Calcula la quota complementària prospectivament, permetent al professional planificar la càrrega fiscal total des de la constitució de l'usdefruit i comparar escenaris successoris.
+            En els escenaris compatibles, Ulpiano mostra una estimació separada del cost fiscal de la futura consolidació. Permet comparar alternatives sense sumar aquesta projecció a la quota a ingressar actual. No genera ni presenta el Model 653 oficial.
           </p>
           <ul style={{ marginBottom: "var(--space-8)", paddingLeft: "var(--space-6)" }}>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Simulació prospectiva: calcula el Model 653 abans que s'extingeixi l'usdefruit.
+              Projecció orientativa de la futura consolidació en els escenaris compatibles.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
               Comparació d'escenaris successoris per valorar la càrrega fiscal; les extincions anticipades requereixen comprovar-ne el tractament específic.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Integració amb el Model 650: connecta la nua propietat original amb la consolidació posterior.
+              La projecció no substitueix la liquidació real ni el formulari oficial.
             </li>
           </ul>
           <div style={{ display: "flex", gap: "var(--space-4)", flexWrap: "wrap" }}>

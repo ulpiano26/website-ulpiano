@@ -200,10 +200,10 @@ export function FiscalidadClient() {
                     <div className="w-2.5 h-2.5 rounded-full bg-red-400/80" />
                     <div className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
                     <div className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
-                    <span className="text-[12px] font-medium text-white/50 ml-3">Modelo 650 — Heredero 1 de 3</span>
+                    <span className="text-[12px] font-medium text-white/50 ml-3">Modelo 650 — Ejemplo ficticio</span>
                   </div>
                   <div className="bg-emerald-500/20 text-emerald-400 text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider flex items-center gap-1">
-                    <CheckCircle2 size={12} /> Normativa actualizada
+                    <CheckCircle2 size={12} /> Catalunya · 2026
                   </div>
                 </div>
                 
@@ -214,22 +214,25 @@ export function FiscalidadClient() {
                       MODELO 650
                     </div>
                     <div className="text-sm font-medium text-slate-500 mt-1">
-                      Impuesto sobre Sucesiones — Autoliquidación
+                      Ejemplo ilustrativo · cónyuge supérstite de 60 años
                     </div>
                   </div>
+
+                  <p className="text-xs leading-relaxed text-slate-600 mb-4">Devengo en 2026, normativa fiscal catalana aplicable, patrimonio preexistente hasta 500.000 € y sin otras reducciones ni ajustes.</p>
 
                   {/* Simulated rows */}
                   <div className="border border-slate-200 rounded-lg overflow-hidden mb-6">
                     {[
-                      { label: "Base imponible", value: "€ 334.200,00" },
-                      { label: "Reducciones aplicadas", value: "− € 100.000,00" },
+                      { label: "Base imponible individual", value: "€ 334.200,00" },
+                      { label: "Reducción por parentesco", value: "− € 100.000,00" },
                       { label: "Base liquidable", value: "€ 234.200,00" },
-                      { label: "Cuota íntegra", value: "€ 28.104,00" },
-                      { label: "Bonificación CA (99%)", value: "− € 27.822,96" },
+                      { label: "Cuota íntegra", value: "€ 28.814,00" },
+                      { label: "Coeficiente multiplicador", value: "1,0000" },
+                      { label: "Bonificación del cónyuge (99%)", value: "− € 28.525,86" },
                     ].map((row, i) => (
-                      <div key={row.label} className={`flex justify-between items-center px-4 py-2.5 text-[13px] ${i > 0 ? 'border-t border-slate-100' : ''}`}>
+                      <div key={row.label} className={`flex justify-between items-center gap-2 px-4 py-2.5 text-[13px] ${i > 0 ? 'border-t border-slate-100' : ''}`}>
                         <span className="text-slate-600">{row.label}</span>
-                        <span className="font-mono text-ink font-medium">{row.value}</span>
+                        <span className="font-mono text-ink font-medium shrink-0">{row.value}</span>
                       </div>
                     ))}
                   </div>
@@ -237,13 +240,13 @@ export function FiscalidadClient() {
                   {/* Total */}
                   <div className="flex justify-between items-center pt-4 border-t-2 border-emerald-500">
                     <span className="text-sm font-bold text-ink">Cuota a ingresar</span>
-                    <span className="font-mono text-xl font-bold text-emerald-600">€ 281,04</span>
+                    <span className="font-mono text-xl font-bold text-emerald-600">€ 288,14</span>
                   </div>
 
                   {/* Badge */}
                   <div className="mt-6 flex items-center gap-2">
                     <span className="bg-emerald-50 text-emerald-700 text-[11px] font-semibold px-2.5 py-1 rounded-md border border-emerald-100">
-                      Bonificación Grupo II · Catalunya
+                      Bonificación del cónyuge · Catalunya
                     </span>
                   </div>
                 </div>

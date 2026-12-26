@@ -5,7 +5,7 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: "Models 650, 651, 652, 653 i 660",
   description:
-    "Guia dels models de l'ISD: 650, 651, 652, 653 i 660. Quan es presenten i com Ulpiano els genera des de l'expedient successori.",
+    "Guia dels models de l'ISD: 650, 651, 652, 653 i 660. Quan es presenten i quins documents prepara Ulpiano segons el territori.",
   alternates: {
     canonical: "https://ulpiano.es/ca/models",
     languages: {
@@ -48,8 +48,7 @@ export default function ModelsPage() {
               </h1>
               <p className="body-lg">
                 Guia completa dels cinc models (650, 651, 652, 653 i 660) per a
-                presentar l'ISD. Sabem quan es presenten i com Ulpiano els
-                genera automàticament des de l'expedient.
+                presentar l'ISD: quan es presenten i quins documents prepara Ulpiano segons el territori.
               </p>
             </div>
           </div>
@@ -272,11 +271,10 @@ export default function ModelsPage() {
               }}
             >
               <h3 className="h3" style={{ color: "var(--white)", marginBottom: "var(--space-md)" }}>
-                Genera els models automàticament amb Ulpiano
+                Prepara la documentació fiscal amb Ulpiano
               </h3>
               <p style={{ marginBottom: "var(--space-md)" }}>
-                Ulpiano calcula i genera els models 650, 651, 652 i 660 de
-                forma automàtica a partir de les dades de l'expedient.
+                Ulpiano prepara els models disponibles segons la normativa aplicable a partir de les dades de l'expedient. L'estimació de la futura consolidació no genera el model 653 oficial.
               </p>
               <Link
                 href="/ca/solucions/fiscalitat-successoria"

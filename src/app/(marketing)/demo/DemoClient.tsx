@@ -56,7 +56,7 @@ const COPY = {
     stats: [
       { number: "25", unit: "min", label: "Sin diapositivas. Directamente sobre el producto." },
       { number: "35%", unit: "", label: "Reducción media en tiempo de gestión por expediente." },
-      { number: "100%", unit: "", label: "Derecho foral catalán integrado (CCCat, Llei 19/2010)." },
+      { number: "CAT", unit: "", label: "Demo de una sucesión con normativa catalana." },
     ],
     whatEyebrow: "Qué verás en la sesión",
     whatTitle: "Un caso real, de principio a fin",
@@ -69,7 +69,7 @@ const COPY = {
       },
       {
         title: "Cálculo del ISD con norma citada",
-        desc: "La cuota de cada heredero según la Llei 19/2010, con reducciones y bonificaciones aplicadas.",
+        desc: "Desglose de la cuota de cada heredero con reducciones y bonificaciones aplicables al caso.",
       },
       {
         title: "Cuaderno particional generado",
@@ -147,7 +147,7 @@ const COPY = {
       },
       {
         q: "¿La demo cubre la normativa de mi comunidad?",
-        a: "Actualmente la plataforma cubre el derecho foral catalán (CCCat, Llei 19/2010). La demo se centra en un expediente con domicilio en Catalunya.",
+        a: "La demo estándar se centra en un caso catalán. El derecho civil y la normativa fiscal del ISD se determinan por separado, según el caso y la fecha de devengo. La normativa autonómica vigente se recoge en el libro sexto del Código tributario de Catalunya (Decreto Legislativo 1/2024). Para otros casos, consúltanos antes de la demo.",
       },
       {
         q: "¿Cuánto tarda la respuesta?",
@@ -169,7 +169,7 @@ const COPY = {
     stats: [
       { number: "25", unit: "min", label: "Sense diapositives. Directament sobre el producte." },
       { number: "35%", unit: "", label: "Reducció mitjana en temps de gestió per expedient." },
-      { number: "100%", unit: "", label: "Dret foral català integrat (CCCat, Llei 19/2010)." },
+      { number: "CAT", unit: "", label: "Demo d’una successió amb normativa catalana." },
     ],
     whatEyebrow: "Què veuràs a la sessió",
     whatTitle: "Un cas real, de principi a fi",
@@ -182,7 +182,7 @@ const COPY = {
       },
       {
         title: "Càlcul de l'ISD amb norma citada",
-        desc: "La quota de cada hereu segons la Llei 19/2010, amb reduccions i bonificacions aplicades.",
+        desc: "Desglossament de la quota de cada hereu amb les reduccions i bonificacions aplicables al cas.",
       },
       {
         title: "Quadern particional generat",
@@ -260,7 +260,7 @@ const COPY = {
       },
       {
         q: "La demo cobreix la normativa de la meva comunitat?",
-        a: "Ara mateix la plataforma cobreix el dret foral català (CCCat, Llei 19/2010). La demo se centra en un expedient amb domicili a Catalunya.",
+        a: "La demo estàndard se centra en un cas català. El dret civil i la normativa fiscal de l’ISD es determinen per separat, segons el cas i la data de meritació. La normativa autonòmica vigent es recull al llibre sisè del Codi tributari de Catalunya (Decret legislatiu 1/2024). Per a altres casos, consulta’ns abans de la demo.",
       },
       {
         q: "Quant triga la resposta?",

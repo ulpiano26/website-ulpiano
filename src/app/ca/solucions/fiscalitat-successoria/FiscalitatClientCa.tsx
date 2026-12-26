@@ -200,10 +200,10 @@ export function FiscalitatClientCa() {
                     <div className="w-2.5 h-2.5 rounded-full bg-red-400/80" />
                     <div className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
                     <div className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
-                    <span className="text-[12px] font-medium text-white/50 ml-3">Model 650 — Hereu 1 de 3</span>
+                    <span className="text-[12px] font-medium text-white/50 ml-3">Model 650 — Exemple fictici</span>
                   </div>
                   <div className="bg-emerald-500/20 text-emerald-400 text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider flex items-center gap-1">
-                    <CheckCircle2 size={12} /> Normativa actualitzada
+                    <CheckCircle2 size={12} /> Catalunya · 2026
                   </div>
                 </div>
                 
@@ -214,22 +214,25 @@ export function FiscalitatClientCa() {
                       MODEL 650
                     </div>
                     <div className="text-sm font-medium text-slate-500 mt-1">
-                      Impost sobre Successions — Autoliquidació
+                      Exemple il·lustratiu · cònjuge supervivent de 60 anys
                     </div>
                   </div>
+
+                  <p className="text-xs leading-relaxed text-slate-600 mb-4">Meritació el 2026, normativa fiscal catalana aplicable, patrimoni preexistent fins a 500.000 € i sense altres reduccions ni ajustos.</p>
 
                   {/* Simulated rows */}
                   <div className="border border-slate-200 rounded-lg overflow-hidden mb-6">
                     {[
-                      { label: "Base imposable", value: "€ 334.200,00" },
-                      { label: "Reduccions aplicades", value: "− € 100.000,00" },
+                      { label: "Base imposable individual", value: "€ 334.200,00" },
+                      { label: "Reducció per parentiu", value: "− € 100.000,00" },
                       { label: "Base liquidable", value: "€ 234.200,00" },
-                      { label: "Quota íntegra", value: "€ 28.104,00" },
-                      { label: "Bonificació CA (99%)", value: "− € 27.822,96" },
+                      { label: "Quota íntegra", value: "€ 28.814,00" },
+                      { label: "Coeficient multiplicador", value: "1,0000" },
+                      { label: "Bonificació del cònjuge (99%)", value: "− € 28.525,86" },
                     ].map((row, i) => (
-                      <div key={row.label} className={`flex justify-between items-center px-4 py-2.5 text-[13px] ${i > 0 ? 'border-t border-slate-100' : ''}`}>
+                      <div key={row.label} className={`flex justify-between items-center gap-2 px-4 py-2.5 text-[13px] ${i > 0 ? 'border-t border-slate-100' : ''}`}>
                         <span className="text-slate-600">{row.label}</span>
-                        <span className="font-mono text-ink font-medium">{row.value}</span>
+                        <span className="font-mono text-ink font-medium shrink-0">{row.value}</span>
                       </div>
                     ))}
                   </div>
@@ -237,13 +240,13 @@ export function FiscalitatClientCa() {
                   {/* Total */}
                   <div className="flex justify-between items-center pt-4 border-t-2 border-emerald-500">
                     <span className="text-sm font-bold text-ink">Quota a ingressar</span>
-                    <span className="font-mono text-xl font-bold text-emerald-600">€ 281,04</span>
+                    <span className="font-mono text-xl font-bold text-emerald-600">€ 288,14</span>
                   </div>
 
                   {/* Badge */}
                   <div className="mt-6 flex items-center gap-2">
                     <span className="bg-emerald-50 text-emerald-700 text-[11px] font-semibold px-2.5 py-1 rounded-md border border-emerald-100">
-                      Bonificació Grup II · Catalunya
+                      Bonificació del cònjuge · Catalunya
                     </span>
                   </div>
                 </div>

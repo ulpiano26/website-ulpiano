@@ -4,7 +4,7 @@ import { ModelosHubClient } from "./ModelosHubClient";
 export const metadata: Metadata = {
   title: "Modelos 650, 651, 652, 653 y 660",
   description:
-    "Guía de los modelos del ISD: 650, 651, 652, 653 y 660. Cuándo se presentan y cómo Ulpiano los genera desde el expediente sucesorio.",
+    "Guía de los modelos del ISD: 650, 651, 652, 653 y 660. Cuándo se presentan y qué documentos prepara Ulpiano según el territorio.",
   alternates: {
     canonical: "https://ulpiano.es/modelos",
     languages: {
