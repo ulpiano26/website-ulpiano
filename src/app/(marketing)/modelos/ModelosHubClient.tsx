@@ -54,14 +54,14 @@ const modelos = [
   },
   {
     number: "652",
-    name: "Autoliquidación de Seguros de Vida",
-    desc: "La tributación del capital percibido por el beneficiario del seguro.",
+    name: "Seguros de vida (Cataluña)",
+    desc: "Autoliquidación parcial de seguros sujetos a sucesiones cuando procede.",
     href: "/modelos/modelo-652",
     icon: Shield,
   },
   {
     number: "653",
-    name: "Consolidación de Dominio",
+    name: "Consolidación de dominio (Cataluña)",
     desc: "La cuota complementaria por extinción de usufructo.",
     href: "/modelos/modelo-653",
     icon: Layers,
@@ -126,7 +126,7 @@ export function ModelosHubClient() {
             }}
           >
             Guía de cada modelo fiscal que interviene en una herencia o
-            donación: qué es, cuándo se presenta y quién está obligado. Consulta qué documentos prepara Ulpiano según el territorio.
+            donación: qué es, cuándo se presenta y quién está obligado. La numeración y el uso de los modelos varían según la administración; los modelos 652 y 653 de esta guía son de Cataluña. Consulta qué documentos prepara Ulpiano según el territorio.
           </p>
         </div>
       </section>
@@ -236,8 +236,8 @@ export function ModelosHubClient() {
                 {[
                   { n: "660", label: "Inventario de bienes", note: "Siempre" },
                   { n: "650", label: "Autoliquidación por heredero", note: "Siempre" },
-                  { n: "652", label: "Seguros de vida", note: "Si hay seguro" },
-                  { n: "653", label: "Consolidación", note: "Cuando se extinga el usufructo" },
+                  { n: "652", label: "Seguros de vida (Cataluña)", note: "Si procede un pago a cuenta" },
+                  { n: "653", label: "Consolidación (Cataluña)", note: "Extinción sujeta al ISD" },
                 ].map((item) => (
                   <div
                     key={item.n}
@@ -323,7 +323,7 @@ export function ModelosHubClient() {
               ...stagger(1),
             }}
           >
-            Solicita una demo y comprueba cómo Ulpiano prepara los modelos disponibles según la normativa aplicable. La estimación de la futura consolidación no genera el Modelo 653 oficial.
+            Solicita una demo y comprueba cómo Ulpiano prepara los modelos disponibles según la normativa aplicable. Los modelos catalanes 652 y 653 no están disponibles para generación oficial en Ulpiano.
           </p>
           <div
             className="reveal"

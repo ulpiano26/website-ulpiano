@@ -4,9 +4,9 @@ import { ModelNav } from "@/components/modelos/ModelNav";
 import { Modelo653InteractiveShells } from "./Modelo653Client";
 
 export const metadata: Metadata = {
-  title: "Modelo 653: consolidación de dominio",
+  title: "Modelo 653 en Cataluña: consolidación de dominio",
   description:
-    "Modelo 653: extinción de usufructo y cuota complementaria (art. 26.c LISD). Conoce cómo estimar la futura consolidación del dominio.",
+    "Modelo 653 de Cataluña: extinción del usufructo, plazos y cuota complementaria. Conoce cómo estimar la futura consolidación del dominio.",
   alternates: {
     canonical: "https://ulpiano.es/modelos/modelo-653",
     languages: {
@@ -98,10 +98,10 @@ export default function Modelo653Page() {
               MODELO FISCAL
             </div>
             <h1 className="h1" style={{ color: "var(--white)", marginBottom: "var(--space-6)" }}>
-              Modelo 653: Consolidación de Dominio
+              Modelo 653 en Cataluña: consolidación de dominio
             </h1>
             <p className="body-lg" style={{ maxWidth: 640, color: "var(--mist)", marginBottom: "var(--space-6)" }}>
-              El Modelo 653 permite liquidar el ISD cuando se consolida el dominio tras extinguirse un usufructo constituido por herencia o donación. La causa de extinción, el título original y quién consolida determinan el tratamiento fiscal.
+              En Cataluña, el Modelo 653 permite liquidar el ISD cuando se consolida el dominio tras extinguirse un usufructo constituido por herencia o donación. La causa de extinción, el título original y quién consolida determinan el tratamiento fiscal.
             </p>
             <div style={{ display: "inline-block", padding: "var(--space-3) var(--space-4)", background: "var(--warning-bg)", borderRadius: "6px", fontSize: "13px", color: "var(--warning)" }}>
               Normativa: Art. 26.c) LISD + Art. 51.2 RISD
@@ -237,7 +237,7 @@ export default function Modelo653Page() {
             </a>
             <a href="/modelos/modelo-652" style={{ display: "block" }}>
               <h4>Modelo 652</h4>
-              <p>Autoliquidación de seguros de vida en sucesiones.</p>
+              <p>Modelo catalán de seguros de vida sujetos a sucesiones.</p>
             </a>
           </div>
         </div>

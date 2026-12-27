@@ -4,9 +4,9 @@ import { ModelNavCa } from "@/components/modelos/ModelNavCa";
 import { Model653InteractiveShellsCa } from "./Model653Client";
 
 export const metadata: Metadata = {
-  title: "Model 653: consolidació de domini",
+  title: "Model 653 a Catalunya: consolidació de domini",
   description:
-    "Model 653: extinció d'usdefruit i quota complementària (art. 26.c LISD). Coneix com estimar la futura consolidació del domini.",
+    "Model 653 de Catalunya: extinció de l'usdefruit, terminis i quota complementària. Coneix com estimar la futura consolidació del domini.",
   alternates: {
     canonical: "https://ulpiano.es/ca/models/model-653",
     languages: {
@@ -98,10 +98,10 @@ export default function Model653PageCa() {
               MODEL FISCAL
             </div>
             <h1 className="h1" style={{ color: "var(--white)", marginBottom: "var(--space-6)" }}>
-              Model 653: Consolidació de Domini
+              Model 653 a Catalunya: consolidació de domini
             </h1>
             <p className="body-lg" style={{ maxWidth: 640, color: "var(--mist)", marginBottom: "var(--space-6)" }}>
-              El Model 653 permet liquidar l'ISD quan es consolida el domini després d'extingir-se un usdefruit constituït per herència o donació. La causa d'extinció, el títol original i qui consolida determinen el tractament fiscal.
+              A Catalunya, el Model 653 permet liquidar l'ISD quan es consolida el domini després d'extingir-se un usdefruit constituït per herència o donació. La causa d'extinció, el títol original i qui consolida determinen el tractament fiscal.
             </p>
             <div style={{ display: "inline-block", padding: "var(--space-3) var(--space-4)", background: "var(--warning-bg)", borderRadius: "6px", fontSize: "13px", color: "var(--warning)" }}>
               Normativa: Art. 26.c) LISD + Art. 51.2 RISD
@@ -237,7 +237,7 @@ export default function Model653PageCa() {
             </a>
             <a href="/ca/models/model-652" style={{ display: "block" }}>
               <h4>Model 652</h4>
-              <p>Autoliquidació d'assegurances de vida en successions.</p>
+              <p>Model català d'assegurances de vida subjectes a successions.</p>
             </a>
           </div>
         </div>

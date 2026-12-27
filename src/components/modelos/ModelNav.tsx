@@ -5,8 +5,8 @@ import Link from "next/link";
 const items = [
   { id: "650", label: "Sucesiones", href: "/modelos/modelo-650" },
   { id: "651", label: "Donaciones", href: "/modelos/modelo-651" },
-  { id: "652", label: "Seguros",    href: "/modelos/modelo-652" },
-  { id: "653", label: "Consolidación", href: "/modelos/modelo-653" },
+  { id: "652", label: "Seguros (CAT)",    href: "/modelos/modelo-652" },
+  { id: "653", label: "Consolidación (CAT)", href: "/modelos/modelo-653" },
   { id: "660", label: "Inventario", href: "/modelos/modelo-660" },
 ];
 

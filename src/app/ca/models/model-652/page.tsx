@@ -4,9 +4,9 @@ import { ModelNavCa } from "@/components/modelos/ModelNavCa";
 import { Model652InteractiveShellsCa } from "./Model652Client";
 
 export const metadata: Metadata = {
-  title: "Model 652: assegurances de vida en successions",
+  title: "Model 652 a Catalunya: assegurances de vida",
   description:
-    "Model 652: tributació de l'assegurança de vida si el beneficiari no és el prenedor. Termini de 6 mesos, reduccions catalanes i generació automàtica.",
+    "Model 652 de Catalunya: assegurances de vida subjectes a successions, quan escau el pagament a compte, diferències amb el 651 i reduccions.",
   alternates: {
     canonical: "https://ulpiano.es/ca/models/model-652",
     languages: {
@@ -26,17 +26,21 @@ const summaryTable = [
   { field: "Denominació oficial", value: "Autoliquidació de l'ISD — Assegurances de Vida" },
   { field: "Base legal estatal", value: "Art. 9.c) Llei 29/1987 (LISD) + Art. 39 RD 1629/1991 (RISD)" },
   { field: "Base legal autonòmica", value: "Codi tributari de Catalunya (art. 631-5 per a la reducció per assegurances de vida)" },
-  { field: "Fet imposable", value: "Percepció de quantitats per assegurances de vida quan el beneficiari és persona diferent del prenedor" },
+  { field: "Fet imposable", value: "Percepció d'assegurances de vida per defunció en els supòsits subjectes a successions" },
   { field: "Subjecte passiu", value: "El beneficiari de l'assegurança de vida" },
   { field: "Termini", value: "6 mesos des de la data de defunció de l'assegurat" },
-  { field: "Administració competent", value: "CA de residència habitual del causant (ATC a Catalunya)" },
+  { field: "Administració competent", value: "Agència Tributària de Catalunya (ATC), quan sigui l’administració competent" },
   { field: "Relació amb altres models", value: "Si s’hereten altres béns, el 652 és un pagament a compte quan s’utilitza per avançar el cobrament" },
 ];
 
 const faqs = [
   {
     q: "Quan es presenta el Model 652 si també s’hereten altres béns?",
-    a: "A Catalunya, si també heretes altres béns, pots declarar l’assegurança de vida subjecta a successions directament amb els models 660 i 650. Si en vols avançar el cobrament, pots presentar abans el 652 com a autoliquidació parcial a compte. Després cal incloure l’assegurança i la resta de béns en la declaració global i descomptar la quota pagada amb el 652.",
+    a: "A Catalunya, si també heretes altres béns, pots declarar l’assegurança de vida subjecta a successions directament amb els models 660 i 650. Si en vols avançar el cobrament i encara no has presentat la declaració de l'herència, pots presentar el 652 com a autoliquidació parcial a compte. Després cal incloure l’assegurança i la resta de béns en la declaració global i descomptar la quota pagada amb el 652.",
+  },
+  {
+    q: "Quan correspon el Model 651 en lloc del 652?",
+    a: "Si l'assegurança individual té un prenedor diferent de la persona assegurada i de qui cobra, es declara en la modalitat de donacions amb el model 651, no el 652. Les assegurances col·lectives per defunció es regeixen per la modalitat de successions. Consulta la guia de l'ATC segons el teu cas.",
   },
   {
     q: "Quina reducció específica existeix per a assegurances de vida a Catalunya?",
@@ -44,7 +48,7 @@ const faqs = [
   },
   {
     q: "Quin termini hi ha per al Model 652?",
-    a: "El termini és de 6 mesos des de la data de defunció de l'assegurat, el mateix que rige per al Model 650. Es pot sol·licitar una pròrroga de 6 mesos addicionals dins dels primers 5 mesos (Art. 68 RISD), que comporta interessos de demora.",
+    a: "El termini és de 6 mesos des de la data de defunció de l'assegurat, el mateix que regeix per al Model 650. Es pot sol·licitar una pròrroga de 6 mesos addicionals dins dels primers 5 mesos (Art. 68 RISD), que comporta interessos de demora.",
   },
   {
     q: "Com es declara l’assegurança en el 660 i el 650 si ja s’ha presentat el 652?",
@@ -52,7 +56,7 @@ const faqs = [
   },
   {
     q: "Pot Ulpiano generar el Model 652 automàticament?",
-    a: "Sí. Ulpiano incorpora les assegurances de vida com a categoria dins de l'inventari patrimonial. Quan es registra una pòlissa amb beneficiari diferent del prenedor, el motor fiscal genera automàticament el Model 652 amb la quota calculada, les reduccions aplicades i la normativa citada, conectat amb la resta de models de l'expedient.",
+    a: "No. En els escenaris compatibles, el motor fiscal té en compte assegurances de vida subjectes a successions i les seves reduccions. El 652 oficial es tramita per separat a l'ATC quan correspon.",
   },
 ];
 
@@ -99,13 +103,13 @@ export default function Model652PageCa() {
               MODEL FISCAL
             </div>
             <h1 className="h1" style={{ color: "var(--white)", marginBottom: "var(--space-6)" }}>
-              Model 652: Autoliquidació d'Assegurances de Vida
+              Model 652 a Catalunya: assegurances de vida
             </h1>
             <p className="body-lg" style={{ maxWidth: 640, color: "var(--mist)", marginBottom: "var(--space-6)" }}>
-              El Model 652 és el formulari d'autoliquidació de l'Impost sobre Successions i Donacions (ISD) per a la tributació del capital percebut per assegurances de vida quan el beneficiari és persona diferent del prenedor de la pòlissa, i la percepció es produeix per causa de mort.
+              El model 652 de l'ATC permet declarar determinades assegurances de vida per defunció subjectes a successions. No totes les assegurances tributen amb aquest model: cal distingir el prenedor, la persona assegurada i la beneficiària.
             </p>
             <div style={{ display: "inline-block", padding: "var(--space-3) var(--space-4)", background: "var(--warning-bg)", borderRadius: "6px", fontSize: "13px", color: "var(--warning)" }}>
-              Normativa: Art. 9.c) LISD + Llei 19/2010 (Art. 10)
+              Normativa: Llei 29/1987 (ISD) i Decret legislatiu 1/2024 (art. 631-5, reducció)
             </div>
           </div>
         </div>
@@ -120,10 +124,10 @@ export default function Model652PageCa() {
             Què és el Model 652?
           </h2>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-6)", maxWidth: 720 }}>
-            A Catalunya, el Model 652 s’utilitza en determinats supòsits d’assegurances de vida per causa de mort subjectes a la modalitat de successions.
+            A Catalunya, si també s'hereten altres béns i encara no s'ha presentat la declaració de l'herència, el model 652 permet avançar el cobrament d'una assegurança de vida subjecta a successions.
           </p>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-8)", maxWidth: 720 }}>
-            Si també s’hereten altres béns, es pot incloure l’assegurança directament en els models 660 i 650. Si es presenta abans el 652 per avançar-ne el cobrament, és una autoliquidació parcial: en la declaració global es torna a incloure l’assegurança i es descompta la quota ja ingressada. Consulta la{" "}
+            Si també s’hereten altres béns, es pot incloure l’assegurança directament en els models 660 i 650. Si ja s'ha presentat l'herència, correspon una complementària d'aquests models; si només es rep l'assegurança, cal comprovar l'administració competent. Si es presenta abans el 652 per avançar-ne el cobrament, és una autoliquidació parcial: en la declaració global es torna a incloure l’assegurança i es descompta la quota ja ingressada. Consulta la{" "}
             <a href="https://atc.gencat.cat/ca/tributs/isd/assegurances-vida/declarar-asseguranca-vida/">guia de l’ATC sobre assegurances de vida</a>.
           </p>
           <div style={{ marginTop: "var(--space-8)" }}>
@@ -147,12 +151,12 @@ export default function Model652PageCa() {
           </h2>
           <div className="mod-obligados-grid">
             <div>
-              <h3>Beneficiari diferent del prenedor</h3>
-              <p>La condició principal: qui cobra l'assegurança ha de ser diferent de qui pagava les primes.</p>
+              <h3>Prenedor, assegurat i beneficiari</h3>
+              <p>En una assegurança individual, si prenedor i assegurat coincideixen i cobra una altra persona, s'aplica la modalitat de successions. També les assegurances col·lectives per defunció tenen aquest tractament.</p>
             </div>
             <div>
-              <h3>Percepció per causa de mort</h3>
-              <p>El fet que origina el cobrament és el falleciment de l'assegurat. No aplica a assegurances de vida en vida o invalidesa.</p>
+              <h3>Quan correspon el 651</h3>
+              <p>Quan en una pòlissa individual per defunció el prenedor no és l'assegurat ni qui cobra, correspon la modalitat de donacions (model 651).</p>
             </div>
             <div>
               <h3>Persona física beneficiària</h3>
@@ -168,17 +172,17 @@ export default function Model652PageCa() {
             Amb Ulpiano
           </h2>
           <p style={{ color: "var(--slate)", fontSize: "16px", lineHeight: 1.7, marginBottom: "var(--space-6)", maxWidth: 640 }}>
-            Ulpiano integra les assegurances de vida dins del patrimoni del causant i calcula automàticament la tributació a través del Model 652, aplicant les reduccions específiques de Catalunya i conectant la informació amb la resta de l'expedient successori.
+            En els escenaris compatibles, Ulpiano permet tenir en compte els imports d'assegurances de vida en el càlcul de successions per beneficiari i revisar les reduccions aplicables. No genera ni presenta el Model 652 oficial.
           </p>
           <ul style={{ marginBottom: "var(--space-8)", paddingLeft: "var(--space-6)" }}>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Generació automàtica del Model 652 quan es registra una assegurança amb beneficiari diferent del prenedor.
+              Registre d'imports d'assegurances subjectes a successions en les atribucions compatibles.
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Aplicació de reduccions catalanes (art. 631-5) i bonificacions per parentiu.
+              Càlcul de reduccions catalanes d'assegurances de vida quan es compleixen els requisits (art. 631-5).
             </li>
             <li style={{ color: "var(--slate)", fontSize: "15px", lineHeight: 1.7, marginBottom: "var(--space-3)" }}>
-              Connexió del Model 652 amb el Model 660 (inventari) i el Model 650 (herència).
+              Consulta a l'ATC el tràmit oficial del 652, quan escaigui.
             </li>
           </ul>
           <div style={{ display: "flex", gap: "var(--space-4)", flexWrap: "wrap" }}>
@@ -214,7 +218,7 @@ export default function Model652PageCa() {
             </a>
             <a href="/ca/models/model-653" style={{ display: "block" }}>
               <h4>Model 653</h4>
-              <p>Consolidació de domini per extinció de l'usdefruit.</p>
+              <p>Model català de consolidació de domini per extinció de l'usdefruit.</p>
             </a>
           </div>
         </div>
@@ -223,10 +227,10 @@ export default function Model652PageCa() {
       <section style={{ background: "var(--night)", color: "var(--white)", padding: "var(--space-20) 0" }}>
         <div className="container">
           <h2 className="h2" style={{ color: "var(--white)", marginBottom: "var(--space-6)", maxWidth: 640 }}>
-            Cada model de l'expedient, generat des de les mateixes dades.
+            Revisa la fiscalitat de l'herència des de l'expedient.
           </h2>
           <p className="body-lg" style={{ color: "var(--mist)", marginBottom: "var(--space-8)", maxWidth: 640 }}>
-            Sol·licita una demo i comprova com Ulpiano genera el Model 652 del beneficiari de l'assegurança juntament amb la resta de models de l'expedient successori.
+            Sol·licita una demo per conèixer els càlculs i models fiscals disponibles segons la normativa aplicable.
           </p>
           <div style={{ display: "flex", gap: "var(--space-4)", flexWrap: "wrap" }}>
             <a href="/ca/demo" className="btn-primary" style={{ padding: "var(--space-3) var(--space-6)", textDecoration: "none", borderRadius: "6px", background: "var(--ulpiano-green)", color: "var(--white)" }}>

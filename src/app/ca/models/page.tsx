@@ -47,8 +47,8 @@ export default function ModelsPage() {
                 Models de l'Impost sobre Successions i Donacions
               </h1>
               <p className="body-lg">
-                Guia completa dels cinc models (650, 651, 652, 653 i 660) per a
-                presentar l'ISD: quan es presenten i quins documents prepara Ulpiano segons el territori.
+                Guia de cinc models (650, 651, 652, 653 i 660) per a
+                presentar l'ISD: la numeració i l'ús varien segons l'administració; els models 652 i 653 d'aquesta guia són els de Catalunya. Consulta quins documents prepara Ulpiano segons el territori.
               </p>
             </div>
           </div>
@@ -137,9 +137,9 @@ export default function ModelsPage() {
                   borderTop: "4px solid var(--ulpiano-green)",
                 }}
               >
-                <h3 className="h3">Model 652</h3>
+                <h3 className="h3">Model 652 (Catalunya)</h3>
                 <p style={{ color: "var(--slate)", marginBottom: "var(--space-md)" }}>
-                  Autoliquidació per l'adquisició d'una assegurança de vida per defunció.
+                  Autoliquidació parcial d'assegurances subjectes a successions quan escaigui.
                 </p>
                 <Link
                   href="/ca/models/model-652"
@@ -163,7 +163,7 @@ export default function ModelsPage() {
                   borderTop: "4px solid var(--ulpiano-green)",
                 }}
               >
-                <h3 className="h3">Model 653</h3>
+                <h3 className="h3">Model 653 (Catalunya)</h3>
                 <p style={{ color: "var(--slate)", marginBottom: "var(--space-md)" }}>
                   Autoliquidació per consolidació del domini quan s'extingeix l'usdefruit en els supòsits subjectes a l'ISD.
                 </p>
@@ -237,11 +237,10 @@ export default function ModelsPage() {
                 el termini general és d’un mes des de l’acte o contracte de donació.
               </p>
               <p style={{ marginBottom: "var(--space-md)" }}>
-                <strong>Model 652:</strong> Autoliquidació per l’adquisició d’una
-                assegurança de vida per defunció. El termini general és de sis mesos.
+                <strong>Model 652 (Catalunya):</strong> Autoliquidació parcial d’una assegurança de vida subjecta a successions quan es vol avançar el cobrament. El termini general és de sis mesos.
               </p>
               <p style={{ marginBottom: "var(--space-md)" }}>
-                <strong>Model 653:</strong> Autoliquidació per consolidació del domini
+                <strong>Model 653 (Catalunya):</strong> Autoliquidació per consolidació del domini
                 quan s’extingeix l’usdefruit en els supòsits subjectes a l’ISD.
               </p>
               <p>
@@ -274,7 +273,7 @@ export default function ModelsPage() {
                 Prepara la documentació fiscal amb Ulpiano
               </h3>
               <p style={{ marginBottom: "var(--space-md)" }}>
-                Ulpiano prepara els models disponibles segons la normativa aplicable a partir de les dades de l'expedient. L'estimació de la futura consolidació no genera el model 653 oficial.
+                Ulpiano prepara els models disponibles segons la normativa aplicable a partir de les dades de l'expedient. Els models catalans 652 i 653 no estan disponibles per a la generació oficial a Ulpiano.
               </p>
               <Link
                 href="/ca/solucions/fiscalitat-successoria"
