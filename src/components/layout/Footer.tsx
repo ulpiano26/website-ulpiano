@@ -31,8 +31,8 @@ const columnsEs = [
     links: [
       { label: "Modelo 650 — Sucesiones", href: "/modelos/modelo-650" },
       { label: "Modelo 651 — Donaciones", href: "/modelos/modelo-651" },
-      { label: "Modelo 652 — Seguros", href: "/modelos/modelo-652" },
-      { label: "Modelo 653 — Consolidación", href: "/modelos/modelo-653" },
+      { label: "Modelo 652 — Seguros (Cataluña)", href: "/modelos/modelo-652" },
+      { label: "Modelo 653 — Consolidación (Cataluña)", href: "/modelos/modelo-653" },
       { label: "Modelo 660 — Inventario", href: "/modelos/modelo-660" },
     ],
   },
@@ -97,8 +97,8 @@ const columnsCa = [
     links: [
       { label: "Model 650 — Successions", href: "/ca/models/model-650" },
       { label: "Model 651 — Donacions", href: "/ca/models/model-651" },
-      { label: "Model 652 — Assegurances", href: "/ca/models/model-652" },
-      { label: "Model 653 — Consolidació", href: "/ca/models/model-653" },
+      { label: "Model 652 — Assegurances (Catalunya)", href: "/ca/models/model-652" },
+      { label: "Model 653 — Consolidació (Catalunya)", href: "/ca/models/model-653" },
       { label: "Model 660 — Inventari", href: "/ca/models/model-660" },
     ],
   },
