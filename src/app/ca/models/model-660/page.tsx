@@ -31,7 +31,7 @@ const summaryTable = [
   { field: "Fet imposable", value: "No és autoliquidació — declara l'inventari patrimonial del causant" },
   { field: "Presentació", value: "Un únic Model 660 per successió (no un per hereu)" },
   { field: "Termini", value: "6 mesos des de la defunció (prorrogable 6 mesos més)" },
-  { field: "Administració competent", value: "CA de residència habitual del causant (ATC a Catalunya)" },
+  { field: "Administració competent", value: "Si causant i beneficiari resideixen a Espanya: CA on el causant va residir més dies durant els cinc anys anteriors (ATC si correspon a Catalunya). Per a no residents, cal comprovar la competència estatal." },
   { field: "Acompanya a", value: "Model 650 (Autoliquidació individual de cada hereu)" },
 ];
 
@@ -39,7 +39,7 @@ const faqs = [
   { q: "Quina és la diferència entre el Model 660 i el Model 650?", a: "El Model 660 és la declaració de l'inventari patrimonial: enumera tots els béns, drets i deutes del causant. No conté càlcul tributari. El Model 650 és l'autoliquidació individual on cada hereu calcula la seva quota. Es presenten conjuntament: un únic 660 amb tants 650 com hereus." },
   { q: "Es presenta un Model 660 per cada hereu?", a: "No. A diferència del Model 650, el Model 660 és únic per successió. L'inventari patrimonial és comú a tots els hereus — el que varia entre ells és la quota tributària, que es recull en el seu Model 650 individual." },
   { q: "Què passa si un bé no s'inclou en el Model 660?", a: "Si l'Administració detecta béns no declarats, pot iniciar un procediment de comprovació de valors (Art. 34 LISD) i practicar una liquidació complementaria amb recàrrecs i interessos. És fonamental que l'inventari sigui exhaustiu." },
-  { q: "Com es valora l'aixovar domèstic?", a: "L'Art. 15 de la LISD estableix una presunció del 3% del cabal relicte com a valor de l'aixovar domèstic. Aquest percentatge s'aplica automàticament llevat que es demostri un valor inferior (per exemple, si el causant vivia de lloguer i no tenia estris significatius) o superior." },
+  { q: "Com es valora l'aixovar domèstic?", a: "Segons el criteri de l'ATC, la presumpció del 3 % s'aplica als béns vinculats a l'ús personal del causant o a l'habitatge familiar que s'hagin de computar. Els saldos bancaris, les accions i els immobles llogats queden fora d'aquesta base, no de l'inventari. Es pot acreditar que no hi havia aixovar o que el seu valor és inferior al presumpte; si el valor real és superior, s'ha de declarar. Si hi ha cònjuge sobrevivent, consulta el tractament específic de l'habitatge habitual a les instruccions del model 660." },
   { q: "Quins deutes són deduïbles en el Model 660?", a: "Són deduïbles els deutes del causant acreditats documentalment a la data de defunció: hipoteques pendents, préstecs, deutes tributaris, despeses de darrera malaltia i despeses d'enterrament i funeral. La càrrega de la prova correspon al contribuent." },
   { q: "Pot Ulpiano generar el Model 660 automàticament?", a: "Sí. Ulpiano pren l'inventari patrimonial de l'expedient successori — amb cada bé ja categoritzat i valorat — i genera el Model 660 complet. El mateix inventari alimenta els Models 650 de cada hereu. Sense duplicar dades ni transcriure formularis." },
 ];
@@ -130,7 +130,7 @@ export default function Model660CaPage() {
           </p>
           <div style={{ marginTop: "var(--space-4)" }}>
             <span style={{ display: "inline-block", background: "rgba(45,106,79,0.15)", color: "var(--green-light)", fontSize: 13, fontWeight: 500, padding: "6px 14px", borderRadius: 6 }}>
-              Normativa: Art. 31 LISD + Llei 19/2010, del 7 de juny
+              Normativa: arts. 15 i 31 LISD + Decret legislatiu 1/2024 (Catalunya)
             </span>
           </div>
         </div>

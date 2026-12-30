@@ -31,7 +31,7 @@ const summaryTable = [
   { field: "Hecho imponible", value: "No es autoliquidación — declara el inventario patrimonial del causante" },
   { field: "Presentación", value: "Un único Modelo 660 por sucesión (no uno por heredero)" },
   { field: "Plazo", value: "6 meses desde el fallecimiento (prorrogable 6 meses más)" },
-  { field: "Administración competente", value: "CA de residencia habitual del causante (ATC en Catalunya)" },
+  { field: "Administración competente", value: "Si causante y beneficiario residen en España: CA donde el causante residió más días en los cinco años anteriores (ATC si corresponde a Cataluña). Para no residentes, comprobar la competencia estatal." },
   { field: "Acompaña a", value: "Modelo 650 (Autoliquidación individual de cada heredero)" },
 ];
 
@@ -39,7 +39,7 @@ const faqs = [
   { q: "¿Cuál es la diferencia entre el Modelo 660 y el Modelo 650?", a: "El Modelo 660 es la declaración del inventario patrimonial: enumera todos los bienes, derechos y deudas del causante. No contiene cálculo tributario. El Modelo 650 es la autoliquidación individual donde cada heredero calcula su cuota. Se presentan conjuntamente: un único 660 con tantos 650 como herederos." },
   { q: "¿Se presenta un Modelo 660 por cada heredero?", a: "No. A diferencia del Modelo 650, el Modelo 660 es único por sucesión. El inventario patrimonial es común a todos los herederos — lo que varía entre ellos es la cuota tributaria, que se recoge en su Modelo 650 individual." },
   { q: "¿Qué ocurre si un bien no se incluye en el Modelo 660?", a: "Si la Administración detecta bienes no declarados, puede iniciar un procedimiento de comprobación de valores (Art. 34 LISD) y practicar una liquidación complementaria con recargos e intereses. Es fundamental que el inventario sea exhaustivo." },
-  { q: "¿Cómo se valora el ajuar doméstico?", a: "El Art. 15 de la LISD establece una presunción del 3% del caudal relicto como valor del ajuar doméstico. Este porcentaje se aplica automáticamente salvo que se demuestre un valor inferior (por ejemplo, si el causante vivía de alquiler y no tenía enseres significativos) o superior." },
+  { q: "¿Cómo se valora el ajuar doméstico?", a: "Según el criterio de la ATC, la presunción del 3 % se aplica a los bienes vinculados al uso personal del causante o a la vivienda familiar que deban computarse. Los saldos bancarios, las acciones y los inmuebles alquilados quedan fuera de esa base, no del inventario. Puede acreditarse que no existía ajuar o que su valor es inferior al presunto; si el valor real es superior, debe declararse. Si hay cónyuge superviviente, consulta el tratamiento específico de la vivienda habitual en las instrucciones del modelo 660." },
   { q: "¿Qué deudas son deducibles en el Modelo 660?", a: "Son deducibles las deudas del causante acreditadas documentalmente a la fecha de fallecimiento: hipotecas pendientes, préstamos, deudas tributarias, gastos de última enfermedad y gastos de entierro y funeral. La carga de la prueba corresponde al contribuyente." },
   { q: "¿Puede Ulpiano generar el Modelo 660 automáticamente?", a: "Sí. Ulpiano toma el inventario patrimonial del expediente sucesorio — con cada bien ya categorizado y valorado — y genera el Modelo 660 completo. El mismo inventario alimenta los Modelos 650 de cada heredero. Sin duplicar datos ni transcribir formularios." },
 ];
@@ -130,7 +130,7 @@ export default function Modelo660Page() {
           </p>
           <div style={{ marginTop: "var(--space-4)" }}>
             <span style={{ display: "inline-block", background: "rgba(45,106,79,0.15)", color: "var(--green-light)", fontSize: 13, fontWeight: 500, padding: "6px 14px", borderRadius: 6 }}>
-              Normativa: Art. 31 LISD + Llei 19/2010, del 7 de juny
+              Normativa: arts. 15 y 31 LISD + Decreto Legislativo 1/2024 (Cataluña)
             </span>
           </div>
         </div>
