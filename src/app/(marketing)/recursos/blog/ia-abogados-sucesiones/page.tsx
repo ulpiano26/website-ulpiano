@@ -226,7 +226,8 @@ export default function IaAbogadosSucesionesArticlePage() {
               </p>
 
               <h3 className="mt-10 text-xl font-semibold text-ink">
-                El ISD (Llei 19/2010 del Impuesto sobre Sucesiones y Donaciones)
+                El ISD en Cataluña (libro sexto del Código tributario,
+                Decreto Legislativo 1/2024)
               </h3>
               <p className="mt-5">
                 Mismo argumento, amplificado. El embudo de liquidación tiene
@@ -288,10 +289,11 @@ export default function IaAbogadosSucesionesArticlePage() {
                   <strong>Fase 3 · Liquidación ISD (motor determinista).</strong>{" "}
                   Heredero por heredero, el motor ejecuta el embudo (base
                   imponible → reducciones → base liquidable → tarifa →
-                  coeficiente → bonificación → cuota) con la Llei 19/2010 citada
-                  y alertas si un parámetro sale de rango. Output: liquidación por
-                  beneficiario y modelos 650/651/652/653 generados con norma
-                  integrada.
+                  coeficiente → bonificación → cuota) con la normativa aplicable
+                  al expediente y a la fecha de devengo, y alertas si un
+                  parámetro sale de rango. Output: liquidación por beneficiario
+                  y borradores disponibles en cada territorio, sujetos a la
+                  revisión del profesional.
                 </li>
                 <li className="pl-2">
                   <strong>Fase 4 · Redacción del cuaderno (IA + verificación).</strong>{" "}
@@ -302,6 +304,15 @@ export default function IaAbogadosSucesionesArticlePage() {
                   abogado.
                 </li>
               </ol>
+              <p className="mt-5">
+                En Cataluña, Ulpiano no genera ni presenta los modelos oficiales{" "}
+                <Link href="/modelos/modelo-652" className="text-ulpiano-green underline">652</Link>
+                {" "}y{" "}
+                <Link href="/modelos/modelo-653" className="text-ulpiano-green underline">653</Link>.
+                En los escenarios compatibles, permite tener en cuenta los seguros
+                de vida y estimar por separado el coste fiscal de una futura
+                consolidación del dominio.
+              </p>
               <p className="mt-5">
                 Línea clara: IA donde aporta (lectura, redacción, búsqueda);
                 motor determinista donde es crítico (cálculo, norma,
@@ -327,10 +338,10 @@ export default function IaAbogadosSucesionesArticlePage() {
                   confía en el sistema&rdquo;.
                 </li>
                 <li className="pl-2">
-                  <strong>¿Cita la norma literalmente?</strong> ¿Aparece
-                  &ldquo;Llei 19/2010, art. XX&rdquo; para cada cifra importante
-                  en el documento o en el log de auditoría? Señal roja: &ldquo;Es
-                  obvio que aplicamos la ley&rdquo;. No es obvio: necesitas poder
+                  <strong>¿Cita la norma literalmente?</strong> ¿Aparecen
+                  la norma y el artículo aplicables a cada cifra importante
+                  del expediente en el documento o en el log de auditoría?
+                  Señal roja: &ldquo;Es obvio que aplicamos la ley&rdquo;. No es obvio: necesitas poder
                   demostrarlo.
                 </li>
                 <li className="pl-2">

@@ -222,7 +222,8 @@ export default function IaAdvocatsSuccessionsArticlePage() {
               </p>
 
               <h3 className="mt-10 text-xl font-semibold text-ink">
-                L’ISD (Llei 19/2010 de l’Impost sobre Successions i Donacions)
+                L’ISD a Catalunya (llibre sisè del Codi tributari,
+                Decret legislatiu 1/2024)
               </h3>
               <p className="mt-5">
                 Mateix argument, amplificat. L’embut de liquidació té capes: base
@@ -283,9 +284,10 @@ export default function IaAdvocatsSuccessionsArticlePage() {
                   <strong>Fase 3 · Liquidació ISD (motor determinista).</strong>{" "}
                   Hereu per hereu, el motor executa l’embut (base imposable →
                   reduccions → base liquidable → tarifa → coeficient → bonificació
-                  → quota) amb la Llei 19/2010 citada i alertes si un paràmetre surt
-                  de rang. Output: liquidació per beneficiari i models
-                  650/651/652/653 generats amb norma integrada.
+                  → quota) amb la normativa aplicable a l’expedient i a la data
+                  de meritació, i alertes si un paràmetre surt de rang. Output:
+                  liquidació per beneficiari i esborranys disponibles a cada
+                  territori, subjectes a la revisió del professional.
                 </li>
                 <li className="pl-2">
                   <strong>Fase 4 · Redacció del quadern (IA + verificació).</strong>{" "}
@@ -295,6 +297,15 @@ export default function IaAdvocatsSuccessionsArticlePage() {
                   traçabilitat de què és automàtic i què és decisió de l’advocat.
                 </li>
               </ol>
+              <p className="mt-5">
+                A Catalunya, Ulpiano no genera ni presenta els models oficials{" "}
+                <Link href="/ca/models/model-652" className="text-ulpiano-green underline">652</Link>
+                {" "}i{" "}
+                <Link href="/ca/models/model-653" className="text-ulpiano-green underline">653</Link>.
+                En els escenaris compatibles, permet tenir en compte les assegurances
+                de vida i estimar per separat el cost fiscal d’una futura
+                consolidació del domini.
+              </p>
               <p className="mt-5">
                 Línia clara: IA on aporta (lectura, redacció, cerca); motor
                 determinista on és crític (càlcul, norma, traçabilitat). Resultat:
@@ -320,10 +331,10 @@ export default function IaAdvocatsSuccessionsArticlePage() {
                   el sistema&rdquo;.
                 </li>
                 <li className="pl-2">
-                  <strong>Cita la norma literalment?</strong> Apareix &ldquo;Llei
-                  19/2010, art. XX&rdquo; per a cada xifra important al document o
-                  al log d’auditoria? Senyal vermell: &ldquo;És obvi que apliquem la
-                  llei&rdquo;. No és obvi: necessites poder demostrar-ho.
+                  <strong>Cita la norma literalment?</strong> Hi apareixen la
+                  norma i l’article aplicables a cada xifra important de
+                  l’expedient al document o al log d’auditoria?
+                  Senyal vermell: &ldquo;És obvi que apliquem la llei&rdquo;. No és obvi: necessites poder demostrar-ho.
                 </li>
                 <li className="pl-2">
                   <strong>Deixa log auditable?</strong> Canvia un paràmetre (per
